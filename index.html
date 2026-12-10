@@ -124,6 +124,28 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .lot.big{border-color:var(--gold);background:rgba(188,156,78,.08)}
 .names{display:none;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font:300 14px Oswald,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#e7d6a8}
 
+
+/* lot vedette Springsteen */
+.boss{background:#05062a;color:#fff;padding-bottom:0}
+.boss h2{color:#fff}.boss .lead{color:#c8ceff}
+.bgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:40px}
+.bmain{position:relative;margin:0;overflow:hidden;border:1px solid rgba(188,156,78,.55)}
+.bmain img{display:block;width:100%;height:auto;transform:scale(1.04);transition:transform 1.6s ease}
+.bmain.in img{transform:scale(1)}
+.bmain figcaption,.bthumbs figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 10px;background:linear-gradient(180deg,rgba(5,6,42,0),rgba(5,6,42,.85));font:400 13px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#e7d6a8}
+.btxt p+p{margin-top:14px}.btxt p{color:#dfe3ff}
+.btxt .btn{margin-top:26px}
+.bthumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(24px,4vw,40px)}
+.bthumbs figure{position:relative;margin:0;overflow:hidden;aspect-ratio:4/3}
+.bthumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.bthumbs figure:hover img{transform:scale(1.05)}
+.bwide{margin-top:clamp(28px,5vw,56px);min-height:clamp(260px,38vw,520px);background:#05062a url(bruce-groupe.jpg) center 40%/cover no-repeat;position:relative;display:flex;align-items:flex-end}
+.bwide::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#05062a 0%,rgba(5,6,42,0) 30%,rgba(5,6,42,0) 60%,rgba(5,6,42,.9) 100%)}
+.bwide p{position:relative;font:500 clamp(20px,2.6vw,30px)/1.25 Oswald,sans-serif;text-transform:uppercase;color:#fff;padding:0 0 clamp(22px,4vw,40px);max-width:30ch}
+.bwide p em{font-style:normal;color:var(--gold)}
+.nums small{grid-column:1/-1;color:var(--muted);font-size:13px}
+@media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr)}.bthumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
+
 /* distance */
 .steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
 .steps li{counter-increment:s;padding:28px;border:1px solid var(--line);background:#fff}
@@ -261,6 +283,27 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <p class="fine">Paiement par carte en ligne via HelloAsso. Par virement : à l'ordre de l'UDMSP 69, avec le bulletin de réservation complété et l'avis de virement envoyés à <a href="mailto:prisme@prisme-europe.com">prisme@prisme-europe.com</a>. Pour un reçu fiscal au titre de l'IS, le numéro SIREN et la forme juridique de la société sont nécessaires.</p>
 </div></section>
 
+<section class="band boss" id="springsteen"><div class="wrap">
+ <p class="kick">Lot vedette</p>
+ <h2>La guitare signée par <em>Bruce Springsteen</em></h2>
+ <p class="lead">Un objet rare, né d'une rencontre entre le Boss et les sapeurs-pompiers.</p>
+ <div class="bgrid">
+  <figure class="bmain rv"><img src="bruce-guitare.jpg" width="640" height="427" alt="Bruce Springsteen, en veste de feu, dédicace une guitare entouré de sapeurs-pompiers et de l'Œuvre des Pupilles" loading="lazy"><figcaption>La dédicace, en coulisses</figcaption></figure>
+  <div class="btxt rv">
+   <p>En mai 2024, en marge de sa tournée européenne, Bruce Springsteen a reçu en coulisses une délégation de sapeurs-pompiers et de l'Œuvre des Pupilles.</p>
+   <p>Il a revêtu leur veste de feu, accepté leur casque, signé le drapeau de l'ODP et dédicacé cette guitare. Elle sera mise en vente le 8 mars, au profit des enfants de sapeurs-pompiers disparus.</p>
+   <a class="btn gold" href="#distance">Déposer une offre</a>
+  </div>
+ </div>
+ <div class="bthumbs">
+  <figure class="rv"><img src="bruce-veste.jpg" alt="Remise de la veste de feu à Bruce Springsteen" loading="lazy"><figcaption>La veste de feu</figcaption></figure>
+  <figure class="rv"><img src="bruce-casque.jpg" alt="Bruce Springsteen tenant le casque de sapeur-pompier qui lui a été offert" loading="lazy" style="object-position:center 25%"><figcaption>Le casque</figcaption></figure>
+  <figure class="rv"><img src="bruce-drapeau.jpg" alt="Bruce Springsteen signe le drapeau de l'Œuvre des Pupilles" loading="lazy"><figcaption>Le drapeau de l'ODP</figcaption></figure>
+ </div>
+</div>
+<div class="bwide" role="img" aria-label="Bruce Springsteen entouré des sapeurs-pompiers et de l'Œuvre des Pupilles devant la scène"><div class="wrap"><p>Le Boss <em>aux côtés</em> des sapeurs-pompiers</p></div></div>
+</section>
+
 <section class="band auction" id="encheres"><div class="wrap">
  <p class="kick">La vente aux enchères</p>
  <h2>Des pièces <em>uniques</em></h2>
@@ -269,7 +312,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
   <div class="gfig rv" id="gfig" role="img" aria-label="Une guitare entourée des noms des 30 artistes qui l'ont signée"></div>
   <div class="lots">
    <div class="lot big rv"><span class="n">01</span><div><h3>La guitare des 30 signatures</h3><p>Dédicacée sur le plateau de « Taratata fête le Zénith – 1984 », enregistré au Zénith de Paris le 23 septembre 2026.</p><div class="names" id="mnames"></div></div></div>
-   <div class="lot rv"><span class="n">02</span><div><h3>Bruce Springsteen</h3><p>Un objet lié au Boss.</p></div></div>
+   <div class="lot big rv"><span class="n">02</span><div><h3>La guitare signée par Bruce Springsteen</h3><p>Dédicacée en coulisses de sa tournée européenne 2024, en présence des sapeurs-pompiers et de l'Œuvre des Pupilles. <a href="#springsteen" style="color:#e7d6a8">Voir les photos</a></p></div></div>
    <div class="lot rv"><span class="n">03</span><div><h3>Francis Cabrel</h3><p>Un objet lié à l'artiste.</p></div></div>
    <div class="lot rv"><span class="n">04</span><div><h3>Michael Jones</h3><p>Un objet lié à l'artiste.</p></div></div>
    <div class="lot rv"><span class="n">05</span><div><h3>-M-</h3><p>Un objet lié à Matthieu Chedid.</p></div></div>
@@ -283,7 +326,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <h2>Pas à Lyon <em>le 8 mars ?</em></h2>
  <p class="lead">La vente n'est pas retransmise en direct. Vous pouvez déposer à l'avance un ordre d'achat : le montant maximum que vous êtes prêt à offrir pour un lot.</p>
  <ol class="steps">
-  <li class="rv"><h3>Choisissez votre lot</h3><p>La guitare des 30 signatures ou l'un des objets liés à Bruce Springsteen, Francis Cabrel, Michael Jones ou -M-.</p></li>
+  <li class="rv"><h3>Choisissez votre lot</h3><p>La guitare des 30 signatures, la guitare signée par Bruce Springsteen ou l'un des objets liés à Francis Cabrel, Michael Jones ou -M-.</p></li>
   <li class="rv"><h3>Envoyez votre offre</h3><p>Le lot, votre montant maximum et vos coordonnées, à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a>.</p></li>
   <li class="rv"><h3>Le soir de la vente</h3><p>Votre offre est portée en salle jusqu'à votre maximum. Si vous remportez le lot, nous vous contactons après la vente.</p></li>
  </ol>
@@ -293,13 +336,16 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <div class="rv">
   <p class="kick">Au profit de</p>
   <h2>L'Œuvre <em>des Pupilles</em></h2>
-  <p class="lead">L'Œuvre des Pupilles orphelins et fonds d'entraide des sapeurs-pompiers de France accompagne les enfants des sapeurs-pompiers disparus, sur le plan matériel et moral, tout au long de leur parcours jusqu'à leur vie d'adulte.</p>
+  <p class="lead">L'Œuvre des Pupilles orphelins et fonds d'entraide des sapeurs-pompiers de France, créée en 1926 par les sapeurs-pompiers eux-mêmes, accompagne les enfants des sapeurs-pompiers disparus, sur le plan matériel et moral, tout au long de leur parcours jusqu'à leur vie d'adulte.</p>
  </div>
  <div class="nums rv">
-  <div><b>1926</b><span>Créée par les sapeurs-pompiers eux-mêmes</span></div>
-  <div><b>1928</b><span>Reconnue d'utilité publique</span></div>
-  <div><b>1 300+</b><span>pupilles accompagnés chaque année</span></div>
+  <div><b data-n="1755">1 755</b><span>orphelins de sapeurs-pompiers pris en charge</span></div>
+  <div><b data-n="3506">3 506</b><span>prestations versées aux parents et aux pupilles</span></div>
+  <div><b data-n="4097">4 097</b><span>primes vacances, rentrée scolaire et étrennes versées</span></div>
+  <div><b data-n="2457">2 457</b><span>allocations trimestrielles versées</span></div>
+  <div><b>1928</b><span>reconnue d'utilité publique</span></div>
   <div><b>100 %</b><span>des fonds de la soirée au profit des pupilles</span></div>
+  <small>Chiffres communiqués par l'Œuvre des Pupilles.</small>
  </div>
 </div></section>
 
@@ -379,6 +425,8 @@ const ro=new ResizeObserver(guitar);ro.observe($("gfig"));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
 document.querySelectorAll(".rv").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add("pre");io.observe(el)}});
 }
+
+document.querySelectorAll(".nums b[data-n]").forEach(b=>{const n=+b.dataset.n;const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-Math.pow(1-k,3)));b.textContent=v.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g," ");if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(b)});
 </script>
 </body>
 </html>
