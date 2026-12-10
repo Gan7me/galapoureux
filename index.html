@@ -139,10 +139,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .bthumbs figure{position:relative;margin:0;overflow:hidden;aspect-ratio:4/3}
 .bthumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .bthumbs figure:hover img{transform:scale(1.05)}
-.bwide{margin-top:clamp(28px,5vw,56px);min-height:clamp(260px,38vw,520px);background:#05062a url(bruce-groupe.jpg) center 40%/cover no-repeat;position:relative;display:flex;align-items:flex-end}
-.bwide::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#05062a 0%,rgba(5,6,42,0) 30%,rgba(5,6,42,0) 60%,rgba(5,6,42,.9) 100%)}
-.bwide p{position:relative;font:500 clamp(20px,2.6vw,30px)/1.25 Oswald,sans-serif;text-transform:uppercase;color:#fff;padding:0 0 clamp(22px,4vw,40px);max-width:30ch}
-.bwide p em{font-style:normal;color:var(--gold)}
+.bwide{margin:clamp(28px,5vw,56px) auto 0;max-width:1160px;padding:0 max(5vw,18px) clamp(48px,7vw,90px)}
+.bwide figure{position:relative;margin:0}
+.bwide img{display:block;width:100%;height:auto}
+.bwide figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px clamp(16px,3vw,32px) clamp(16px,3vw,28px);background:linear-gradient(180deg,rgba(5,6,42,0),rgba(5,6,42,.88));font:500 clamp(18px,2.4vw,28px)/1.25 Oswald,sans-serif;text-transform:uppercase;color:#fff}
+.bwide figcaption em{font-style:normal;color:var(--gold)}
+/* agrandissement des photos */
+.bmain figcaption,.bthumbs figcaption,.bwide figcaption{pointer-events:none}
+.zoom{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(3,4,28,.94);padding:56px 64px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb p{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:400 14px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#e7d6a8}
+.lb button{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font:300 30px/1 Oswald,sans-serif;cursor:pointer}
+.lb button:hover{background:var(--gold)}
+.lb .x{top:12px;right:12px}.lb .pv{left:10px;top:50%;margin-top:-24px}.lb .nx{right:10px;top:50%;margin-top:-24px}
+@media(max-width:600px){.lb{padding:56px 8px}.lb .pv,.lb .nx{top:auto;bottom:44px;margin:0}}
 .nums small{grid-column:1/-1;color:var(--muted);font-size:13px}
 @media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr)}.bthumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
 
@@ -288,7 +300,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <h2>La guitare signée par <em>Bruce Springsteen</em></h2>
  <p class="lead">Un objet rare, né d'une rencontre entre le Boss et les sapeurs-pompiers.</p>
  <div class="bgrid">
-  <figure class="bmain rv"><img src="bruce-guitare.jpg" width="640" height="427" alt="Bruce Springsteen, en veste de feu, dédicace une guitare entouré de sapeurs-pompiers et de l'Œuvre des Pupilles" loading="lazy"><figcaption>La dédicace, en coulisses</figcaption></figure>
+  <figure class="bmain rv"><img class="zoom" src="bruce-guitare.jpg" width="640" height="427" alt="Bruce Springsteen, en veste de feu, dédicace une guitare entouré de sapeurs-pompiers et de l'Œuvre des Pupilles" loading="lazy"><figcaption>La dédicace, en coulisses</figcaption></figure>
   <div class="btxt rv">
    <p>En mai 2024, en marge de sa tournée européenne, Bruce Springsteen a reçu en coulisses une délégation de sapeurs-pompiers et de l'Œuvre des Pupilles.</p>
    <p>Il a revêtu leur veste de feu, accepté leur casque, signé le drapeau de l'ODP et dédicacé cette guitare. Elle sera mise en vente le 8 mars, au profit des enfants de sapeurs-pompiers disparus.</p>
@@ -296,13 +308,14 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
   </div>
  </div>
  <div class="bthumbs">
-  <figure class="rv"><img src="bruce-veste.jpg" alt="Remise de la veste de feu à Bruce Springsteen" loading="lazy"><figcaption>La veste de feu</figcaption></figure>
-  <figure class="rv"><img src="bruce-casque.jpg" alt="Bruce Springsteen tenant le casque de sapeur-pompier qui lui a été offert" loading="lazy" style="object-position:center 25%"><figcaption>Le casque</figcaption></figure>
-  <figure class="rv"><img src="bruce-drapeau.jpg" alt="Bruce Springsteen signe le drapeau de l'Œuvre des Pupilles" loading="lazy"><figcaption>Le drapeau de l'ODP</figcaption></figure>
+  <figure class="rv"><img class="zoom" src="bruce-veste.jpg" alt="Remise de la veste de feu à Bruce Springsteen" loading="lazy"><figcaption>La veste de feu</figcaption></figure>
+  <figure class="rv"><img class="zoom" src="bruce-casque.jpg" alt="Bruce Springsteen tenant le casque de sapeur-pompier qui lui a été offert" loading="lazy" style="object-position:center 25%"><figcaption>Le casque</figcaption></figure>
+  <figure class="rv"><img class="zoom" src="bruce-drapeau.jpg" alt="Bruce Springsteen signe le drapeau de l'Œuvre des Pupilles" loading="lazy"><figcaption>Le drapeau de l'ODP</figcaption></figure>
  </div>
 </div>
-<div class="bwide" role="img" aria-label="Bruce Springsteen entouré des sapeurs-pompiers et de l'Œuvre des Pupilles devant la scène"><div class="wrap"><p>Le Boss <em>aux côtés</em> des sapeurs-pompiers</p></div></div>
+<div class="bwide"><figure class="rv"><img class="zoom" src="bruce-groupe.jpg" width="1800" height="1077" alt="Bruce Springsteen entouré des sapeurs-pompiers et de l'Œuvre des Pupilles devant la scène" loading="lazy"><figcaption>Le Boss <em>aux côtés</em> des sapeurs-pompiers</figcaption></figure></div>
 </section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><img id="lbi" alt=""><p id="lbc"></p><button class="pv" id="lbp" aria-label="Photo précédente">‹</button><button class="nx" id="lbn" aria-label="Photo suivante">›</button><button class="x" id="lbx" aria-label="Fermer">×</button></div>
 
 <section class="band auction" id="encheres"><div class="wrap">
  <p class="kick">La vente aux enchères</p>
@@ -427,6 +440,16 @@ document.querySelectorAll(".rv").forEach(el=>{if(el.getBoundingClientRect().top>
 }
 
 document.querySelectorAll(".nums b[data-n]").forEach(b=>{const n=+b.dataset.n;const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-Math.pow(1-k,3)));b.textContent=v.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g," ");if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(b)});
+
+{const zs=[...document.querySelectorAll("img.zoom")],lb=document.getElementById("lb"),li=document.getElementById("lbi"),lc=document.getElementById("lbc");let k=0,last=null;
+const show=n=>{k=(n+zs.length)%zs.length;const z=zs[k];li.src=z.currentSrc||z.src;li.alt=z.alt;lc.textContent=z.alt};
+const open=n=>{last=document.activeElement;show(n);lb.classList.add("on");document.body.style.overflow="hidden";document.getElementById("lbx").focus()};
+const close=()=>{lb.classList.remove("on");document.body.style.overflow="";if(last)last.focus()};
+zs.forEach((z,n)=>{z.tabIndex=0;z.setAttribute("role","button");z.addEventListener("click",()=>open(n));z.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open(n)}})});
+document.getElementById("lbx").onclick=close;document.getElementById("lbp").onclick=e=>{e.stopPropagation();show(k-1)};document.getElementById("lbn").onclick=e=>{e.stopPropagation();show(k+1)};
+lb.addEventListener("click",e=>{if(e.target===lb)close()});
+document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(k-1);if(e.key==="ArrowRight")show(k+1)});
+let x0=null;lb.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(k+(dx<0?1:-1));x0=null})}
 </script>
 </body>
 </html>
