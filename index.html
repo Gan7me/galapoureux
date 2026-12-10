@@ -135,7 +135,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .bmain figcaption,.bthumbs figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 10px;background:linear-gradient(180deg,rgba(5,6,42,0),rgba(5,6,42,.85));font:400 13px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#e7d6a8}
 .btxt p+p{margin-top:14px}.btxt p{color:#dfe3ff}
 .btxt .btn{margin-top:26px}
-.bthumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(24px,4vw,40px)}
+.bthumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(40px,5vw,60px)}
 .bthumbs figure{position:relative;margin:0;overflow:hidden;aspect-ratio:4/3}
 .bthumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .bthumbs figure:hover img{transform:scale(1.05)}
@@ -157,6 +157,31 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 @media(max-width:600px){.lb{padding:56px 8px}.lb .pv,.lb .nx{top:auto;bottom:44px;margin:0}}
 .nums small{grid-column:1/-1;color:var(--muted);font-size:13px}
 @media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr)}.bthumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
+
+
+/* finitions visuelles (10/12) */
+.boss{position:relative;overflow:hidden}
+.boss::before{content:"";position:absolute;width:900px;height:900px;left:-260px;top:120px;background:radial-gradient(closest-side,rgba(188,156,78,.16),rgba(188,156,78,0));pointer-events:none}
+.boss .wrap{position:relative}
+.bmain{overflow:visible;border:0}
+.bmain::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1.5px solid var(--gold);pointer-events:none}
+.bmain img{position:relative;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.bmain figcaption{z-index:1}
+.bthumbs figure{border:1px solid rgba(188,156,78,.35);transition:border-color .3s,transform .3s}
+.bthumbs figure:hover{border-color:var(--gold);transform:translateY(-3px)}
+.zoomwrap{position:relative}
+.bmain::after,.bthumbs figure::after,.bwide figure::after{content:"";position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(5,6,42,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e7d6a8' stroke-width='2'%3E%3Ccircle cx='10.5' cy='10.5' r='6'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5'/%3E%3C/svg%3E") center/18px no-repeat;pointer-events:none;opacity:.85;transition:opacity .3s;z-index:2}
+.bthumbs figure:hover::after,.bmain:hover::after{opacity:1}
+.bwide figure{box-shadow:0 30px 80px rgba(0,0,0,.5);outline:1px solid rgba(188,156,78,.4)}
+.lot .lthumb{flex:none;width:96px;height:72px;object-fit:cover;border:1px solid rgba(188,156,78,.5);margin-left:auto;cursor:zoom-in}
+.lot{transition:border-color .3s,background .3s}.lot:hover{border-color:rgba(188,156,78,.7)}
+.steps li{border-top:3px solid var(--gold);box-shadow:0 14px 34px rgba(0,2,114,.06);transition:transform .3s,box-shadow .3s}
+.steps li:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(0,2,114,.1)}
+.nums div{transition:border-color .3s}.nums b{background:linear-gradient(180deg,var(--navy) 55%,#2a2f9e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lb img{animation:lbin .35s ease}
+@keyframes lbin{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:600px){.bthumbs figcaption{display:none}.bmain::before{inset:10px -10px -10px 10px}.lot .lthumb{width:72px;height:56px}}
+@media (prefers-reduced-motion:reduce){.lb img{animation:none}.steps li:hover,.bthumbs figure:hover{transform:none}}
 
 /* distance */
 .steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
@@ -325,7 +350,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
   <div class="gfig rv" id="gfig" role="img" aria-label="Une guitare entourée des noms des 30 artistes qui l'ont signée"></div>
   <div class="lots">
    <div class="lot big rv"><span class="n">01</span><div><h3>La guitare des 30 signatures</h3><p>Dédicacée sur le plateau de « Taratata fête le Zénith – 1984 », enregistré au Zénith de Paris le 23 septembre 2026.</p><div class="names" id="mnames"></div></div></div>
-   <div class="lot big rv"><span class="n">02</span><div><h3>La guitare signée par Bruce Springsteen</h3><p>Dédicacée en coulisses de sa tournée européenne 2024, en présence des sapeurs-pompiers et de l'Œuvre des Pupilles. <a href="#springsteen" style="color:#e7d6a8">Voir les photos</a></p></div></div>
+   <div class="lot big rv"><span class="n">02</span><div><h3>La guitare signée par Bruce Springsteen</h3><p>Dédicacée en coulisses de sa tournée européenne 2024, en présence des sapeurs-pompiers et de l'Œuvre des Pupilles. <a href="#springsteen" style="color:#e7d6a8">Voir les photos</a></p></div><img class="lthumb zoom" src="bruce-guitare.jpg" alt="Bruce Springsteen dédicace la guitare mise en vente" loading="lazy"></div>
    <div class="lot rv"><span class="n">03</span><div><h3>Francis Cabrel</h3><p>Un objet lié à l'artiste.</p></div></div>
    <div class="lot rv"><span class="n">04</span><div><h3>Michael Jones</h3><p>Un objet lié à l'artiste.</p></div></div>
    <div class="lot rv"><span class="n">05</span><div><h3>-M-</h3><p>Un objet lié à Matthieu Chedid.</p></div></div>
@@ -412,25 +437,42 @@ const N=["Zazie","Sam Sauvage","Cali","Gauvain Sers","Noé Preszow","Renaud","Ho
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function guitar(){
  const f=$("gfig"),W=f.clientWidth,H=f.clientHeight;if(!W)return;
- const cx=W/2,cy=H*.58,small=W<480;
- const body=`<g transform="translate(${cx} ${cy}) rotate(-18) scale(${Math.min(W*.9,H)/(small?500:720)})">
-  <defs><linearGradient id="wd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7d6a8"/><stop offset=".55" stop-color="#BC9C4E"/><stop offset="1" stop-color="#7a5c22"/></linearGradient></defs>
-  <rect x="-13" y="-270" width="26" height="190" rx="4" fill="#1d1408"/>
-  ${Array.from({length:9},(_,i)=>`<line x1="-13" x2="13" y1="${-250+i*19}" y2="${-250+i*19}" stroke="#BC9C4E" stroke-width="1.5" opacity=".7"/>`).join("")}
-  <path d="M-24 -300h48l-6 36h-36z" fill="#1d1408"/>
-  <ellipse cx="6" cy="-28" rx="86" ry="74" fill="rgba(0,0,0,.35)"/><ellipse cx="6" cy="82" rx="122" ry="100" fill="rgba(0,0,0,.35)"/>
-  <ellipse cx="0" cy="-34" rx="86" ry="74" fill="url(#wd)"/><ellipse cx="0" cy="76" rx="122" ry="100" fill="url(#wd)"/>
-  <rect x="-60" y="-34" width="120" height="70" fill="url(#wd)"/>
-  <circle cx="0" cy="-10" r="30" fill="#1d1408"/><circle cx="0" cy="-10" r="36" fill="none" stroke="#000270" stroke-width="3"/>
-  <rect x="-42" y="104" width="84" height="12" rx="3" fill="#1d1408"/>
-  ${[-7.5,-4.5,-1.5,1.5,4.5,7.5].map(d=>`<line x1="${d}" x2="${d*1.6}" y1="-296" y2="110" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/>`).join("")}
-  <path d="M-90 40c20-14 40 10 60-4s30 8 48-2" stroke="#000270" stroke-width="2.5" fill="none"/><path d="M-70 135c18-10 30 6 52-4s34 4 52-6" stroke="#000270" stroke-width="2.2" fill="none"/><path d="M30 -70c12-8 24 4 40-6" stroke="#000270" stroke-width="2" fill="none"/>
+ const cx=W/2,small=W<480,sc=H*(small?.94:.86)/740;
+ const fr=Array.from({length:15},(_,k)=>-296+392*(1-Math.pow(2,-(k+1)/12))*1.45).filter(y=>y<70);
+ const sig=[["M-92 190c8-18 22-20 18-4s-14 22 2 10 20-22 30-12-6 18 8 8","#1b1f5c"],["M20 205c10-12 24-14 22 0s-18 14-4 6 28-16 40-6","#1b1f5c"],["M-60 268c14-10 26 2 38-6s22-8 30 2","#3a1d08"],["M40 280c8-14 18-6 26-12s16-4 24 4","#1b1f5c"],["M-110 238c10 4 20-10 30-2s16 10 28 0","#3a1d08"],["M55 175c6-10 18-12 20-2s-10 12 4 6","#3a1d08"],["M-40 305c12-6 22 4 34-2s18-6 26 0","#1b1f5c"],["M70 230c4-10 14-10 16 0s-8 10 6 4 16-8 22 0","#1b1f5c"],["M-118 150c8-6 16 2 22-4","#3a1d08"],["M-20 228c10-8 20 4 30-2","#1b1f5c"]];
+ const body=`<g transform="translate(${cx} ${H/2}) rotate(-12) scale(${sc}) translate(0 33)">
+  <defs>
+   <radialGradient id="wd" cx=".5" cy=".55" r=".62"><stop offset="0" stop-color="#f3d9a0"/><stop offset=".55" stop-color="#d9a95c"/><stop offset=".86" stop-color="#9b6326"/><stop offset="1" stop-color="#4a2a0c"/></radialGradient>
+   <linearGradient id="nk" x1="0" x2="1"><stop offset="0" stop-color="#6b4218"/><stop offset=".5" stop-color="#a0692c"/><stop offset="1" stop-color="#5a3512"/></linearGradient>
+   <linearGradient id="fb" x1="0" x2="1"><stop offset="0" stop-color="#150d06"/><stop offset=".5" stop-color="#2c1c0e"/><stop offset="1" stop-color="#120b05"/></linearGradient>
+   <filter id="sh" x="-30%" y="-20%" width="160%" height="140%"><feDropShadow dx="10" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".55"/></filter>
+  </defs>
+  <g filter="url(#sh)">
+   <path d="M-15 -300L-23 -386Q0 -402 23 -386L15 -300Z" fill="url(#nk)"/>
+   <path d="M-11 -378Q0 -388 11 -378L9 -312H-9Z" fill="#1a1006" opacity=".85"/>
+   ${[-366,-344,-322].map(y=>`<rect x="-34" y="${y-4}" width="13" height="8" rx="3" fill="#d8c08a"/><circle cx="-38" cy="${y}" r="7" fill="#efe2bd" stroke="#8a6d2b"/><rect x="21" y="${y-4}" width="13" height="8" rx="3" fill="#d8c08a"/><circle cx="38" cy="${y}" r="7" fill="#efe2bd" stroke="#8a6d2b"/><circle cx="-6" cy="${y}" r="2.6" fill="#d8c08a"/><circle cx="6" cy="${y}" r="2.6" fill="#d8c08a"/>`).join("")}
+   <rect x="-15" y="-302" width="30" height="330" fill="url(#nk)"/>
+   <path d="M0 0C40 0 100 10 104 60C108 100 78 110 80 135C82 165 140 172 138 236C136 302 80 334 0 334C-80 334-136 302-138 236C-140 172-82 165-80 135C-78 110-108 100-104 60C-100 10-40 0 0 0Z" fill="url(#wd)" stroke="#3b220a" stroke-width="4"/>
+   <path d="M0 8C36 8 93 17 96 61C99 99 70 111 72 136C74 168 131 176 130 236C128 296 76 326 0 326C-76 326-128 296-130 236C-131 176-74 168-72 136C-70 111-99 99-96 61C-93 17-36 8 0 8Z" fill="none" stroke="#f6e7c3" stroke-width="2" opacity=".8"/>
+  </g>
+  <rect x="-14" y="-298" width="28" height="372" fill="url(#fb)"/>
+  <rect x="-15" y="-300" width="30" height="5" fill="#efe2bd"/>
+  ${fr.map(y=>`<line x1="-14" x2="14" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#cfd3d8" stroke-width="1.6"/>`).join("")}
+  ${[2,4,6,8,11].map(n=>fr[n]!==undefined&&fr[n+1]!==undefined?`<circle cx="0" cy="${((fr[n]+fr[n+1])/2).toFixed(1)}" r="2.4" fill="#e9e3d2"/>`:"").join("")}
+  <circle cx="0" cy="112" r="44" fill="none" stroke="#3b220a" stroke-width="5"/><circle cx="0" cy="112" r="40" fill="none" stroke="#f6e7c3" stroke-width="2"/><circle cx="0" cy="112" r="37" fill="none" stroke="#3b220a" stroke-width="1.5"/>
+  <circle cx="0" cy="112" r="33" fill="#140b04"/>
+  <path d="M38 136C70 140 92 168 84 200C76 224 48 214 40 188C34 168 24 150 38 136Z" fill="#2a1508" opacity=".8"/>
+  <rect x="-52" y="246" width="104" height="22" rx="10" fill="#2c1a0b"/><rect x="-36" y="250" width="72" height="4" rx="2" fill="#efe2bd"/>
+  ${[-25,-15,-5,5,15,25].map(x=>`<circle cx="${x}" cy="261" r="2.8" fill="#efe2bd"/>`).join("")}
+  ${[-7.5,-4.5,-1.5,1.5,4.5,7.5].map((d,k)=>`<line x1="${d}" x2="${(d*3.3).toFixed(1)}" y1="-298" y2="252" stroke="#f4f1ea" stroke-opacity=".85" stroke-width="${(1.5-k*.14).toFixed(2)}"/>`).join("")}
+  ${sig.map(([d,c])=>`<path d="${d}" stroke="${c}" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>`).join("")}
  </g>`;
  const half=Math.ceil(N.length/2),fs=12,ry=H*.42,rx=Math.max(60,W/2-138);
  const labels=N.map((n,i)=>{const left=i<half,k=left?i:i-half,cnt=left?half:N.length-half;const t=(k+.5)/cnt;const a=(t-.5)*Math.PI*.78;
-  const x=cx+(left?-1:1)*rx*Math.cos(a)*.98,y=H*.52+ry*Math.sin(a);
-  return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${left?"end":"start"}" dominant-baseline="middle" font-family="Oswald,Arial Narrow,sans-serif" font-size="${fs}" letter-spacing=".5" fill="${i%3?"#c8ceff":"#e7d6a8"}">${esc(n.toUpperCase())}</text>`}).join("");
+  const off=36*(1-Math.cos(a)),x=left?6+off:W-6-off,y=H*.5+ry*Math.sin(a);
+  return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${left?"start":"end"}" dominant-baseline="middle" font-family="Oswald,Arial Narrow,sans-serif" font-size="${fs}" letter-spacing=".5" fill="${i%3?"#c8ceff":"#e7d6a8"}">${esc(n.toUpperCase())}</text>`}).join("");
  f.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${body}${small?"":labels}</svg>`;
+ $("mnames").style.display=small?"flex":"";
 }
 {const m=$("mnames");N.forEach(n=>{const x=document.createElement("span");x.textContent=n;m.appendChild(x)})}
 const ro=new ResizeObserver(guitar);ro.observe($("gfig"));
