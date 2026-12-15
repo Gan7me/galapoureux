@@ -227,8 +227,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);max-width:980px;margin:40px auto 0}
 .pcard{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);padding:clamp(26px,4vw,40px) clamp(20px,3vw,34px);display:flex;flex-direction:column;align-items:center;gap:10px;transition:transform .3s,box-shadow .3s}
 .pcard:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(0,2,114,.1)}
-.pcard .pl{min-height:84px;display:grid;place-items:center}
-.pcard .pl img{max-height:84px;max-width:220px;object-fit:contain}
+.pcard .pl{min-height:110px;display:grid;place-items:center;margin-bottom:6px}
+.pcard .pl img{height:110px;width:auto;max-width:100%;object-fit:contain}
 .pcard .pn{font:500 clamp(24px,2.6vw,30px)/1.1 Oswald,sans-serif;text-transform:uppercase;color:var(--navy);letter-spacing:.02em}
 .pcard .pn em{font-style:normal;color:var(--gold)}
 .pcard .pr{font:500 13px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
@@ -469,8 +469,8 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <h2>Nos <em>partenaires</em></h2>
  <p class="lead">Le dîner des donateurs « Pour Eux » est placé sous la bienveillance de deux partenaires engagés aux côtés des pupilles des sapeurs-pompiers.</p>
  <div class="pgrid">
-  <div class="pcard rv"><div class="pl"><span class="pn">Département <em>du Rhône</em></span></div><span class="pr">Partenaire · Lieu de la soirée</span><p>Le Département du Rhône offre le lieu de la soirée et accueille le dîner à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p><a href="https://www.rhone.fr/">rhone.fr</a></div>
-  <div class="pcard rv"><div class="pl"><span class="pn">Toques Blanches <em>Lyonnaises</em></span></div><span class="pr">Partenaire · Gastronomie</span><p>L'association de chefs fondée en 1936 réunit trois Meilleurs Ouvriers de France pour signer le menu du dîner.</p><a href="https://toques-blanches-lyonnaises.com/">toques-blanches-lyonnaises.com</a></div>
+  <div class="pcard rv"><div class="pl"><img src="logo-rhone.png" width="733" height="417" alt="Rhône, le Département" loading="lazy"></div><span class="pr">Partenaire · Lieu de la soirée</span><p>Le Département du Rhône offre le lieu de la soirée et accueille le dîner à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p><a href="https://www.rhone.fr/">rhone.fr</a></div>
+  <div class="pcard rv"><div class="pl"><img src="logo-toques.png" alt="Les Toques Blanches Lyonnaises" loading="lazy"></div><span class="pr">Partenaire · Gastronomie</span><p>L'association de chefs fondée en 1936 réunit trois Meilleurs Ouvriers de France pour signer le menu du dîner.</p><a href="https://toques-blanches-lyonnaises.com/">toques-blanches-lyonnaises.com</a></div>
  </div>
 </div></section>
 
