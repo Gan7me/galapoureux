@@ -192,7 +192,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .cgrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:44px}
 .chef{background:rgba(255,255,255,.04);border:1px solid rgba(188,156,78,.35);padding:30px 26px 26px;text-align:center;transition:transform .3s,border-color .3s}
 .chef:hover{transform:translateY(-4px);border-color:var(--gold)}
-.chef .ph{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#1b2299,#00013f);border:2px solid var(--gold);display:grid;place-items:center;overflow:hidden}
+.chef .ph{width:170px;height:170px;margin:0 auto 22px;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#1b2299,#00013f);border:2px solid var(--gold);display:grid;place-items:center;overflow:hidden}
 .chef .ph img{width:100%;height:100%;object-fit:cover}
 .chef .ph span{font:500 46px Oswald,sans-serif;color:var(--goldl);letter-spacing:.04em}
 .chef .mof{display:inline-flex;align-items:center;gap:8px;font:500 12px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--goldl);margin-bottom:10px}
@@ -344,11 +344,11 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <h2>Un menu signé par <em>trois Meilleurs Ouvriers de France</em></h2>
  <p class="lead">Réunis par les Toques Blanches Lyonnaises, l'association de chefs fondée en 1936 pour défendre et faire rayonner la gastronomie lyonnaise, trois grands noms signent le dîner du 8 mars.</p>
  <div class="cgrid3">
-  <div class="chef rv"><div class="ph"><span>JV</span></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joseph Viola</h3><p class="role">Entrée ou plat</p><p>Chef des bouchons gastronomiques Daniel &amp; Denise, institutions de la cuisine lyonnaise.</p></div>
-  <div class="chef rv"><div class="ph"><span>MV</span></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Mathieu Viannay</h3><p class="role">Entrée ou plat</p><p>Chef de La Mère Brazier, la maison fondée en 1921 par Eugénie Brazier, monument de la gastronomie lyonnaise.</p></div>
-  <div class="chef rv"><div class="ph"><span>JT</span></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joannic Taton</h3><p class="role">Dessert</p><p>Chef exécutif pâtisserie de l'Institut Lyfe (ex-Institut Paul Bocuse), Meilleur Ouvrier de France pâtisserie-confiserie.</p></div>
+  <div class="chef rv"><div class="ph"><img src="chef-viola.jpg" width="360" height="360" alt="Le chef Joseph Viola, Meilleur Ouvrier de France" loading="lazy"></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joseph Viola</h3><p class="role">Entrée ou plat</p><p>Chef des trois bouchons Daniel &amp; Denise, il célèbre la cuisine canaille lyonnaise depuis 2004. Son pâté croûte, entre tradition et innovation, est devenu emblématique.</p></div>
+  <div class="chef rv"><div class="ph"><img src="chef-viannay.jpg" width="360" height="360" alt="Le chef Mathieu Viannay, Meilleur Ouvrier de France" loading="lazy"></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Mathieu Viannay</h3><p class="role">Entrée ou plat</p><p>Chef de La Mère Brazier, la maison fondée en 1921 par Eugénie Brazier, monument de la gastronomie lyonnaise.</p></div>
+  <div class="chef rv"><div class="ph"><img src="chef-taton.jpg" width="360" height="360" alt="Le chef Joannic Taton, Meilleur Ouvrier de France" loading="lazy"></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joannic Taton</h3><p class="role">Dessert</p><p>Chef exécutif pâtisserie de l'Institut Lyfe (ex-Institut Paul Bocuse), Meilleur Ouvrier de France pâtisserie-confiserie.</p></div>
  </div>
- <p class="tbl">Avec les Toques Blanches Lyonnaises et leur président, le chef Christophe Marguin · <b>Menu dévoilé prochainement</b></p>
+ <p class="tbl">Avec les Toques Blanches Lyonnaises et leur président, le chef Christophe Marguin · <b>Menu dévoilé prochainement</b> · <a href="https://toques-blanches-lyonnaises.com/" style="color:var(--goldl)">Découvrir les Toques Blanches Lyonnaises</a></p>
 </div></section>
 
 <section class="band" id="reserver"><div class="wrap">
@@ -459,29 +459,6 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  </div>
  <div class="ctas"><a class="btn gold" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/evenements/pour-eux-diner-solidaire-au-profit-des-pupilles-des-sapeurs-pompiers-de-france">Réserver ma table</a></div>
 
- <form class="cform rv" id="cform" action="https://formsubmit.co/contact@galapoureux.fr" method="POST">
-  <h3>Nous écrire</h3>
-  <p class="sub">Votre demande arrive directement sur contact@galapoureux.fr. Nous vous répondons rapidement.</p>
-  <input type="hidden" name="_subject" value="Demande depuis galapoureux.fr">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://galapoureux.fr/merci.html">
-  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <div class="frow">
-   <label>Nom et prénom <span>*</span><input name="Nom" required autocomplete="name"></label>
-   <label>Entreprise ou organisme<input name="Entreprise" autocomplete="organization"></label>
-  </div>
-  <div class="frow">
-   <label>E-mail <span>*</span><input type="email" name="email" required autocomplete="email"></label>
-   <label>Téléphone<input type="tel" name="Téléphone" autocomplete="tel"></label>
-  </div>
-  <div class="frow">
-   <label>Votre demande <span>*</span><select name="Demande" required><option value="">Choisir…</option><option>Réserver une table de 10</option><option>Réserver des places</option><option>Faire un don</option><option>Proposer un lot pour les enchères</option><option>Déposer un ordre d'achat (enchères)</option><option>Devenir partenaire</option><option>Autre question</option></select></label>
-   <label>Nombre de tables ou de places<input type="number" name="Nombre" min="1" max="200" inputmode="numeric"></label>
-  </div>
-  <label>Message<textarea name="Message"></textarea></label>
-  <label class="chk"><input type="checkbox" name="Accord" value="oui" required><span>J'accepte que ces informations soient utilisées par le comité d'organisation pour répondre à ma demande. Elles ne sont ni cédées ni utilisées à d'autres fins.</span></label>
-  <button class="btn gold" type="submit">Envoyer ma demande</button>
- </form>
 </div></section>
 
 <footer><div class="wrap">
