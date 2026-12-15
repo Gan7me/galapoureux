@@ -220,6 +220,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .cform .hp{position:absolute;left:-9999px}
 @media(max-width:600px){.frow{grid-template-columns:minmax(0,1fr);gap:0}}
 
+
+/* partenaires (15/12) */
+.partners{background:var(--soft);text-align:center}
+.partners .lead{margin-left:auto;margin-right:auto}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);max-width:980px;margin:40px auto 0}
+.pcard{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);padding:clamp(26px,4vw,40px) clamp(20px,3vw,34px);display:flex;flex-direction:column;align-items:center;gap:10px;transition:transform .3s,box-shadow .3s}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(0,2,114,.1)}
+.pcard .pl{min-height:84px;display:grid;place-items:center}
+.pcard .pl img{max-height:84px;max-width:220px;object-fit:contain}
+.pcard .pn{font:500 clamp(24px,2.6vw,30px)/1.1 Oswald,sans-serif;text-transform:uppercase;color:var(--navy);letter-spacing:.02em}
+.pcard .pn em{font-style:normal;color:var(--gold)}
+.pcard .pr{font:500 13px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.pcard p{color:var(--muted);font-size:15.5px;margin:4px 0 8px;max-width:36ch}
+.pcard a{color:var(--navy);font-weight:600;font-size:15px}
+@media(max-width:700px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+
 /* distance */
 .steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
 .steps li{counter-increment:s;padding:28px;border:1px solid var(--line);background:#fff}
@@ -287,7 +303,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
 
 <nav class="nav" id="nav"><div class="wrap">
  <a class="brand" href="#top">Pour <span>Eux</span></a>
- <div class="links"><a href="#soiree">La soirée</a><a href="#chefs">Les chefs</a><a href="#reserver">Réserver</a><a href="#encheres">Les enchères</a><a href="#odp">L'ODP</a><a href="#questions">Questions</a></div>
+ <div class="links"><a href="#soiree">La soirée</a><a href="#chefs">Les chefs</a><a href="#reserver">Réserver</a><a href="#encheres">Les enchères</a><a href="#odp">L'ODP</a><a href="#partenaires">Partenaires</a><a href="#questions">Questions</a></div>
  <a class="btn gold" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/evenements/pour-eux-diner-solidaire-au-profit-des-pupilles-des-sapeurs-pompiers-de-france">Réserver</a>
 </div></nav>
 
@@ -445,6 +461,16 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
   <details><summary>Je ne peux pas venir : comment aider ?</summary><p>Par un don en ligne, du montant de votre choix, ou en déposant un ordre d'achat sur un lot de la vente aux enchères.</p></details>
   <details><summary>Peut-on avoir un sapeur-pompier à sa table ?</summary><p>Oui : lors de la réservation d'une table de 10 personnes, vous pouvez demander qu'un représentant des Sapeurs-Pompiers de France soit parmi vos invités.</p></details>
   <details><summary>Je souhaite offrir un lot pour la vente</summary><p>Avec plaisir. Écrivez-nous à contact@galapoureux.fr en décrivant l'objet ou l'expérience que vous souhaitez offrir.</p></details>
+ </div>
+</div></section>
+
+<section class="band partners" id="partenaires"><div class="wrap">
+ <p class="kick">Ils nous soutiennent</p>
+ <h2>Nos <em>partenaires</em></h2>
+ <p class="lead">Le dîner des donateurs « Pour Eux » est placé sous la bienveillance de deux partenaires engagés aux côtés des pupilles des sapeurs-pompiers.</p>
+ <div class="pgrid">
+  <div class="pcard rv"><div class="pl"><span class="pn">Département <em>du Rhône</em></span></div><span class="pr">Partenaire · Lieu de la soirée</span><p>Le Département du Rhône offre le lieu de la soirée et accueille le dîner à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p><a href="https://www.rhone.fr/">rhone.fr</a></div>
+  <div class="pcard rv"><div class="pl"><span class="pn">Toques Blanches <em>Lyonnaises</em></span></div><span class="pr">Partenaire · Gastronomie</span><p>L'association de chefs fondée en 1936 réunit trois Meilleurs Ouvriers de France pour signer le menu du dîner.</p><a href="https://toques-blanches-lyonnaises.com/">toques-blanches-lyonnaises.com</a></div>
  </div>
 </div></section>
 
