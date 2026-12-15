@@ -183,6 +183,43 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 @media(max-width:600px){.bthumbs figcaption{display:none}.bmain::before{inset:10px -10px -10px 10px}.lot .lthumb{width:72px;height:56px}}
 @media (prefers-reduced-motion:reduce){.lb img{animation:none}.steps li:hover,.bthumbs figure:hover{transform:none}}
 
+
+/* chefs MOF (15/12) */
+.chefs{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.chefs::before{content:"";position:absolute;width:820px;height:820px;right:-300px;top:-200px;background:radial-gradient(closest-side,rgba(188,156,78,.18),rgba(188,156,78,0));pointer-events:none}
+.chefs .wrap{position:relative}
+.chefs h2{color:#fff}.chefs .lead{color:#c8ceff}
+.cgrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:44px}
+.chef{background:rgba(255,255,255,.04);border:1px solid rgba(188,156,78,.35);padding:30px 26px 26px;text-align:center;transition:transform .3s,border-color .3s}
+.chef:hover{transform:translateY(-4px);border-color:var(--gold)}
+.chef .ph{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#1b2299,#00013f);border:2px solid var(--gold);display:grid;place-items:center;overflow:hidden}
+.chef .ph img{width:100%;height:100%;object-fit:cover}
+.chef .ph span{font:500 46px Oswald,sans-serif;color:var(--goldl);letter-spacing:.04em}
+.chef .mof{display:inline-flex;align-items:center;gap:8px;font:500 12px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--goldl);margin-bottom:10px}
+.chef .mof i{display:inline-block;width:30px;height:8px;background:linear-gradient(90deg,#1d3fb8 33%,#fff 33% 66%,#d8262f 66%)}
+.chef h3{font:500 26px Oswald,sans-serif;text-transform:uppercase;color:#fff;margin:0 0 4px}
+.chef .role{color:var(--gold);font:500 14px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px}
+.chef p{color:#d9ddff;font-size:15.5px;margin:0}
+.tbl{margin-top:40px;display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;color:#c8ceff;font-size:15px;text-align:center}
+.tbl b{color:#fff;font-weight:600}
+@media(max-width:900px){.cgrid3{grid-template-columns:minmax(0,1fr);max-width:460px;margin-left:auto;margin-right:auto}}
+/* formulaire */
+.cform{max-width:760px;margin:44px auto 0;text-align:left;background:#fff;color:var(--ink);padding:clamp(22px,4vw,40px);border-top:4px solid var(--gold)}
+.cform h3{font:500 24px Oswald,sans-serif;text-transform:uppercase;color:var(--navy);margin:0 0 6px}
+.cform .sub{color:var(--muted);margin:0 0 22px;font:400 15px/1.5 inherit;font-family:inherit;text-transform:none;letter-spacing:0}
+.cform .chk span{color:var(--muted)}
+.frow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cform label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin:0 0 16px}
+.cform label span{color:var(--gold2)}
+.cform input,.cform select,.cform textarea{display:block;width:100%;margin-top:6px;font:16px/1.4 inherit;font-family:inherit;padding:12px 14px;border:1px solid var(--line);background:#fbfaf6;color:var(--ink);border-radius:2px;min-height:46px}
+.cform textarea{min-height:120px;resize:vertical}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--gold);outline-offset:1px;background:#fff}
+.cform .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--muted);font-size:13.5px}
+.cform .chk input{width:20px;min-height:20px;height:20px;margin:2px 0 0;flex:none}
+.cform button{border:0;cursor:pointer;font-size:17px;margin-top:6px}
+.cform .hp{position:absolute;left:-9999px}
+@media(max-width:600px){.frow{grid-template-columns:minmax(0,1fr);gap:0}}
+
 /* distance */
 .steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
 .steps li{counter-increment:s;padding:28px;border:1px solid var(--line);background:#fff}
@@ -250,7 +287,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
 
 <nav class="nav" id="nav"><div class="wrap">
  <a class="brand" href="#top">Pour <span>Eux</span></a>
- <div class="links"><a href="#soiree">La soirée</a><a href="#reserver">Réserver</a><a href="#encheres">Les enchères</a><a href="#odp">L'ODP</a><a href="#questions">Questions</a></div>
+ <div class="links"><a href="#soiree">La soirée</a><a href="#chefs">Les chefs</a><a href="#reserver">Réserver</a><a href="#encheres">Les enchères</a><a href="#odp">L'ODP</a><a href="#questions">Questions</a></div>
  <a class="btn gold" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/evenements/pour-eux-diner-solidaire-au-profit-des-pupilles-des-sapeurs-pompiers-de-france">Réserver</a>
 </div></nav>
 
@@ -293,13 +330,25 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <p class="lead">Dans le cadre prestigieux de l'Hôtel du Département, l'excellence gastronomique s'associe à la générosité de grands artistes.</p>
  <div class="timeline rv">
   <div><b>19h</b><h3>Cocktail</h3><p>Accueil des invités à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p></div>
-  <div><b>20h</b><h3>Dîner assis</h3><p>Un dîner signé par l'excellence gastronomique lyonnaise.</p></div>
+  <div><b>20h</b><h3>Dîner assis</h3><p>Un menu signé par trois Meilleurs Ouvriers de France des Toques Blanches Lyonnaises.</p></div>
   <div><b>Puis</b><h3>Vente aux enchères</h3><p>Guitares dédicacées, objets d'exception et autres surprises.</p></div>
  </div>
  <div class="toques rv">
   <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#BC9C4E" stroke-width="1.5"/><path d="M15 31c-4-1-5-7-1-9 0-6 7-8 10-4 2-5 10-5 12 0 4-2 8 2 6 6 3 3 1 7-3 7v7H15z" fill="#fff"/><rect x="15" y="34" width="24" height="5" fill="#BC9C4E"/></svg>
   <div><b>Sous la bienveillance du Département du Rhône et des Toques Blanches Lyonnaises</b><p>Le Département offre le lieu de la soirée. Les grands chefs lyonnais s'associent au dîner pour les pupilles.</p></div>
  </div>
+</div></section>
+
+<section class="band chefs" id="chefs"><div class="wrap">
+ <p class="kick">Les Toques Blanches Lyonnaises</p>
+ <h2>Un menu signé par <em>trois Meilleurs Ouvriers de France</em></h2>
+ <p class="lead">Réunis par les Toques Blanches Lyonnaises, l'association de chefs fondée en 1936 pour défendre et faire rayonner la gastronomie lyonnaise, trois grands noms signent le dîner du 8 mars.</p>
+ <div class="cgrid3">
+  <div class="chef rv"><div class="ph"><span>JV</span></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joseph Viola</h3><p class="role">Entrée ou plat</p><p>Chef des bouchons gastronomiques Daniel &amp; Denise, institutions de la cuisine lyonnaise.</p></div>
+  <div class="chef rv"><div class="ph"><span>MV</span></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Mathieu Viannay</h3><p class="role">Entrée ou plat</p><p>Chef de La Mère Brazier, la maison fondée en 1921 par Eugénie Brazier, monument de la gastronomie lyonnaise.</p></div>
+  <div class="chef rv"><div class="ph"><span>JT</span></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joannic Taton</h3><p class="role">Dessert</p><p>Chef exécutif pâtisserie de l'Institut Lyfe (ex-Institut Paul Bocuse), Meilleur Ouvrier de France pâtisserie-confiserie.</p></div>
+ </div>
+ <p class="tbl">Avec les Toques Blanches Lyonnaises et leur président, le chef Christophe Marguin · <b>Menu dévoilé prochainement</b></p>
 </div></section>
 
 <section class="band" id="reserver"><div class="wrap">
@@ -409,6 +458,30 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
   <div><small>Réservation par virement</small><a href="mailto:prisme@prisme-europe.com">prisme@prisme-europe.com</a></div>
  </div>
  <div class="ctas"><a class="btn gold" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/evenements/pour-eux-diner-solidaire-au-profit-des-pupilles-des-sapeurs-pompiers-de-france">Réserver ma table</a></div>
+
+ <form class="cform rv" id="cform" action="https://formsubmit.co/contact@galapoureux.fr" method="POST">
+  <h3>Nous écrire</h3>
+  <p class="sub">Votre demande arrive directement sur contact@galapoureux.fr. Nous vous répondons rapidement.</p>
+  <input type="hidden" name="_subject" value="Demande depuis galapoureux.fr">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="https://galapoureux.fr/merci.html">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="frow">
+   <label>Nom et prénom <span>*</span><input name="Nom" required autocomplete="name"></label>
+   <label>Entreprise ou organisme<input name="Entreprise" autocomplete="organization"></label>
+  </div>
+  <div class="frow">
+   <label>E-mail <span>*</span><input type="email" name="email" required autocomplete="email"></label>
+   <label>Téléphone<input type="tel" name="Téléphone" autocomplete="tel"></label>
+  </div>
+  <div class="frow">
+   <label>Votre demande <span>*</span><select name="Demande" required><option value="">Choisir…</option><option>Réserver une table de 10</option><option>Réserver des places</option><option>Faire un don</option><option>Proposer un lot pour les enchères</option><option>Déposer un ordre d'achat (enchères)</option><option>Devenir partenaire</option><option>Autre question</option></select></label>
+   <label>Nombre de tables ou de places<input type="number" name="Nombre" min="1" max="200" inputmode="numeric"></label>
+  </div>
+  <label>Message<textarea name="Message"></textarea></label>
+  <label class="chk"><input type="checkbox" name="Accord" value="oui" required><span>J'accepte que ces informations soient utilisées par le comité d'organisation pour répondre à ma demande. Elles ne sont ni cédées ni utilisées à d'autres fins.</span></label>
+  <button class="btn gold" type="submit">Envoyer ma demande</button>
+ </form>
 </div></section>
 
 <footer><div class="wrap">
