@@ -238,6 +238,19 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .pcard a{color:var(--navy);font-weight:600;font-size:15px}
 @media(max-width:700px){.pgrid{grid-template-columns:minmax(0,1fr)}}
 
+
+/* le lieu (15/12) */
+.lieu{background:#00013f;color:#fff;padding:0}
+.lieu figure{position:relative;margin:0}
+.lieu img{display:block;width:100%;height:clamp(320px,56vw,720px);object-fit:cover;object-position:center 45%}
+.lieu figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,1,63,.55) 0%,rgba(0,1,63,0) 30%,rgba(0,1,63,0) 52%,rgba(0,1,63,.92) 100%);pointer-events:none}
+.lieu .cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:0 max(5vw,16px) clamp(24px,4vw,48px)}
+.lieu .cap .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end}
+.lieu h2{color:#fff;margin:0}
+.lieu p{color:#dfe3ff;margin:0}
+.lieu .addr{font:500 14px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--goldl);margin-top:12px}
+@media(max-width:800px){.lieu .cap{position:relative;padding:28px max(5vw,16px) 40px}.lieu .cap .wrap{grid-template-columns:minmax(0,1fr)}.lieu figure::after{background:linear-gradient(180deg,rgba(0,1,63,0) 60%,rgba(0,1,63,.9) 100%)}}
+
 /* distance */
 .steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
 .steps li{counter-increment:s;padding:28px;border:1px solid var(--line);background:#fff}
@@ -305,7 +318,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
 
 <nav class="nav" id="nav"><div class="wrap">
  <a class="brand" href="#top">Pour <span>Eux</span></a>
- <div class="links"><a href="#soiree">La soirée</a><a href="#chefs">Les chefs</a><a href="#reserver">Réserver</a><a href="#encheres">Les enchères</a><a href="#odp">L'ODP</a><a href="#partenaires">Partenaires</a><a href="#questions">Questions</a></div>
+ <div class="links"><a href="#soiree">La soirée</a><a href="#chefs">Les chefs</a><a href="#lieu">Le lieu</a><a href="#reserver">Réserver</a><a href="#encheres">Les enchères</a><a href="#odp">L'ODP</a><a href="#partenaires">Partenaires</a><a href="#questions">Questions</a></div>
  <a class="btn gold" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/evenements/pour-eux-diner-solidaire-au-profit-des-pupilles-des-sapeurs-pompiers-de-france">Réserver</a>
 </div></nav>
 
@@ -368,6 +381,11 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  </div>
  <p class="tbl">Avec les Toques Blanches Lyonnaises et leur président, le chef Christophe Marguin · <b>Menu dévoilé prochainement</b> · <a href="https://toques-blanches-lyonnaises.com/" style="color:var(--goldl)">Découvrir les Toques Blanches Lyonnaises</a></p>
 </div></section>
+
+<section class="lieu" id="lieu"><figure><img src="lieu-nuit.jpg" width="1800" height="910" alt="L'Hôtel du Département du Rhône illuminé en bleu, blanc, rouge" loading="lazy"><div class="cap"><div class="wrap">
+ <div><p class="kick">Le lieu</p><h2>L'Hôtel du <em>Département du Rhône</em></h2><p class="addr">18 rue de Bonnel · Lyon 3e</p></div>
+ <p>Le Département du Rhône ouvre les portes de son hôtel, l'un des plus beaux palais de Lyon, pour accueillir le dîner des donateurs et la vente aux enchères du 8 mars 2027.</p>
+</div></div></figure></section>
 
 <section class="band" id="reserver"><div class="wrap">
  <p class="kick">Entreprises</p>
