@@ -363,6 +363,39 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
 .lgal figure:hover img{transform:scale(1.05)}
 .lgal .credit{grid-column:1/-1;text-align:right;font:400 13px Oswald,sans-serif;letter-spacing:.06em;color:#9aa3e0}
 @media(max-width:800px){.lgal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+
+/* modifications Christophe (19/12) */
+.timeline b.ico{color:var(--navy);height:44px}
+.tbintro{font:400 clamp(20px,2.2vw,26px)/1.45 Oswald,sans-serif;color:#fff;max-width:860px}
+.chefs .mofh{margin-top:clamp(48px,6vw,72px)}
+.anchor{display:block;position:relative;top:-80px;visibility:hidden}
+.lsum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.lcard{display:flex;flex-direction:column;gap:4px;padding:0 0 18px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);color:#fff;text-decoration:none;transition:border-color .3s,transform .3s,background .3s}
+a.lcard:hover{border-color:var(--gold);transform:translateY(-4px);background:rgba(188,156,78,.08)}
+.lcard .lv{display:block;aspect-ratio:4/3;overflow:hidden;margin-bottom:12px;background:radial-gradient(circle at 30% 25%,#1b2299,#00013f)}
+.lcard .lv img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+a.lcard:hover .lv img{transform:scale(1.06)}
+.lcard .soon{display:grid;place-items:center}
+.lcard .soon i{font:600 64px/1 Oswald,sans-serif;font-style:normal;color:transparent;-webkit-text-stroke:1.5px rgba(188,156,78,.7)}
+.lcard .ln,.lcard b,.lcard small,.lcard em{padding:0 16px}
+.lcard .ln{font:500 13px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.lcard b{font:500 19px/1.25 Oswald,sans-serif;text-transform:uppercase}
+.lcard small{color:#9aa3e0;font-size:14px}
+.lcard em{font:400 13px Oswald,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#e7d6a8;margin-top:auto;padding-top:8px}
+@media(max-width:1000px){.lsum{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lsum{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lcard b{font-size:16px}}
+.mlot{padding-bottom:clamp(48px,7vw,90px)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:40px}
+.mmain{position:relative;margin:0}
+.mmain::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1.5px solid var(--gold);pointer-events:none}
+.mmain img{position:relative;display:block;width:100%;height:auto;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.mside{display:grid;gap:24px;justify-items:start}
+.mlogo{width:120px;height:auto;opacity:.95}
+.mthumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%}
+.mthumbs figure{margin:0;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(188,156,78,.35)}
+.mthumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.mthumbs figure:hover img{transform:scale(1.05)}
+@media(max-width:800px){.mgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -412,21 +445,21 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <h2>Une soirée <em>d'exception</em></h2>
  <p class="lead">Dans le cadre prestigieux de l'Hôtel du Département, l'excellence gastronomique s'associe à la générosité de grands artistes.</p>
  <div class="timeline rv">
-  <div><b>19h</b><h3>Cocktail</h3><p>Accueil des invités à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p></div>
+  <div><b>19h</b><h3>Cocktail</h3><p>Accueil des invités à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e. Exposition photos et performances artistiques et musicales.</p></div>
   <div><b>20h</b><h3>Dîner assis</h3><p>Un menu signé par trois Meilleurs Ouvriers de France des Toques Blanches Lyonnaises.</p></div>
-  <div><b>Puis</b><h3>Vente aux enchères</h3><p>Guitares dédicacées, objets d'exception et autres surprises.</p></div>
+  <div><b class="ico" aria-hidden="true"><svg viewBox="0 0 48 48" width="44" height="44"><g transform="rotate(-40 22 20)" fill="currentColor"><rect x="9" y="8" width="22" height="11" rx="2.5"/><rect x="6" y="6.5" width="4" height="14" rx="1.5"/><rect x="30" y="6.5" width="4" height="14" rx="1.5"/><rect x="18.5" y="19" width="3.5" height="24" rx="1.7"/></g><rect x="26" y="40" width="18" height="5" rx="2" fill="currentColor"/></svg></b><h3>Vente aux enchères</h3><p>Guitares dédicacées, objets d'exception et autres surprises.</p></div>
  </div>
  <div class="toques rv">
   <div class="tlogos"><img src="logo-rhone.png" alt="Rhône, le Département" height="60"><img src="logo-toques-blanc.png" alt="Les Toques Blanches Lyonnaises" height="60"></div>
-  <div><b>Sous la bienveillance du Département du Rhône et des Toques Blanches Lyonnaises</b><p>Le Département offre le lieu de la soirée. Les grands chefs lyonnais s'associent au dîner pour les pupilles.</p></div>
+  <div><b>Sous la bienveillance du Département du Rhône et des Toques Blanches Lyonnaises</b><p>Le Département accueille les participants. Les grands chefs lyonnais s'associent au dîner pour les pupilles.</p></div>
  </div>
 </div></section>
 
 <section class="band chefs" id="chefs"><div class="wrap">
  <p class="kick">Les Toques Blanches Lyonnaises</p>
- <h2>Un menu signé par <em>trois Meilleurs Ouvriers de France</em></h2>
- <p class="lead">Réunis par les Toques Blanches Lyonnaises, l'association de chefs fondée en 1936 pour défendre et faire rayonner la gastronomie lyonnaise, trois grands noms signent le dîner du 8 mars.</p>
+ <p class="lead tbintro">Réunis par le chef Christophe Marguin, président de l'association des Toques Blanches Lyonnaises depuis 2006, trois grands noms signent le dîner du 8 mars 2027.</p>
  <div class="chefpres rv"><div class="ph"><img src="chef-marguin.jpg" width="360" height="360" alt="Le chef Christophe Marguin, président des Toques Blanches Lyonnaises" loading="lazy"></div><div><p class="role">Président des Toques Blanches Lyonnaises</p><h3>Chef Christophe Marguin</h3><p>Cuisinier lyonnais de la quatrième génération, aujourd'hui aux côtés de son fils Gaspard, il perpétue l'héritage familial au restaurant Le Président, où la volaille de Bresse à la crème traverse les décennies sans jamais changer. Membre des Toques Blanches Lyonnaises depuis 1992, il en est le président depuis 2006 et veille à transmettre leurs valeurs à la nouvelle génération. Pour le dîner « Pour Eux », il réunit trois Meilleurs Ouvriers de France au service des enfants des sapeurs-pompiers disparus.</p></div></div>
+ <h2 class="mofh">Un menu signé par <em>trois Meilleurs Ouvriers de France</em></h2>
  <div class="cgrid3">
   <div class="chef rv"><div class="ph"><img src="chef-viola.jpg" width="360" height="360" alt="Le chef Joseph Viola, Meilleur Ouvrier de France" loading="lazy"></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Joseph Viola</h3><p class="role">Entrée ou plat</p><p>Chef des trois bouchons Daniel &amp; Denise, il célèbre la cuisine canaille lyonnaise depuis 2004. Son pâté croûte, entre tradition et innovation, est devenu emblématique.</p></div>
   <div class="chef rv"><div class="ph"><img src="chef-viannay.jpg" width="360" height="360" alt="Le chef Mathieu Viannay, Meilleur Ouvrier de France" loading="lazy"></div><p class="mof"><i></i>Meilleur Ouvrier de France</p><h3>Mathieu Viannay</h3><p class="role">Entrée ou plat</p><p>Chef de La Mère Brazier, la maison fondée en 1921 par Eugénie Brazier, monument de la gastronomie lyonnaise.</p></div>
@@ -465,14 +498,58 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <p class="fine">Paiement par carte en ligne via HelloAsso. Par virement : à l'ordre de l'UDMSP 69, avec le bulletin de réservation complété et l'avis de virement envoyés à <a href="mailto:prisme@prisme-europe.com">prisme@prisme-europe.com</a>. Pour un reçu fiscal au titre de l'IS, le numéro SIREN et la forme juridique de la société sont nécessaires.</p>
 </div></section>
 
-<section class="band sigs" id="signatures"><div class="wrap">
- <p class="kick">Lot 01 · Pièce unique</p>
- <h2>Trente artistes, <em>une seule guitare</em></h2>
+
+
+<section class="band auction" id="encheres"><div class="wrap">
+ <p class="kick">La vente aux enchères</p>
+ <h2>Les <em>lots</em> de la soirée</h2>
+ <p class="lead">Des objets qu'on ne trouve nulle part ailleurs, mis en vente au profit des pupilles. Choisissez un lot pour le découvrir.</p>
+ <div class="lsum">
+ <a class="lcard rv" href="#lot-1"><span class="lv"><img src="bruce-guitare.jpg" alt="" loading="lazy"></span><span class="ln">Lot 1</span><b>La guitare signée par Bruce Springsteen</b><small>Dédicacée en coulisses en mai 2025</small><em>Voir le lot →</em></a>
+ <a class="lcard rv" href="#lot-2"><span class="lv"><img src="sig-guitare-30.jpg" alt="" loading="lazy"></span><span class="ln">Lot 2</span><b>La guitare signée par plus de 20 artistes</b><small>Dédicacée en coulisses de « Taratata fête le Zénith – 1984 »</small><em>Voir le lot →</em></a>
+ <a class="lcard rv" href="#lot-3"><span class="lv"><img src="bruce-veste.jpg" alt="" loading="lazy"></span><span class="ln">Lot 3</span><b>La veste de feu signée par Bruce Springsteen</b><small>Photos à venir</small><em>Voir le lot →</em></a>
+ <a class="lcard rv" href="#lot-4"><span class="lv"><img src="lot4-chedid-1.jpg" alt="" loading="lazy"></span><span class="ln">Lot 4</span><b>La guitare de -M-</b><small>Dédicacée par Matthieu Chedid</small><em>Voir le lot →</em></a>
+ <div class="lcard rv"><span class="lv soon"><i>05</i></span><span class="ln">Lot 5</span><b>Guitare</b><small>Artiste dévoilé prochainement</small></div>
+ <div class="lcard rv"><span class="lv soon"><i>06</i></span><span class="ln">Lot 6</span><b>Guitare</b><small>Artiste dévoilé prochainement</small></div>
+ <div class="lcard rv"><span class="lv soon"><i>07</i></span><span class="ln">Lot 7</span><b>Casque graffé par Kay One</b><small>Détails à venir</small></div>
+ <div class="lcard rv"><span class="lv soon"><i>08</i></span><span class="ln">Lot 8</span><b>Casque graffé par Kay One</b><small>Détails à venir</small></div>
+ <div class="lcard rv"><span class="lv soon"><i>09</i></span><span class="ln">Lot 9</span><b>Casque graffé par Kay One</b><small>Détails à venir</small></div>
+ <div class="lcard rv"><span class="lv soon"><i>10</i></span><span class="ln">Lot 10</span><b>Tableau de Kay One</b><small>Détails à venir</small></div>
+ <div class="lcard rv"><span class="lv soon"><i>11</i></span><span class="ln">Lot 11</span><b>Photographie de Maximilien Lamy</b><small>Détails à venir</small></div>
+ </div>
+ <p class="fine" style="color:#9aa3e0">Le détail et les photos des lots sont publiés ici au fil des semaines, avant la vente.</p>
+</div></section>
+
+<section class="band boss" id="springsteen"><span id="lot-1" class="anchor"></span><div class="wrap">
+ <p class="kick">Lot 1</p>
+ <h2>La guitare signée par <em>Bruce Springsteen</em></h2>
+ <p class="lead">Un objet rare, né d'une rencontre entre le Boss et les pupilles des sapeurs-pompiers.</p>
+ <div class="bgrid">
+  <figure class="bmain rv"><img class="zoom" src="bruce-guitare.jpg" width="640" height="427" alt="Bruce Springsteen, en veste de feu, dédicace une guitare entouré de l'Œuvre des Pupilles" loading="lazy"><figcaption>La dédicace, en coulisses</figcaption></figure>
+  <div class="btxt rv">
+   <p>En mai 2025, lors de sa tournée européenne, Bruce Springsteen a reçu spécialement en coulisses l'Œuvre des Pupilles et les pupilles des sapeurs-pompiers.</p>
+   <p>Il a revêtu leur veste de feu, accepté leur casque, signé le drapeau de l'ODP et dédicacé cette guitare. Elle sera mise en vente le 8 mars, au profit des enfants de sapeurs-pompiers disparus.</p>
+   <a class="btn gold" href="#distance">Déposer une offre</a>
+  </div>
+ </div>
+ <div class="bthumbs">
+  <figure class="rv" id="lot-3"><img class="zoom" src="bruce-veste.jpg" alt="Remise de la veste de feu à Bruce Springsteen" loading="lazy"><figcaption>Lot 3 · La veste de feu signée</figcaption></figure>
+  <figure class="rv"><img class="zoom" src="bruce-casque.jpg" alt="Bruce Springsteen tenant le casque de sapeur-pompier qui lui a été offert" loading="lazy" style="object-position:center 25%"><figcaption>Le casque</figcaption></figure>
+  <figure class="rv"><img class="zoom" src="bruce-drapeau.jpg" alt="Bruce Springsteen signe le drapeau de l'Œuvre des Pupilles" loading="lazy"><figcaption>Le drapeau de l'ODP</figcaption></figure>
+ </div>
+</div>
+<div class="bwide"><figure class="rv"><img class="zoom" src="bruce-groupe.jpg" width="1800" height="1077" alt="Bruce Springsteen entouré de l'Œuvre des Pupilles devant la scène" loading="lazy"><figcaption>Le Boss <em>aux côtés</em> de l'Œuvre des Pupilles</figcaption></figure></div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><img id="lbi" alt=""><p id="lbc"></p><button class="pv" id="lbp" aria-label="Photo précédente">‹</button><button class="nx" id="lbn" aria-label="Photo suivante">›</button><button class="x" id="lbx" aria-label="Fermer">×</button></div>
+
+<section class="band sigs" id="signatures"><span id="lot-2" class="anchor"></span><div class="wrap">
+ <p class="kick">Lot 2</p>
+ <h2>Plus de vingt artistes, <em>une seule guitare</em></h2>
  <p class="lead">Le 23 septembre 2026, en coulisses de « Taratata fête le Zénith – 1984 », au Zénith de Paris, ils ont signé la même guitare, un par un.</p>
  <div class="sgrid">
-  <figure class="smain rv"><img class="zoom" src="sig-guitare-30.jpg" data-full="sig-guitare-30-hd.jpg" width="600" height="587" alt="La guitare des 30 signatures dans son étui" loading="lazy"><figcaption>La guitare, couverte de signatures</figcaption></figure>
+  <figure class="smain rv"><img class="zoom" src="sig-guitare-30.jpg" data-full="sig-guitare-30-hd.jpg" width="600" height="587" alt="La guitare signée par les artistes, dans son étui" loading="lazy"><figcaption>La guitare, couverte de signatures</figcaption></figure>
   <div class="stxt rv">
-   <div class="scount"><b>30</b><span>signatures</span><b>1</b><span>guitare</span><b>8</b><span>mars, mise en vente</span></div>
+   <div class="scount"><b>20+</b><span>artistes</span><b>1</b><span>guitare</span><b>8</b><span>mars, mise en vente</span></div>
    <p>Une pièce que personne d'autre ne possédera. Elle sera mise aux enchères le 8 mars, au profit des enfants de sapeurs-pompiers disparus.</p>
    <p class="shint">Ils l'ont signée. Touchez un nom en or pour voir la photo.</p>
    <div class="chips"><button type="button" class="chip on" data-z="z-zazie">Zazie</button><button type="button" class="chip on" data-z="z-sam-sauvage">Sam Sauvage</button><span class="chip">Cali</span><button type="button" class="chip on" data-z="z-gauvain-sers">Gauvain Sers</button><span class="chip">Noé Preszow</span><button type="button" class="chip on" data-z="z-renaud">Renaud</button><button type="button" class="chip on" data-z="z-hoshi">Hoshi</button><span class="chip">Claudio Capéo</span><button type="button" class="chip on" data-z="z-julien-clerc">Julien Clerc</button><button type="button" class="chip on" data-z="z-gilbert-montagne">Gilbert Montagné</button><button type="button" class="chip on" data-z="z-michael-jones">Michael Jones</button><button type="button" class="chip on" data-z="z-michael-gregorio">Michaël Gregorio</button><span class="chip">Peter Kingsbery</span><span class="chip">Anne Sila</span><button type="button" class="chip on" data-z="z-louis-bertignac">Louis Bertignac</button><button type="button" class="chip on" data-z="z-gaetan-roussel">Gaëtan Roussel</button><span class="chip">Edouard Bielle</span><button type="button" class="chip on" data-z="z-thomas-dutronc">Thomas Dutronc</button><span class="chip">Axel Bauer</span><span class="chip">Bob Sinclar</span><span class="chip">Alain Chamfort</span><button type="button" class="chip on" data-z="z-voyou">Voyou</button><span class="chip">Pierre de Maere</span><button type="button" class="chip on" data-z="z-mentissa">Mentissa</button><button type="button" class="chip on" data-z="z-fefe">Féfé</button><button type="button" class="chip on" data-z="z-tete">Tété</button><button type="button" class="chip on" data-z="z-neg-marrons">Neg&#x27;Marrons</button><button type="button" class="chip on" data-z="z-paul-personne">Paul Personne</button><span class="chip">The Odds</span><span class="chip">Europe</span></div>
@@ -480,54 +557,31 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
   </div>
  </div>
 </div>
-<div class="reel" aria-label="Les artistes signent la guitare"><div class="strip"><div class="track"><figure><img class="zoom" id="z-gauvain-sers" src="sig-gauvain-sers.jpg" data-full="sig-gauvain-sers-hd.jpg" alt="Gauvain Sers signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Gauvain Sers</figcaption></figure><figure><img class="zoom" id="z-gilbert-montagne" src="sig-gilbert-montagne.jpg" data-full="sig-gilbert-montagne-hd.jpg" alt="Gilbert Montagné signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Gilbert Montagné</figcaption></figure><figure><img class="zoom" id="z-hoshi" src="sig-hoshi.jpg" data-full="sig-hoshi-hd.jpg" alt="Hoshi signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Hoshi</figcaption></figure><figure><img class="zoom" id="z-julien-clerc" src="sig-julien-clerc.jpg" data-full="sig-julien-clerc-hd.jpg" alt="Julien Clerc signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Julien Clerc</figcaption></figure><figure><img class="zoom" id="z-louis-bertignac" src="sig-louis-bertignac.jpg" data-full="sig-louis-bertignac-hd.jpg" alt="Louis Bertignac signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Louis Bertignac</figcaption></figure><figure><img class="zoom" id="z-mentissa" src="sig-mentissa.jpg" data-full="sig-mentissa-hd.jpg" alt="Mentissa signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Mentissa</figcaption></figure><figure><img class="zoom" id="z-michael-jones" src="sig-michael-jones.jpg" data-full="sig-michael-jones-hd.jpg" alt="Michael Jones signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Michael Jones</figcaption></figure><figure><img class="zoom" id="z-michael-gregorio" src="sig-michael-gregorio.jpg" data-full="sig-michael-gregorio-hd.jpg" alt="Michaël Gregorio signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Michaël Gregorio</figcaption></figure><figure><img class="zoom" id="z-neg-marrons" src="sig-neg-marrons.jpg" data-full="sig-neg-marrons-hd.jpg" alt="Neg&#x27;Marrons signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure><figure><img class="zoom" id="z-neg-marrons-2" src="sig-neg-marrons-2.jpg" data-full="sig-neg-marrons-2-hd.jpg" alt="Neg&#x27;Marrons signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure><div class="dup" aria-hidden="true"><figure><img src="sig-gauvain-sers.jpg" alt="" data-z="z-gauvain-sers" loading="lazy" width="800" height="600"><figcaption>Gauvain Sers</figcaption></figure><figure><img src="sig-gilbert-montagne.jpg" alt="" data-z="z-gilbert-montagne" loading="lazy" width="800" height="600"><figcaption>Gilbert Montagné</figcaption></figure><figure><img src="sig-hoshi.jpg" alt="" data-z="z-hoshi" loading="lazy" width="800" height="600"><figcaption>Hoshi</figcaption></figure><figure><img src="sig-julien-clerc.jpg" alt="" data-z="z-julien-clerc" loading="lazy" width="800" height="600"><figcaption>Julien Clerc</figcaption></figure><figure><img src="sig-louis-bertignac.jpg" alt="" data-z="z-louis-bertignac" loading="lazy" width="800" height="600"><figcaption>Louis Bertignac</figcaption></figure><figure><img src="sig-mentissa.jpg" alt="" data-z="z-mentissa" loading="lazy" width="800" height="600"><figcaption>Mentissa</figcaption></figure><figure><img src="sig-michael-jones.jpg" alt="" data-z="z-michael-jones" loading="lazy" width="800" height="600"><figcaption>Michael Jones</figcaption></figure><figure><img src="sig-michael-gregorio.jpg" alt="" data-z="z-michael-gregorio" loading="lazy" width="800" height="600"><figcaption>Michaël Gregorio</figcaption></figure><figure><img src="sig-neg-marrons.jpg" alt="" data-z="z-neg-marrons" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure><figure><img src="sig-neg-marrons-2.jpg" alt="" data-z="z-neg-marrons-2" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure></div></div></div><div class="strip rev"><div class="track"><figure><img class="zoom" id="z-paul-personne" src="sig-paul-personne.jpg" data-full="sig-paul-personne-hd.jpg" alt="Paul Personne signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Paul Personne</figcaption></figure><figure><img class="zoom" id="z-renaud" src="sig-renaud.jpg" data-full="sig-renaud-hd.jpg" alt="Renaud signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Renaud</figcaption></figure><figure><img class="zoom" id="z-sam-sauvage" src="sig-sam-sauvage.jpg" data-full="sig-sam-sauvage-hd.jpg" alt="Sam Sauvage signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Sam Sauvage</figcaption></figure><figure><img class="zoom" id="z-tete" src="sig-tete.jpg" data-full="sig-tete-hd.jpg" alt="Tété signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Tété</figcaption></figure><figure><img class="zoom" id="z-thomas-dutronc" src="sig-thomas-dutronc.jpg" data-full="sig-thomas-dutronc-hd.jpg" alt="Thomas Dutronc signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Thomas Dutronc</figcaption></figure><figure><img class="zoom" id="z-voyou" src="sig-voyou.jpg" data-full="sig-voyou-hd.jpg" alt="Voyou signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Voyou</figcaption></figure><figure><img class="zoom" id="z-zazie" src="sig-zazie.jpg" data-full="sig-zazie-hd.jpg" alt="Zazie signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Zazie</figcaption></figure><figure><img class="zoom" id="z-fefe" src="sig-fefe.jpg" data-full="sig-fefe-hd.jpg" alt="Féfé signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Féfé</figcaption></figure><figure><img class="zoom" id="z-gaetan-roussel" src="sig-gaetan-roussel.jpg" data-full="sig-gaetan-roussel-hd.jpg" alt="Gaëtan Roussel signe la guitare des 30 signatures" loading="lazy" width="800" height="600"><figcaption>Gaëtan Roussel</figcaption></figure><div class="dup" aria-hidden="true"><figure><img src="sig-paul-personne.jpg" alt="" data-z="z-paul-personne" loading="lazy" width="800" height="600"><figcaption>Paul Personne</figcaption></figure><figure><img src="sig-renaud.jpg" alt="" data-z="z-renaud" loading="lazy" width="800" height="600"><figcaption>Renaud</figcaption></figure><figure><img src="sig-sam-sauvage.jpg" alt="" data-z="z-sam-sauvage" loading="lazy" width="800" height="600"><figcaption>Sam Sauvage</figcaption></figure><figure><img src="sig-tete.jpg" alt="" data-z="z-tete" loading="lazy" width="800" height="600"><figcaption>Tété</figcaption></figure><figure><img src="sig-thomas-dutronc.jpg" alt="" data-z="z-thomas-dutronc" loading="lazy" width="800" height="600"><figcaption>Thomas Dutronc</figcaption></figure><figure><img src="sig-voyou.jpg" alt="" data-z="z-voyou" loading="lazy" width="800" height="600"><figcaption>Voyou</figcaption></figure><figure><img src="sig-zazie.jpg" alt="" data-z="z-zazie" loading="lazy" width="800" height="600"><figcaption>Zazie</figcaption></figure><figure><img src="sig-fefe.jpg" alt="" data-z="z-fefe" loading="lazy" width="800" height="600"><figcaption>Féfé</figcaption></figure><figure><img src="sig-gaetan-roussel.jpg" alt="" data-z="z-gaetan-roussel" loading="lazy" width="800" height="600"><figcaption>Gaëtan Roussel</figcaption></figure></div></div></div></div>
+<div class="reel" aria-label="Les artistes signent la guitare"><div class="strip"><div class="track"><figure><img class="zoom" id="z-gauvain-sers" src="sig-gauvain-sers.jpg" data-full="sig-gauvain-sers-hd.jpg" alt="Gauvain Sers signe la guitare" loading="lazy" width="800" height="600"><figcaption>Gauvain Sers</figcaption></figure><figure><img class="zoom" id="z-gilbert-montagne" src="sig-gilbert-montagne.jpg" data-full="sig-gilbert-montagne-hd.jpg" alt="Gilbert Montagné signe la guitare" loading="lazy" width="800" height="600"><figcaption>Gilbert Montagné</figcaption></figure><figure><img class="zoom" id="z-hoshi" src="sig-hoshi.jpg" data-full="sig-hoshi-hd.jpg" alt="Hoshi signe la guitare" loading="lazy" width="800" height="600"><figcaption>Hoshi</figcaption></figure><figure><img class="zoom" id="z-julien-clerc" src="sig-julien-clerc.jpg" data-full="sig-julien-clerc-hd.jpg" alt="Julien Clerc signe la guitare" loading="lazy" width="800" height="600"><figcaption>Julien Clerc</figcaption></figure><figure><img class="zoom" id="z-louis-bertignac" src="sig-louis-bertignac.jpg" data-full="sig-louis-bertignac-hd.jpg" alt="Louis Bertignac signe la guitare" loading="lazy" width="800" height="600"><figcaption>Louis Bertignac</figcaption></figure><figure><img class="zoom" id="z-mentissa" src="sig-mentissa.jpg" data-full="sig-mentissa-hd.jpg" alt="Mentissa signe la guitare" loading="lazy" width="800" height="600"><figcaption>Mentissa</figcaption></figure><figure><img class="zoom" id="z-michael-jones" src="sig-michael-jones.jpg" data-full="sig-michael-jones-hd.jpg" alt="Michael Jones signe la guitare" loading="lazy" width="800" height="600"><figcaption>Michael Jones</figcaption></figure><figure><img class="zoom" id="z-michael-gregorio" src="sig-michael-gregorio.jpg" data-full="sig-michael-gregorio-hd.jpg" alt="Michaël Gregorio signe la guitare" loading="lazy" width="800" height="600"><figcaption>Michaël Gregorio</figcaption></figure><figure><img class="zoom" id="z-neg-marrons" src="sig-neg-marrons.jpg" data-full="sig-neg-marrons-hd.jpg" alt="Neg&#x27;Marrons signe la guitare" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure><figure><img class="zoom" id="z-neg-marrons-2" src="sig-neg-marrons-2.jpg" data-full="sig-neg-marrons-2-hd.jpg" alt="Neg&#x27;Marrons signe la guitare" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure><div class="dup" aria-hidden="true"><figure><img src="sig-gauvain-sers.jpg" alt="" data-z="z-gauvain-sers" loading="lazy" width="800" height="600"><figcaption>Gauvain Sers</figcaption></figure><figure><img src="sig-gilbert-montagne.jpg" alt="" data-z="z-gilbert-montagne" loading="lazy" width="800" height="600"><figcaption>Gilbert Montagné</figcaption></figure><figure><img src="sig-hoshi.jpg" alt="" data-z="z-hoshi" loading="lazy" width="800" height="600"><figcaption>Hoshi</figcaption></figure><figure><img src="sig-julien-clerc.jpg" alt="" data-z="z-julien-clerc" loading="lazy" width="800" height="600"><figcaption>Julien Clerc</figcaption></figure><figure><img src="sig-louis-bertignac.jpg" alt="" data-z="z-louis-bertignac" loading="lazy" width="800" height="600"><figcaption>Louis Bertignac</figcaption></figure><figure><img src="sig-mentissa.jpg" alt="" data-z="z-mentissa" loading="lazy" width="800" height="600"><figcaption>Mentissa</figcaption></figure><figure><img src="sig-michael-jones.jpg" alt="" data-z="z-michael-jones" loading="lazy" width="800" height="600"><figcaption>Michael Jones</figcaption></figure><figure><img src="sig-michael-gregorio.jpg" alt="" data-z="z-michael-gregorio" loading="lazy" width="800" height="600"><figcaption>Michaël Gregorio</figcaption></figure><figure><img src="sig-neg-marrons.jpg" alt="" data-z="z-neg-marrons" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure><figure><img src="sig-neg-marrons-2.jpg" alt="" data-z="z-neg-marrons-2" loading="lazy" width="800" height="600"><figcaption>Neg&#x27;Marrons</figcaption></figure></div></div></div><div class="strip rev"><div class="track"><figure><img class="zoom" id="z-paul-personne" src="sig-paul-personne.jpg" data-full="sig-paul-personne-hd.jpg" alt="Paul Personne signe la guitare" loading="lazy" width="800" height="600"><figcaption>Paul Personne</figcaption></figure><figure><img class="zoom" id="z-renaud" src="sig-renaud.jpg" data-full="sig-renaud-hd.jpg" alt="Renaud signe la guitare" loading="lazy" width="800" height="600"><figcaption>Renaud</figcaption></figure><figure><img class="zoom" id="z-sam-sauvage" src="sig-sam-sauvage.jpg" data-full="sig-sam-sauvage-hd.jpg" alt="Sam Sauvage signe la guitare" loading="lazy" width="800" height="600"><figcaption>Sam Sauvage</figcaption></figure><figure><img class="zoom" id="z-tete" src="sig-tete.jpg" data-full="sig-tete-hd.jpg" alt="Tété signe la guitare" loading="lazy" width="800" height="600"><figcaption>Tété</figcaption></figure><figure><img class="zoom" id="z-thomas-dutronc" src="sig-thomas-dutronc.jpg" data-full="sig-thomas-dutronc-hd.jpg" alt="Thomas Dutronc signe la guitare" loading="lazy" width="800" height="600"><figcaption>Thomas Dutronc</figcaption></figure><figure><img class="zoom" id="z-voyou" src="sig-voyou.jpg" data-full="sig-voyou-hd.jpg" alt="Voyou signe la guitare" loading="lazy" width="800" height="600"><figcaption>Voyou</figcaption></figure><figure><img class="zoom" id="z-zazie" src="sig-zazie.jpg" data-full="sig-zazie-hd.jpg" alt="Zazie signe la guitare" loading="lazy" width="800" height="600"><figcaption>Zazie</figcaption></figure><figure><img class="zoom" id="z-fefe" src="sig-fefe.jpg" data-full="sig-fefe-hd.jpg" alt="Féfé signe la guitare" loading="lazy" width="800" height="600"><figcaption>Féfé</figcaption></figure><figure><img class="zoom" id="z-gaetan-roussel" src="sig-gaetan-roussel.jpg" data-full="sig-gaetan-roussel-hd.jpg" alt="Gaëtan Roussel signe la guitare" loading="lazy" width="800" height="600"><figcaption>Gaëtan Roussel</figcaption></figure><div class="dup" aria-hidden="true"><figure><img src="sig-paul-personne.jpg" alt="" data-z="z-paul-personne" loading="lazy" width="800" height="600"><figcaption>Paul Personne</figcaption></figure><figure><img src="sig-renaud.jpg" alt="" data-z="z-renaud" loading="lazy" width="800" height="600"><figcaption>Renaud</figcaption></figure><figure><img src="sig-sam-sauvage.jpg" alt="" data-z="z-sam-sauvage" loading="lazy" width="800" height="600"><figcaption>Sam Sauvage</figcaption></figure><figure><img src="sig-tete.jpg" alt="" data-z="z-tete" loading="lazy" width="800" height="600"><figcaption>Tété</figcaption></figure><figure><img src="sig-thomas-dutronc.jpg" alt="" data-z="z-thomas-dutronc" loading="lazy" width="800" height="600"><figcaption>Thomas Dutronc</figcaption></figure><figure><img src="sig-voyou.jpg" alt="" data-z="z-voyou" loading="lazy" width="800" height="600"><figcaption>Voyou</figcaption></figure><figure><img src="sig-zazie.jpg" alt="" data-z="z-zazie" loading="lazy" width="800" height="600"><figcaption>Zazie</figcaption></figure><figure><img src="sig-fefe.jpg" alt="" data-z="z-fefe" loading="lazy" width="800" height="600"><figcaption>Féfé</figcaption></figure><figure><img src="sig-gaetan-roussel.jpg" alt="" data-z="z-gaetan-roussel" loading="lazy" width="800" height="600"><figcaption>Gaëtan Roussel</figcaption></figure></div></div></div></div>
 </section>
 
-<section class="band boss" id="springsteen"><div class="wrap">
- <p class="kick">Lot vedette</p>
- <h2>La guitare signée par <em>Bruce Springsteen</em></h2>
- <p class="lead">Un objet rare, né d'une rencontre entre le Boss et les sapeurs-pompiers.</p>
- <div class="bgrid">
-  <figure class="bmain rv"><img class="zoom" src="bruce-guitare.jpg" width="640" height="427" alt="Bruce Springsteen, en veste de feu, dédicace une guitare entouré de sapeurs-pompiers et de l'Œuvre des Pupilles" loading="lazy"><figcaption>La dédicace, en coulisses</figcaption></figure>
-  <div class="btxt rv">
-   <p>En mai 2024, en marge de sa tournée européenne, Bruce Springsteen a reçu en coulisses une délégation de sapeurs-pompiers et de l'Œuvre des Pupilles.</p>
-   <p>Il a revêtu leur veste de feu, accepté leur casque, signé le drapeau de l'ODP et dédicacé cette guitare. Elle sera mise en vente le 8 mars, au profit des enfants de sapeurs-pompiers disparus.</p>
+<section class="band boss mlot" id="lot-4"><div class="wrap">
+ <p class="kick">Lot 4</p>
+ <h2>La guitare de <em>-M-</em></h2>
+ <p class="lead">Matthieu Chedid l'a dédicacée de sa main pour les pupilles des sapeurs-pompiers.</p>
+ <div class="mgrid">
+  <figure class="mmain rv"><img class="zoom" src="lot4-chedid-1.jpg" data-full="lot4-chedid-1-hd.jpg" width="700" height="800" alt="Matthieu Chedid dédicace sa guitare bleue" loading="lazy"></figure>
+  <div class="mside rv">
+   <img class="mlogo" src="logo-m.png" width="160" height="160" alt="-M-">
+   <div class="mthumbs"><figure><img class="zoom" src="lot4-chedid-2.jpg" data-full="lot4-chedid-2-hd.jpg" alt="Matthieu Chedid écrit sur la guitare" loading="lazy"></figure><figure><img class="zoom" src="lot4-chedid-3.jpg" data-full="lot4-chedid-3-hd.jpg" alt="Matthieu Chedid et la guitare dédicacée" loading="lazy"></figure></div>
    <a class="btn gold" href="#distance">Déposer une offre</a>
   </div>
  </div>
- <div class="bthumbs">
-  <figure class="rv"><img class="zoom" src="bruce-veste.jpg" alt="Remise de la veste de feu à Bruce Springsteen" loading="lazy"><figcaption>La veste de feu</figcaption></figure>
-  <figure class="rv"><img class="zoom" src="bruce-casque.jpg" alt="Bruce Springsteen tenant le casque de sapeur-pompier qui lui a été offert" loading="lazy" style="object-position:center 25%"><figcaption>Le casque</figcaption></figure>
-  <figure class="rv"><img class="zoom" src="bruce-drapeau.jpg" alt="Bruce Springsteen signe le drapeau de l'Œuvre des Pupilles" loading="lazy"><figcaption>Le drapeau de l'ODP</figcaption></figure>
- </div>
-</div>
-<div class="bwide"><figure class="rv"><img class="zoom" src="bruce-groupe.jpg" width="1800" height="1077" alt="Bruce Springsteen entouré des sapeurs-pompiers et de l'Œuvre des Pupilles devant la scène" loading="lazy"><figcaption>Le Boss <em>aux côtés</em> des sapeurs-pompiers</figcaption></figure></div>
-</section>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><img id="lbi" alt=""><p id="lbc"></p><button class="pv" id="lbp" aria-label="Photo précédente">‹</button><button class="nx" id="lbn" aria-label="Photo suivante">›</button><button class="x" id="lbx" aria-label="Fermer">×</button></div>
-
-<section class="band auction" id="encheres"><div class="wrap">
- <p class="kick">La vente aux enchères</p>
- <h2>Des pièces <em>uniques</em></h2>
- <p class="lead">Des objets qu'on ne trouve nulle part ailleurs, mis en vente au profit des pupilles.</p>
- <div class="agrid">
-  <div class="gfig rv" id="gfig" role="img" aria-label="Une guitare entourée des noms des 30 artistes qui l'ont signée"></div>
-  <div class="lots">
-   <div class="lot big rv"><span class="n">01</span><div><h3>La guitare des 30 signatures</h3><p>Dédicacée sur le plateau de « Taratata fête le Zénith – 1984 », enregistré au Zénith de Paris le 23 septembre 2026. <a href="#signatures" style="color:#e7d6a8">Voir les signatures</a></p><div class="names" id="mnames"></div></div><img class="lthumb zoom" src="sig-guitare-30.jpg" data-full="sig-guitare-30-hd.jpg" alt="La guitare des 30 signatures" loading="lazy" style="object-position:center 40%"></div>
-   <div class="lot big rv"><span class="n">02</span><div><h3>La guitare signée par Bruce Springsteen</h3><p>Dédicacée en coulisses de sa tournée européenne 2024, en présence des sapeurs-pompiers et de l'Œuvre des Pupilles. <a href="#springsteen" style="color:#e7d6a8">Voir les photos</a></p></div><img class="lthumb zoom" src="bruce-guitare.jpg" alt="Bruce Springsteen dédicace la guitare mise en vente" loading="lazy"></div>
-   <div class="lot rv"><span class="n">03</span><div><h3>Francis Cabrel</h3><p>Un objet lié à l'artiste.</p></div></div>
-   <div class="lot rv"><span class="n">04</span><div><h3>Michael Jones</h3><p>Un objet lié à l'artiste.</p></div></div>
-   <div class="lot rv"><span class="n">05</span><div><h3>-M-</h3><p>Un objet lié à Matthieu Chedid.</p></div></div>
-  </div>
- </div>
- <p class="fine" style="color:#9aa3e0">Le détail et les photos des lots seront publiés ici avant la vente. D'autres objets d'exception et d'autres surprises viendront enrichir la soirée.</p>
 </div></section>
+
+
 
 <section class="band soft" id="distance"><div class="wrap">
  <p class="kick">Ordres d'achat</p>
  <h2>Pas à Lyon <em>le 8 mars ?</em></h2>
  <p class="lead">La vente n'est pas retransmise en direct. Vous pouvez déposer à l'avance un ordre d'achat : le montant maximum que vous êtes prêt à offrir pour un lot.</p>
  <ol class="steps">
-  <li class="rv"><h3>Choisissez votre lot</h3><p>La guitare des 30 signatures, la guitare signée par Bruce Springsteen ou l'un des objets liés à Francis Cabrel, Michael Jones ou -M-.</p></li>
+  <li class="rv"><h3>Choisissez votre lot</h3><p>Parmi les lots présentés <a href="#encheres">dans la vente</a>.</p></li>
   <li class="rv"><h3>Envoyez votre offre</h3><p>Le lot, votre montant maximum et vos coordonnées, à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a>.</p></li>
   <li class="rv"><h3>Le soir de la vente</h3><p>Votre offre est portée en salle jusqu'à votre maximum. Si vous remportez le lot, nous vous contactons après la vente.</p></li>
  </ol>
@@ -567,7 +621,7 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
  <h2>Nos <em>partenaires</em></h2>
  <p class="lead">Le dîner des donateurs « Pour Eux » est placé sous la bienveillance de deux partenaires engagés aux côtés des pupilles des sapeurs-pompiers.</p>
  <div class="pgrid">
-  <div class="pcard rv"><div class="pl"><img src="logo-rhone.png" width="733" height="417" alt="Rhône, le Département" loading="lazy"></div><span class="pr">Partenaire · Lieu de la soirée</span><p>Le Département du Rhône offre le lieu de la soirée et accueille le dîner à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p><a href="https://www.rhone.fr/">rhone.fr</a></div>
+  <div class="pcard rv"><div class="pl"><img src="logo-rhone.png" width="733" height="417" alt="Rhône, le Département" loading="lazy"></div><span class="pr">Partenaire · Lieu de la soirée</span><p>Le Département du Rhône accueille les participants à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p><a href="https://www.rhone.fr/">rhone.fr</a></div>
   <div class="pcard rv"><div class="pl"><img src="logo-toques.png" alt="Les Toques Blanches Lyonnaises" loading="lazy"></div><span class="pr">Partenaire · Gastronomie</span><p>L'association de chefs fondée en 1936 réunit trois Meilleurs Ouvriers de France pour signer le menu du dîner.</p><a href="https://toques-blanches-lyonnaises.com/">toques-blanches-lyonnaises.com</a></div>
  </div>
 </div></section>
@@ -648,8 +702,7 @@ function guitar(){
  f.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${body}${small?"":labels}</svg>`;
  $("mnames").style.display=small?"flex":"";
 }
-{const m=$("mnames");N.forEach(n=>{const x=document.createElement("span");x.textContent=n;m.appendChild(x)})}
-const ro=new ResizeObserver(guitar);ro.observe($("gfig"));
+if($("gfig")){const m=$("mnames");N.forEach(n=>{const x=document.createElement("span");x.textContent=n;m.appendChild(x)});new ResizeObserver(guitar).observe($("gfig"))}
 /* apparitions */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
 document.querySelectorAll(".rv").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add("pre");io.observe(el)}});
