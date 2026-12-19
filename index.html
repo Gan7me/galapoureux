@@ -354,6 +354,15 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
 .strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 10px;background:linear-gradient(180deg,rgba(0,1,63,0),rgba(0,1,63,.9));font:500 clamp(14px,1.4vw,17px) Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;pointer-events:none}
 @media(max-width:800px){.sgrid{grid-template-columns:minmax(0,1fr)}.smain{max-width:320px}}
 @media(prefers-reduced-motion:reduce){.track{animation:none}.dup{display:none}.strip{overflow-x:auto}}
+
+/* intérieur du lieu (19/12) */
+.lgal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:1160px;margin:0 auto;padding:clamp(24px,4vw,40px) max(5vw,16px) clamp(40px,6vw,72px)}
+.lgal figure{margin:0;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(188,156,78,.35);transition:border-color .3s,transform .3s}
+.lgal figure:hover{border-color:var(--gold);transform:translateY(-3px)}
+.lgal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.lgal figure:hover img{transform:scale(1.05)}
+.lgal .credit{grid-column:1/-1;text-align:right;font:400 13px Oswald,sans-serif;letter-spacing:.06em;color:#9aa3e0}
+@media(max-width:800px){.lgal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 </style>
 </head>
 <body>
@@ -429,7 +438,14 @@ footer b{color:#fff;font:500 17px Oswald,sans-serif;text-transform:uppercase;let
 <section class="lieu" id="lieu"><figure><img src="lieu-nuit.jpg" width="1800" height="910" alt="L'Hôtel du Département du Rhône illuminé en bleu, blanc, rouge" loading="lazy"><div class="cap"><div class="wrap">
  <div><p class="kick">Le lieu</p><h2>L'Hôtel du <em>Département du Rhône</em></h2><p class="addr">18 rue de Bonnel · Lyon 3e</p></div>
  <p>Le Département du Rhône ouvre les portes de son hôtel, l'un des plus beaux palais de Lyon, pour accueillir le dîner des donateurs et la vente aux enchères du 8 mars 2027.</p>
-</div></div></figure></section>
+</div></div></figure>
+<div class="lgal">
+ <figure class="rv"><img class="zoom" src="lieu-salon.jpg" alt="Le grand salon de l'Hôtel du Département, ses lustres et son plafond peint" loading="lazy"></figure>
+ <figure class="rv"><img class="zoom" src="lieu-escalier.jpg" alt="L'escalier d'honneur et son tapis rouge" loading="lazy"></figure>
+ <figure class="rv"><img class="zoom" src="lieu-salons-enfilade.jpg" alt="Les salons en enfilade" loading="lazy"></figure>
+ <figure class="rv"><img class="zoom" src="lieu-escalier-2.jpg" alt="La cage de l'escalier d'honneur sous la verrière" loading="lazy"></figure>
+ <p class="credit">Photos intérieures © juanS83</p>
+</div></section>
 
 <section class="band" id="reserver"><div class="wrap">
  <p class="kick">Entreprises</p>
