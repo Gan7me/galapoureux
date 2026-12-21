@@ -396,6 +396,27 @@ a.lcard:hover .lv img{transform:scale(1.06)}
 .mthumbs img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .mthumbs figure:hover img{transform:scale(1.05)}
 @media(max-width:800px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* partenaire Fender (21/12) */
+.fender{background:#0b0b0d;color:#fff;position:relative;overflow:hidden}
+.fender::before{content:"";position:absolute;width:900px;height:900px;left:-300px;top:-300px;background:radial-gradient(closest-side,rgba(188,156,78,.16),rgba(188,156,78,0));pointer-events:none}
+.fender .wrap{position:relative}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:18px}
+.fword{font:700 clamp(54px,7vw,92px)/.9 Oswald,sans-serif;letter-spacing:.02em;color:var(--gold);margin:0 0 14px}
+.fender h2{color:#fff;font-size:clamp(26px,3vw,38px)}.fender h2 em{color:var(--gold);font-style:normal}
+.ftxt p{color:#d6d6dc;margin:0 0 12px}.ftxt .fword{color:var(--gold);margin:0 0 14px}.fender h2{margin:0 0 18px}
+.fquote{font:400 clamp(18px,1.8vw,22px)/1.45 Oswald,sans-serif;color:#e7d6a8!important;border-left:2px solid var(--gold);padding-left:16px;margin:22px 0 26px}
+.fmain{position:relative;margin:0}
+.fmain::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1.5px solid var(--gold);pointer-events:none}
+.fmain img{position:relative;display:block;width:100%;height:auto;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.fmain figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.65));font:400 13px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff;pointer-events:none}
+.fteles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(40px,6vw,64px)}
+.fteles figure{margin:0;background:#fff;display:flex;flex-direction:column;border:1px solid rgba(188,156,78,.3);transition:transform .3s,border-color .3s}
+.fteles figure:hover{transform:translateY(-4px);border-color:var(--gold)}
+.fteles img{display:block;width:100%;height:auto}
+.fteles figcaption{flex:1;background:#0b0b0d;padding:10px 12px;font:400 12px/1.3 Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d6d6dc}
+.fender .credit{text-align:right;font:400 12px Oswald,sans-serif;letter-spacing:.08em;color:#8a8a95;margin-top:14px}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}.fteles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -499,6 +520,24 @@ a.lcard:hover .lv img{transform:scale(1.06)}
 </div></section>
 
 
+
+<section class="band fender" id="fender"><div class="wrap">
+ <p class="kick">Partenaire de la vente</p>
+ <div class="fgrid">
+  <div class="ftxt rv">
+   <p class="fword">Fender</p>
+   <h2>Quand la légende du rock rencontre <em>la solidarité</em></h2>
+   <p>Depuis sa création en Californie en 1946 par Leo Fender, Fender incarne l'histoire de la musique moderne. Ses guitares mythiques, la Telecaster et la Stratocaster, ont accompagné les plus grands artistes et marqué des générations de musiciens à travers le monde.</p>
+   <p>En 2026, Fender a célébré les 75 ans de sa légendaire Telecaster, associée notamment à Keith Richards, Bruce Springsteen et George Harrison.</p>
+   <p>Partenaire du dîner « Pour Eux » du 8 mars 2027 à Lyon, Fender s'associe à cette mobilisation exceptionnelle du monde artistique au profit des orphelins et des familles de sapeurs-pompiers.</p>
+   <p class="fquote">Parce que la musique a aussi le pouvoir de rassembler, de transmettre et de protéger.</p>
+   <a class="btn gold" href="https://fr.fender.com/" target="_blank" rel="noopener">Découvrir Fender</a>
+  </div>
+  <figure class="fmain rv"><img class="zoom" src="fender-collection.jpg" alt="Trois Telecaster de la collection du 75e anniversaire" loading="lazy" width="1400" height="1050"><figcaption>Collection Telecaster 75e anniversaire</figcaption></figure>
+ </div>
+ <div class="fteles"><figure><img src="fender-tele-1.jpg" alt="Telecaster 75e anniversaire Vintera Road Worn 1951" loading="lazy" width="900" height="506"><figcaption>Vintera Road Worn 1951</figcaption></figure><figure><img src="fender-tele-2.jpg" alt="Telecaster 75e anniversaire American Ultra II" loading="lazy" width="900" height="506"><figcaption>American Ultra II</figcaption></figure><figure><img src="fender-tele-3.jpg" alt="Telecaster 75e anniversaire American Professional Custom" loading="lazy" width="900" height="506"><figcaption>American Professional Custom</figcaption></figure><figure><img src="fender-tele-4.jpg" alt="Telecaster 75e anniversaire American Professional Classic Cabronita" loading="lazy" width="900" height="506"><figcaption>American Professional Classic Cabronita</figcaption></figure><figure><img src="fender-tele-5.jpg" alt="Telecaster 75e anniversaire Player II" loading="lazy" width="900" height="506"><figcaption>Player II</figcaption></figure></div>
+ <p class="credit">Photos © Fender</p>
+</div></section>
 
 <section class="band auction" id="encheres"><div class="wrap">
  <p class="kick">La vente aux enchères</p>
