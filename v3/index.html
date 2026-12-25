@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pour Eux — Dîner de gala et vente aux enchères, 8 mars 2027, Lyon</title>
+<meta name="description" content="Dîner de gala au profit des pupilles des sapeurs-pompiers : trois Meilleurs Ouvriers de France, des guitares signées par Bruce Springsteen, -M- et plus de vingt artistes. Lundi 8 mars 2027, Hôtel du Département, Lyon.">
+<link rel="preload" href="assets/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bodoni Moda";src:url(assets/bodoni-moda-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(assets/bodoni-moda-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(assets/bodoni-moda-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(assets/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(assets/hanken-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(assets/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+ --ultra:#0b1180;      /* bleu du visuel officiel */
+ --abyss:#04062e;      /* nuit profonde */
+ --brass:#c9a24f;      /* laiton */
+ --paper:#f4efe4;      /* carton d'invitation */
+ --ember:#e2572b;      /* braise, usage rare */
+ --mist:#b8bde6;
+ --serif:"Bodoni Moda",Didot,Georgia,serif;
+ --sans:"Hanken Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--abyss);color:#fff;font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
+.wrap{width:min(1320px,100% - 2*clamp(20px,5vw,64px));margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.02em}
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(0,0)}}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:0 30px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background .3s,color .3s,transform .3s}
+.btn-brass{background:var(--brass);color:var(--abyss)}.btn-brass:hover{background:#e0bd6c}
+.btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5);background:transparent}.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--brass);color:var(--brass)}
+.btn-ink{background:var(--abyss);color:var(--paper)}.btn-ink:hover{background:var(--ultra)}
+
+/* barre */
+.bar{position:fixed;inset:0 0 auto;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,5vw,64px);mix-blend-mode:difference;pointer-events:none}
+.bar>*{pointer-events:auto}
+.mark{font:500 22px var(--serif);text-decoration:none;color:#fff}
+.bar nav{display:flex;gap:28px;font-size:15px}
+.bar nav a{text-decoration:none;color:#fff}
+.cta{position:fixed;top:14px;right:clamp(20px,5vw,64px);z-index:61}
+@media(max-width:860px){.bar nav{display:none}}
+
+/* HERO : le titre-fenêtre */
+.hero{position:relative;height:200vh;background:var(--ultra)}
+.hero-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.hero-bg{position:absolute;inset:0;opacity:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(4,6,46,.62),rgba(4,6,46,.88))}
+.title{position:relative;text-align:center;line-height:.8;will-change:transform}
+.title .w{display:block;font:400 clamp(110px,24vw,380px)/.78 var(--serif);letter-spacing:-.045em;color:transparent;-webkit-background-clip:text;background-clip:text;background-size:cover;background-position:center}
+.title .w2{font-style:italic;margin-top:-.04em}
+.layer{position:absolute;inset:0;transition:opacity 1.6s ease}
+.layer:not(.on){opacity:0}
+.hero-meta{position:absolute;left:0;right:0;bottom:clamp(28px,6vh,64px);display:flex;justify-content:space-between;align-items:end;gap:24px;padding-inline:clamp(20px,5vw,64px);flex-wrap:wrap}
+.hero-meta p{margin:0;max-width:30ch;font-size:clamp(16px,1.5vw,19px);line-height:1.45;color:#e7e9ff}
+.hero-meta .when{font:400 clamp(22px,2.4vw,32px)/1.15 var(--serif);color:#fff;max-width:none}
+.hero-meta .acts{display:flex;gap:10px;flex-wrap:wrap}
+.statement{position:absolute;inset:0;display:grid;place-items:center;padding:0 clamp(20px,6vw,90px);opacity:0;pointer-events:none}
+.statement p{font:400 clamp(30px,4.4vw,66px)/1.12 var(--serif);text-align:center;max-width:22ch;margin:0;text-wrap:balance}
+@media(max-width:700px){.hero-meta{flex-direction:column;align-items:flex-start}}
+
+/* PROGRAMME horizontal */
+.prog{position:relative;background:var(--abyss)}
+.prog-pin{height:100vh;overflow:hidden;display:flex;align-items:center}
+.prog-track{display:flex;gap:clamp(20px,3vw,40px);padding-inline:clamp(20px,5vw,64px);will-change:transform}
+.prog-intro{flex:0 0 min(520px,80vw);align-self:center;padding-right:4vw}
+.prog-intro h2{font-size:clamp(46px,6vw,96px);line-height:.95}
+.prog-intro p{color:var(--mist);max-width:34ch;margin:22px 0 0}
+.panel{flex:0 0 min(78vw,980px);height:min(74vh,720px);position:relative;border-radius:4px;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;background:#0a0d45}
+.panel figure{margin:0;position:relative;overflow:hidden}
+.panel figure img{width:100%;height:100%;object-fit:cover}
+.panel .txt{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:flex-end}
+.panel .hour{font:400 clamp(90px,12vw,190px)/.8 var(--serif);color:var(--brass);letter-spacing:-.04em}
+.panel .hour.ico{line-height:1}
+.panel h3{font-size:clamp(30px,3vw,46px);line-height:1;margin:18px 0 14px}
+.panel p{margin:0;color:#d9dcf6;max-width:32ch}
+.chefgrid{display:grid;grid-template-columns:1fr 1fr;height:100%}
+.chefgrid img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){
+ .prog-pin{height:auto;display:block;padding:90px 0}
+ .prog-track{flex-direction:column;transform:none!important}
+ .prog-intro{flex:none;padding:0}
+ .panel{flex:none;width:100%;height:auto;grid-template-columns:minmax(0,1fr)}
+ .panel figure{aspect-ratio:4/3}
+}
+
+/* LOT 1 */
+.boss{position:relative;min-height:115vh;display:flex;align-items:flex-end;overflow:hidden}
+.boss>img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:40% 40%}
+.boss::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,46,0) 35%,rgba(4,6,46,.94))}
+.boss .wrap{position:relative;z-index:1;padding-bottom:clamp(50px,9vh,110px);display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,60px);align-items:end}
+.boss .num{font:400 clamp(140px,22vw,320px)/.75 var(--serif);color:transparent;-webkit-text-stroke:1.5px var(--brass)}
+.boss h2{font-size:clamp(40px,5.6vw,88px);line-height:.95;max-width:14ch}
+.boss p{color:#e3e5fb;max-width:46ch;margin:20px 0 26px}
+.boss .acts{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:700px){.boss .wrap{grid-template-columns:minmax(0,1fr)}.boss .num{font-size:120px}}
+
+/* CATALOGUE */
+.cat{padding:clamp(100px,14vw,180px) 0 clamp(80px,10vw,140px);background:var(--abyss)}
+.cat-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.cat-head h2{font-size:clamp(46px,6vw,96px);line-height:.95}
+.cat-head p{color:var(--mist);max-width:40ch;margin:0;justify-self:end}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.16)}
+.row{border-bottom:1px solid rgba(255,255,255,.16)}
+.row button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,.7fr) 120px;gap:20px;align-items:baseline;padding:26px 0;cursor:pointer;transition:padding .4s,color .3s}
+.row button:hover,.row button:focus-visible{padding-left:18px;color:var(--brass)}
+.row .n{font:400 22px var(--serif);color:var(--brass)}
+.row .t{font:400 clamp(26px,3vw,44px)/1.05 var(--serif)}
+.row .a{color:var(--mist);font-size:16px}
+.row .go{justify-self:end;font-size:15px;color:var(--mist)}
+.row.soon button{cursor:default}.row.soon button:hover{padding-left:0;color:inherit}
+.row .thumb{display:none}
+.peek{position:fixed;top:0;left:0;width:300px;aspect-ratio:4/5;pointer-events:none;z-index:70;border-radius:4px;overflow:hidden;opacity:0;transform:translate(-50%,-50%) scale(.85);transition:opacity .3s,transform .3s}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.peek img{width:100%;height:100%;object-fit:cover}
+.signers{margin-top:clamp(50px,7vw,90px);font:400 clamp(22px,2.6vw,36px)/1.35 var(--serif);color:#e8eaff;max-width:36ch}
+.signers em{color:var(--brass)}
+.fender{margin-top:22px;color:var(--mist);font-size:16px}
+.fender a{color:#fff}
+@media(max-width:860px){
+ .cat-head{grid-template-columns:minmax(0,1fr)}.cat-head p{justify-self:start}
+ .row button{grid-template-columns:64px minmax(0,1fr);row-gap:4px}
+ .row .a{grid-column:2}.row .go{display:none}
+ .row .thumb{display:block;grid-column:1/-1;aspect-ratio:16/9;overflow:hidden;border-radius:4px;margin-top:10px}
+ .row .thumb img{width:100%;height:100%;object-fit:cover}
+ .peek{display:none}
+}
+
+/* CHEFS */
+.chefs{background:var(--paper);color:var(--abyss);padding:clamp(100px,13vw,170px) 0}
+.chefs h2{font-size:clamp(44px,5.6vw,90px);line-height:.95;max-width:15ch}
+.chefs .lead{max-width:52ch;color:#3c3f6b;margin:24px 0 clamp(50px,7vw,90px)}
+.brigade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.cook figure{margin:0 0 18px;aspect-ratio:3/4;overflow:hidden;border-radius:4px;background:#e2d9c4}
+.cook img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.cook:hover img{filter:none}
+.cook h3{font-size:clamp(24px,2.2vw,32px);line-height:1.05}
+.cook p{margin:8px 0 0;color:#4a4d77;font-size:16px}
+.cook .role{color:#8a6a2a;font-size:15px;margin:0 0 6px}
+.chefs .foot{margin-top:50px;color:#4a4d77;font-size:16px}.chefs .foot a{color:var(--abyss)}
+@media(max-width:860px){.brigade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* LIEU */
+.place{position:relative;height:110vh;overflow:hidden;display:flex;align-items:center}
+.place>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.place::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,6,46,.9),rgba(4,6,46,.2) 70%)}
+.place .wrap{position:relative;z-index:1}
+.place h2{font-size:clamp(44px,6vw,100px);line-height:.92;max-width:11ch}
+.place p{max-width:38ch;color:#e3e5fb;margin:24px 0 0}
+
+/* INVITATION */
+.invite{background:var(--ultra);padding:clamp(100px,13vw,170px) 0}
+.invite-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.invite h2{font-size:clamp(44px,5.6vw,90px);line-height:.95}
+.invite .lead{color:#dfe2ff;max-width:40ch;margin:24px 0 0}
+.card{background:var(--paper);color:var(--abyss);border-radius:4px;padding:clamp(28px,4vw,56px);position:relative;box-shadow:0 50px 100px -30px rgba(0,0,0,.6);transform:rotate(-1.2deg)}
+.card::before{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,79,.7);pointer-events:none;border-radius:2px}
+.card .cr{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid #d9ceb5}
+.card .cr:first-of-type{padding-top:0}
+.card h3{font-size:clamp(26px,2.6vw,36px)}
+.card .sub{font-size:15px;color:#55587e;margin-top:4px}
+.card .price{font:400 clamp(36px,4vw,56px)/1 var(--serif);white-space:nowrap;text-align:right}
+.card .net{display:block;font:400 14px var(--sans);color:#8a6a2a;margin-top:6px}
+.card .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.card small{display:block;margin-top:22px;font-size:13.5px;color:#55587e;line-height:1.5}
+.card small a{color:var(--abyss)}
+@media(max-width:860px){.invite-grid{grid-template-columns:minmax(0,1fr)}.card{transform:none}}
+
+/* CAUSE */
+.cause{padding:clamp(110px,14vw,190px) 0;text-align:center;position:relative;overflow:hidden}
+.cause::before{content:"";position:absolute;left:50%;top:60%;width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(226,87,43,.16),transparent);pointer-events:none}
+.cause blockquote{position:relative;margin:0 auto;font:400 clamp(36px,5vw,78px)/1.04 var(--serif);max-width:18ch;text-wrap:balance}
+.cause blockquote span{font-style:italic;color:var(--brass)}
+.cause p{position:relative;color:var(--mist);max-width:50ch;margin:30px auto 0}
+.figs{position:relative;display:flex;justify-content:center;gap:clamp(30px,7vw,110px);margin-top:clamp(50px,7vw,80px);flex-wrap:wrap}
+.figs div{min-width:150px}
+.figs b{display:block;font:400 clamp(48px,5vw,76px)/1 var(--serif);color:#fff}
+.figs span{color:var(--mist);font-size:15px}
+
+/* PARTENAIRES */
+.partners{background:var(--paper);padding:60px 0}
+.partners p{text-align:center;color:#55587e;margin:0 0 30px;font-size:15px}
+.plogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(30px,6vw,90px)}
+.plogos img{height:72px;width:auto;mix-blend-mode:multiply}
+.plogos .fw{font:500 36px var(--serif);text-decoration:none;color:var(--abyss)}
+
+/* INFOS */
+.infos{padding:clamp(90px,12vw,150px) 0}
+.infos-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px)}
+.infos h2{font-size:clamp(40px,4.6vw,70px);line-height:.95;margin-bottom:30px}
+details{border-top:1px solid rgba(255,255,255,.16);padding:22px 0}
+details:last-of-type{border-bottom:1px solid rgba(255,255,255,.16)}
+summary{cursor:pointer;list-style:none;font:400 clamp(21px,1.8vw,25px)/1.25 var(--serif);display:flex;justify-content:space-between;gap:24px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);color:var(--brass);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:#cdd1f0;margin:14px 0 0;font-size:16.5px;max-width:52ch}
+details a{color:var(--brass)}
+.reach a{display:block;font:400 clamp(30px,3.4vw,52px)/1.15 var(--serif);text-decoration:none;margin-bottom:10px;word-break:break-word}
+.reach a:hover{color:var(--brass)}.reach a.btn{display:inline-flex;font:600 16px var(--sans);margin:0}.reach a.btn:hover{color:var(--abyss)}
+.reach p{color:var(--mist);margin:16px 0 30px}
+
+@media(max-width:860px){.infos-grid{grid-template-columns:minmax(0,1fr)}}
+/* PIED */
+.end{border-top:1px solid rgba(255,255,255,.12);padding:40px 0 120px;overflow:hidden}
+.end .big{font:400 clamp(80px,18vw,280px)/.8 var(--serif);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(201,162,79,.55);white-space:nowrap}
+.end .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;color:var(--mist);font-size:14px;margin-top:30px}
+
+/* barre mobile */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:65;display:none;gap:8px}
+.dock .btn{flex:1;min-height:50px}
+@media(max-width:700px){.dock{display:flex}.cta{display:none}}
+
+/* fiche lot */
+dialog{border:0;padding:0;background:var(--abyss);color:#fff;width:min(1100px,94vw);max-height:92vh;border-radius:4px;box-shadow:0 60px 140px rgba(0,0,0,.7)}
+dialog::backdrop{background:rgba(2,3,20,.82);backdrop-filter:blur(8px)}
+.sheet{display:grid;grid-template-columns:1.15fr .85fr;min-height:min(640px,86vh)}
+.sheet .pic{background:#000;position:relative;display:grid;place-items:center}
+.sheet .pic img{width:100%;height:100%;max-height:86vh;object-fit:contain}
+.dots{position:absolute;left:16px;bottom:16px;display:flex;gap:8px}
+.dots button{width:56px;height:56px;padding:0;border:2px solid transparent;border-radius:3px;overflow:hidden;cursor:pointer;background:#111}
+.dots button[aria-current="true"]{border-color:var(--brass)}
+.dots img{width:100%;height:100%;object-fit:cover}
+.sheet .body{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;gap:16px;overflow:auto}
+.sheet .ln{font:400 20px var(--serif);color:var(--brass)}
+.sheet h3{font-size:clamp(32px,3.4vw,50px);line-height:1}
+.sheet p{margin:0;color:#d9dcf6}
+.sheet .extra{color:var(--mist);font-size:15.5px}
+.sheet .btn{margin-top:auto;align-self:flex-start}
+.close{position:absolute;top:14px;right:14px;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:rgba(4,6,46,.8);color:#fff;font-size:24px;cursor:pointer}
+@media(max-width:800px){.sheet{grid-template-columns:minmax(0,1fr)}.sheet .pic img{max-height:50vh}}
+
+@media(prefers-reduced-motion:reduce){
+ .grain{animation:none}.layer{transition:none}
+ .hero{height:auto}.hero-stage{position:relative}
+ .hero-bg,.statement{display:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="bar">
+ <a class="mark" href="#top">Pour Eux</a>
+ <nav aria-label="Sections"><a href="#programme">La soirée</a><a href="#lots">Les lots</a><a href="#chefs">Les chefs</a><a href="#reserver">Réserver</a><a href="#infos">Infos</a></nav>
+ <span></span>
+</header>
+<a class="btn btn-brass cta" href="#reserver" style="min-height:46px;padding:0 22px;font-size:15px;z-index:61">Réserver</a>
+
+<main id="top">
+<section class="hero" aria-label="Pour Eux, dîner de gala">
+ <div class="hero-stage">
+  <div class="hero-bg" id="heroBg"><img src="../lieu-salon.jpg" alt=""></div>
+  <h1 class="title" id="title" aria-label="Pour Eux">
+   <span class="layer on" aria-hidden="true"><span class="w" style="background-image:url(../lieu-salon.jpg)">Pour</span><span class="w w2" style="background-image:url(../lieu-salon.jpg)">Eux</span></span>
+   <span class="layer" aria-hidden="true"><span class="w" style="background-image:url(../bruce-guitare.jpg)">Pour</span><span class="w w2" style="background-image:url(../bruce-guitare.jpg)">Eux</span></span>
+   <span class="layer" aria-hidden="true"><span class="w" style="background-image:url(../lot4-guitare.jpg);background-position:50% 60%">Pour</span><span class="w w2" style="background-image:url(../lot4-guitare.jpg);background-position:50% 60%">Eux</span></span>
+   <span class="layer" aria-hidden="true"><span class="w" style="background-image:url(../lieu-nuit.jpg)">Pour</span><span class="w w2" style="background-image:url(../lieu-nuit.jpg)">Eux</span></span>
+   <span style="visibility:hidden"><span class="w">Pour</span><span class="w w2">Eux</span></span>
+  </h1>
+  <div class="hero-meta" id="heroMeta">
+   <p class="when">Lundi 8 mars 2027<br>Hôtel du Département, Lyon</p>
+   <p>Dîner de gala et vente aux enchères au profit des pupilles des sapeurs-pompiers de France.</p>
+   <div class="acts"><a class="btn btn-brass" href="#reserver">Réserver ma place</a><a class="btn btn-ghost" href="#lots">Voir les lots</a></div>
+  </div>
+  <div class="statement" id="statement"><p>Un palais lyonnais, trois Meilleurs Ouvriers de France en cuisine, des guitares de légende mises aux enchères. Une seule soirée, pour eux.</p></div>
+ </div>
+</section>
+
+<section class="prog" id="programme" aria-label="Le programme de la soirée">
+ <div class="prog-pin" id="progPin">
+  <div class="prog-track" id="progTrack">
+   <div class="prog-intro"><h2>Le 8 mars, en trois temps</h2><p>Du premier verre au dernier coup de marteau, une soirée pensée pour que chaque invité ait envie de donner.</p></div>
+   <article class="panel"><figure><img src="../lieu-salons-enfilade.jpg" alt="Les salons de l'Hôtel du Département" loading="lazy"></figure><div class="txt"><span class="hour">19h</span><h3>Cocktail dans les salons</h3><p>Accueil dans un palais lyonnais, exposition photos, performances artistiques et musicales.</p></div></article>
+   <article class="panel"><figure><div class="chefgrid"><img src="../chef-marguin.jpg" alt="" loading="lazy"><img src="../chef-viola.jpg" alt="" loading="lazy"><img src="../chef-viannay.jpg" alt="" loading="lazy"><img src="../chef-taton.jpg" alt="" loading="lazy"></div></figure><div class="txt"><span class="hour">20h</span><h3>Le dîner des grands chefs</h3><p>Un menu signé par trois Meilleurs Ouvriers de France, réunis par les Toques Blanches Lyonnaises.</p></div></article>
+   <article class="panel"><figure><img src="../sig-guitare-30.jpg" alt="La guitare signée par plus de vingt artistes" loading="lazy"></figure><div class="txt"><span class="hour ico" aria-hidden="true"><svg viewBox="0 0 48 48" width="1em" height="1em" style="font-size:clamp(80px,9vw,130px)"><g transform="rotate(-40 22 20)" fill="currentColor"><rect x="9" y="8" width="22" height="11" rx="2.5"/><rect x="6" y="6.5" width="4" height="14" rx="1.5"/><rect x="30" y="6.5" width="4" height="14" rx="1.5"/><rect x="18.5" y="19" width="3.5" height="24" rx="1.7"/></g><rect x="26" y="40" width="18" height="5" rx="2" fill="currentColor"/></svg></span><h3>La vente aux enchères</h3><p>Guitares dédicacées, casques graffés, pièces uniques : des objets qu'on ne trouve nulle part ailleurs.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="boss" aria-label="Lot 1, la guitare signée par Bruce Springsteen">
+ <img src="../bruce-guitare.jpg" alt="Bruce Springsteen, en veste de feu, dédicace la guitare" loading="lazy" id="bossImg">
+ <div class="wrap">
+  <span class="num" aria-hidden="true">1</span>
+  <div>
+   <h2>La guitare signée par Bruce Springsteen</h2>
+   <p>En mai 2025, le Boss a reçu spécialement l'Œuvre des Pupilles en coulisses. Il a enfilé leur veste de feu et dédicacé cette guitare pour les enfants des sapeurs-pompiers disparus.</p>
+   <div class="acts"><button class="btn btn-brass" type="button" data-lot="1">Voir le lot</button><a class="btn btn-ghost" href="#infos">Déposer une offre</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="cat" id="lots" aria-label="Les lots de la vente">
+ <div class="wrap">
+  <div class="cat-head"><h2>Le catalogue de la vente</h2><p>Onze lots, onze rencontres entre un artiste et les pupilles. Ouvrez un lot pour voir ses photos.</p></div>
+  <ol class="rows" id="rows"></ol>
+  <p class="signers">Ils ont signé pour les pupilles : <em>Bruce Springsteen</em>, <em>-M-</em>, Renaud, Zazie, Julien Clerc, Thomas Dutronc, Louis Bertignac, Gaëtan Roussel, Paul Personne, Kay One et plus de vingt autres.</p>
+  <p class="fender">Fender, partenaire de la vente, aux côtés des pupilles. <a href="https://fr.fender.com/" target="_blank" rel="noopener">fender.com</a></p>
+ </div>
+ <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+</section>
+
+<section class="chefs" id="chefs" aria-label="Les chefs">
+ <div class="wrap">
+  <h2>Trois Meilleurs Ouvriers de France en cuisine</h2>
+  <p class="lead">Réunis par le chef Christophe Marguin, président des Toques Blanches Lyonnaises, avec C‑Gastronomie pour la réalisation.</p>
+  <div class="brigade">
+   <div class="cook"><figure><img src="../chef-marguin.jpg" alt="Christophe Marguin" loading="lazy"></figure><p class="role">Président des Toques Blanches Lyonnaises</p><h3>Christophe Marguin</h3><p>Le Président, maison familiale depuis quatre générations.</p></div>
+   <div class="cook"><figure><img src="../chef-viola.jpg" alt="Joseph Viola" loading="lazy"></figure><p class="role">Meilleur Ouvrier de France</p><h3>Joseph Viola</h3><p>Daniel et Denise, le bouchon lyonnais réinventé.</p></div>
+   <div class="cook"><figure><img src="../chef-viannay.jpg" alt="Mathieu Viannay" loading="lazy"></figure><p class="role">Meilleur Ouvrier de France</p><h3>Mathieu Viannay</h3><p>La Mère Brazier, monument de la gastronomie lyonnaise.</p></div>
+   <div class="cook"><figure><img src="../chef-taton.jpg" alt="Joannic Taton" loading="lazy"></figure><p class="role">Meilleur Ouvrier de France</p><h3>Joannic Taton</h3><p>Pâtissier de l'Institut Lyfe. Il signe le dessert.</p></div>
+  </div>
+  <p class="foot">Menu dévoilé prochainement. <a href="https://toques-blanches-lyonnaises.com/" target="_blank" rel="noopener">Les Toques Blanches Lyonnaises</a></p>
+ </div>
+</section>
+
+<section class="place" aria-label="Le lieu">
+ <img src="../lieu-nuit.jpg" alt="L'Hôtel du Département du Rhône illuminé en bleu, blanc, rouge" loading="lazy" id="placeImg">
+ <div class="wrap"><h2>Un palais au cœur de Lyon</h2><p>Le Département du Rhône accueille les participants à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p></div>
+</section>
+
+<section class="invite" id="reserver" aria-label="Réserver">
+ <div class="wrap invite-grid">
+  <div>
+   <h2>Votre place est un don</h2>
+   <p class="lead">Chaque place, chaque table finance l'accompagnement des pupilles. Le cocktail, le dîner et la vente aux enchères sont inclus.</p>
+  </div>
+  <div class="card">
+   <div class="cr"><div><h3>Une table de dix</h3><p class="sub">Pour recevoir clients, partenaires ou équipes, avec un sapeur-pompier à votre table si vous le souhaitez.</p></div><div class="price">5 000 €<span class="net">2 000 € après réduction d'impôt*</span></div></div>
+   <div class="cr"><div><h3>Une place</h3><p class="sub">Cocktail, dîner et vente aux enchères.</p></div><div class="price">500 €<span class="net">200 € après réduction d'impôt*</span></div></div>
+   <div class="cr"><div><h3>Un don</h3><p class="sub">Vous ne serez pas là ? Soutenez les pupilles à distance.</p></div><div class="price">Libre</div></div>
+   <div class="acts">
+    <a class="btn btn-ink" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/evenements/pour-eux-diner-solidaire-au-profit-des-pupilles-des-sapeurs-pompiers-de-france" target="_blank" rel="noopener">Réserver une table ou une place</a>
+    <a class="btn btn-ghost" style="color:var(--abyss);box-shadow:inset 0 0 0 1.5px var(--abyss)" href="https://www.helloasso.com/associations/union-des-sapeurs-pompiers-du-departement-du-rhone-et-de-la-metropole-de-lyon/formulaires/1" target="_blank" rel="noopener">Faire un don</a>
+   </div>
+   <small>* Sous réserve d'éligibilité. Reçu fiscal sur demande. Paiement par carte via HelloAsso, ou par virement à l'ordre de l'UDMSP 69 avec le <a href="../invitation-pour-eux.pdf">bulletin de réservation</a>, à renvoyer avec l'avis de virement à <a href="mailto:prisme@prisme-europe.com">prisme@prisme-europe.com</a>.</small>
+  </div>
+ </div>
+</section>
+
+<section class="cause" aria-label="Au profit de l'Œuvre des Pupilles">
+ <div class="wrap">
+  <blockquote>Ils ont perdu un parent qui sauvait des vies. <span>Ensemble, aidons-les à construire la leur.</span></blockquote>
+  <p>Créée en 1926 par les sapeurs-pompiers eux-mêmes, l'Œuvre des Pupilles accompagne les enfants des sapeurs-pompiers disparus jusqu'à leur vie d'adulte. Toute la soirée lui est dédiée.</p>
+  <div class="figs"><div><b>1 755</b><span>orphelins accompagnés</span></div><div><b>1928</b><span>reconnue d'utilité publique</span></div><div><b>100 %</b><span>des fonds pour les pupilles</span></div></div>
+ </div>
+</section>
+
+<section class="partners" aria-label="Partenaires">
+ <div class="wrap">
+  <p>Avec le soutien du Département du Rhône, des Toques Blanches Lyonnaises, de C‑Gastronomie et de Fender</p>
+  <div class="plogos">
+   <a href="https://www.rhone.fr/" target="_blank" rel="noopener"><img src="../logo-rhone.png" alt="Département du Rhône" loading="lazy"></a>
+   <a href="https://toques-blanches-lyonnaises.com/" target="_blank" rel="noopener"><img src="../logo-toques.png" alt="Les Toques Blanches Lyonnaises" loading="lazy"></a>
+   <a href="https://www.c-gastronomie.fr/" target="_blank" rel="noopener"><img src="../logo-cgastronomie.jpg" alt="C-Gastronomie" loading="lazy"></a>
+   <a class="fw" href="https://fr.fender.com/" target="_blank" rel="noopener">Fender</a>
+  </div>
+ </div>
+</section>
+
+<section class="infos" id="infos" aria-label="Informations pratiques">
+ <div class="wrap infos-grid">
+  <div>
+   <h2>Bon à savoir</h2>
+   <details><summary>Je ne serai pas à Lyon : puis-je enchérir ?</summary><p>Oui. Déposez à l'avance un ordre d'achat : le numéro du lot et votre montant maximum, à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a>. Votre offre est portée en salle le soir de la vente et nous vous prévenons si vous remportez le lot.</p></details>
+   <details><summary>Mon entreprise peut-elle obtenir un reçu fiscal ?</summary><p>Oui, sur demande. Indiquez la dénomination sociale, le numéro SIREN et la forme juridique de la société.</p></details>
+   <details><summary>Peut-on avoir un sapeur-pompier à sa table ?</summary><p>Oui. En réservant une table de dix, vous pouvez demander qu'un représentant des Sapeurs-Pompiers de France soit parmi vos invités.</p></details>
+   <details><summary>Je souhaite offrir un lot pour la vente</summary><p>Avec plaisir. Écrivez-nous à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a> en décrivant l'objet ou l'expérience.</p></details>
+  </div>
+  <div class="reach">
+   <h2>Nous écrire ou nous appeler</h2>
+   <a href="tel:+33762454838">07 62 45 48 38</a>
+   <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a>
+   <p>Le téléphone répond 24h/24. Pour une table, une offre à distance, un don ou un lot à proposer.</p>
+   <a class="btn btn-brass" href="#reserver" style="font:600 16px var(--sans)">Réserver ma place</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="end">
+ <div class="wrap">
+  <div class="big" aria-hidden="true">8 mars 2027</div>
+  <div class="meta"><span>Pour Eux, Hôtel du Département, 18 rue de Bonnel, 69003 Lyon</span><span>Au profit de l'Œuvre des Pupilles des sapeurs-pompiers de France. Photos intérieures © juanS83</span></div>
+ </div>
+</footer>
+
+<div class="dock"><a class="btn btn-brass" href="#reserver">Réserver</a><a class="btn btn-ghost" href="#lots" style="background:rgba(4,6,46,.9)">Les lots</a></div>
+
+<dialog id="sheet" aria-labelledby="sTitle">
+ <button class="close" type="button" aria-label="Fermer">×</button>
+ <div class="sheet">
+  <div class="pic"><img id="sImg" alt=""><div class="dots" id="sDots"></div></div>
+  <div class="body"><span class="ln" id="sNum"></span><h3 id="sTitle"></h3><p id="sTxt"></p><p class="extra" id="sExtra"></p><a class="btn btn-brass" href="#infos" id="sOffer">Déposer une offre</a></div>
+ </div>
+</dialog>
+
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script src="assets/lenis.min.js"></script>
+<script>
+const LOTS=[
+ {n:1,t:"La guitare signée par Bruce Springsteen",a:"Bruce Springsteen",img:["bruce-guitare.jpg"],txt:"En mai 2025, Bruce Springsteen a reçu spécialement l'Œuvre des Pupilles en coulisses. Il a revêtu leur veste de feu et dédicacé cette guitare pour les enfants des sapeurs-pompiers disparus."},
+ {n:2,t:"La guitare des artistes",a:"Plus de vingt signatures",img:["sig-guitare-30.jpg","sig-renaud.jpg","sig-zazie.jpg","sig-julien-clerc.jpg","sig-thomas-dutronc.jpg"],full:["sig-guitare-30-hd.jpg","sig-renaud-hd.jpg","sig-zazie-hd.jpg","sig-julien-clerc-hd.jpg","sig-thomas-dutronc-hd.jpg"],txt:"Le 23 septembre 2026, en coulisses de « Taratata fête le Zénith – 1984 », plus de vingt artistes ont signé la même guitare, un par un.",x:"Parmi eux : Renaud, Zazie, Julien Clerc, Thomas Dutronc, Louis Bertignac, Gaëtan Roussel, Paul Personne, Mentissa, Hoshi, Gauvain Sers, Tété, Féfé."},
+ {n:3,t:"La veste de feu signée par Bruce Springsteen",a:"Bruce Springsteen",img:["lot3-veste.jpg"],txt:"Une veste de feu de sapeur-pompier floquée « The Rising », signée par le Boss."},
+ {n:4,t:"La guitare de -M-",a:"Matthieu Chedid",img:["lot4-guitare.jpg","lot4-chedid-1.jpg","lot4-chedid-2.jpg"],full:["lot4-guitare-hd.jpg","lot4-chedid-1-hd.jpg","lot4-chedid-2-hd.jpg"],txt:"Une Stratocaster bleue dédicacée de sa main : « Aime », « Pour les Pupilles des Sapeurs-Pompiers de France »."},
+ {n:5,t:"Une guitare",a:"Artiste dévoilé prochainement"},
+ {n:6,t:"Une guitare",a:"Artiste dévoilé prochainement"},
+ {n:7,t:"Le casque chrome",a:"Kay One",img:["kay-casque-chrome.jpg","kay-casque-chrome-2.jpg"],full:["kay-casque-chrome-hd.jpg","kay-casque-chrome-2-hd.jpg"],txt:"Un casque de sapeur-pompier graffé par Kay One, pionnier du graffiti parisien. Chrome poli, formes cernées de rouge, de bleu et de jaune.",x:"Kay One sur Instagram : @therealkayone"},
+ {n:8,t:"Le casque cuivre",a:"Kay One",img:["kay-casque-cuivre.jpg","kay-casque-cuivre-2.jpg"],full:["kay-casque-cuivre-hd.jpg","kay-casque-cuivre-2-hd.jpg"],txt:"Un casque de sapeur-pompier graffé par Kay One. Teinte cuivrée, tracés violets et noirs, éclaboussures de couleur.",x:"Kay One sur Instagram : @therealkayone"},
+ {n:9,t:"Le casque or",a:"Kay One",img:["kay-casque-or.jpg","kay-casque-or-2.jpg"],full:["kay-casque-or-hd.jpg","kay-casque-or-2-hd.jpg"],txt:"Un casque de sapeur-pompier graffé par Kay One. Or et chrome, lignes noires et projections rouges.",x:"Kay One sur Instagram : @therealkayone"},
+ {n:10,t:"Un tableau",a:"Kay One, dévoilé prochainement"},
+ {n:11,t:"Une photographie",a:"Maximilien Lamy, dévoilée prochainement"}
+];
+const rows=document.getElementById('rows'),peek=document.getElementById('peek'),pimg=peek.querySelector('img');
+LOTS.forEach(l=>{
+ const li=document.createElement('li');li.className='row'+(l.img?'':' soon');
+ li.innerHTML=`<button type="button" ${l.img?'':'disabled'}><span class="n">${l.n}</span><span class="t">${l.t}</span><span class="a">${l.a}</span><span class="go">${l.img?'Ouvrir le lot':'À venir'}</span>${l.img?`<span class="thumb"><img src="../${l.img[0]}" alt="" loading="lazy"></span>`:''}</button>`;
+ if(l.img){const b=li.querySelector('button');b.onclick=()=>openLot(l.n);
+  b.addEventListener('mouseenter',()=>{pimg.src='../'+l.img[0];peek.classList.add('on')});
+  b.addEventListener('mouseleave',()=>peek.classList.remove('on'));}
+ rows.appendChild(li)});
+let px=0,py=0,cx=0,cy=0;addEventListener('mousemove',e=>{px=e.clientX;py=e.clientY},{passive:true});
+(function loop(){cx+=(px-cx)*.16;cy+=(py-cy)*.16;peek.style.left=cx+'px';peek.style.top=cy+'px';requestAnimationFrame(loop)})();
+
+const dlg=document.getElementById('sheet'),sImg=document.getElementById('sImg'),sDots=document.getElementById('sDots');
+function show(l,i){sImg.src='../'+(l.full||l.img)[i];sImg.alt=l.t;[...sDots.children].forEach((d,j)=>d.setAttribute('aria-current',j===i))}
+function openLot(n){const l=LOTS.find(x=>x.n==n);
+ document.getElementById('sNum').textContent='Lot '+l.n;document.getElementById('sTitle').textContent=l.t;
+ document.getElementById('sTxt').textContent=l.txt||'';document.getElementById('sExtra').textContent=l.x||'';
+ sDots.innerHTML='';if(l.img.length>1)l.img.forEach((s,i)=>{const d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Photo '+(i+1));d.innerHTML=`<img src="../${s}" alt="">`;d.onclick=()=>show(l,i);sDots.appendChild(d)});
+ show(l,0);dlg.showModal()}
+document.querySelectorAll('[data-lot]').forEach(b=>b.onclick=()=>openLot(b.dataset.lot));
+dlg.querySelector('.close').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.getElementById('sOffer').onclick=()=>dlg.close();
+
+/* titre : les photos changent derrière les lettres */
+const layers=[...document.querySelectorAll('.title .layer')];let li=0;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce)setInterval(()=>{layers[li].classList.remove('on');li=(li+1)%layers.length;layers[li].classList.add('on')},3800);
+
+if(!reduce && window.gsap){
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis){const lenis=new Lenis({lerp:.1});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:a.getAttribute('href')==='#top'?0:-10})}}));}
+ /* hero : on traverse le titre */
+ const tl=gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom bottom',scrub:true}});
+ tl.to('#title',{scale:3.2,opacity:0,ease:'power2.in',duration:1},0)
+   .to('#heroMeta',{opacity:0,y:40,duration:.4},0)
+   .to('#heroBg',{opacity:1,duration:.7},.35)
+   .to('#heroBg img',{scale:1,duration:1},.35)
+   .to('#statement',{opacity:1,duration:.4},.75);
+ /* programme horizontal */
+ const mm=gsap.matchMedia();
+ mm.add('(min-width: 861px)',()=>{
+  const track=document.getElementById('progTrack');
+  const dist=()=>track.scrollWidth-innerWidth;
+  gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#progPin',start:'top top',end:()=>'+='+dist(),pin:true,scrub:true,invalidateOnRefresh:true}});
+ });
+ gsap.to('#bossImg',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.boss',start:'top bottom',end:'bottom top',scrub:true}});
+ gsap.to('#placeImg',{yPercent:10,ease:'none',scrollTrigger:{trigger:'.place',start:'top bottom',end:'bottom top',scrub:true}});
+}
+</script>
+</body>
+</html>
