@@ -403,7 +403,7 @@ dialog::backdrop{background:rgba(3,4,12,.86);backdrop-filter:blur(10px)}
    </div>
   </div>
   <div class="cap side" data-k="1"><div class="wrap"><span class="kick">Lot 1</span><h2 class="d2">La guitare signée par <em>Bruce Springsteen</em></h2><p class="lead">En mai 2025, le Boss a dédicacé cette guitare pour les enfants des sapeurs-pompiers disparus. -M- et plus de vingt artistes ont suivi.</p></div></div>
-  <div class="cap side" data-k="2"><div class="wrap"><span class="kick">Lots 7, 8 et 9</span><h2 class="d2">Des casques graffés par <em>Kay One</em></h2><p class="lead">Trois casques de sapeur-pompier devenus des pièces uniques, mis aux enchères le soir du gala.</p></div></div>
+  <div class="cap side" data-k="2"><div class="wrap"><span class="kick">Lots 7, 8 et 9</span><h2 class="d2">Des casques F1 graffés par <em>Kay One</em></h2><p class="lead">Trois casques de sapeur-pompier devenus des pièces uniques, mis aux enchères le soir du gala.</p></div></div>
   <div class="cap c3" data-k="3"><div class="wrap"><p class="lead">Lundi 8 mars 2027, Hôtel du Département, Lyon. Cocktail, dîner signé par trois Meilleurs Ouvriers de France, vente aux enchères.</p><div class="acts"><a class="btn b-gold" href="#reserver" data-mag>Réserver ma place</a><a class="btn b-ghost" href="#signatures">Voir les signatures</a></div></div></div>
   <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
   <span class="scrollcue" aria-hidden="true">Défiler</span>
@@ -665,11 +665,31 @@ const story=(function(){
   for(let k=0;k<6;k++){X.beginPath();X.arc(.1+k*.0,-1.95+k*.065+.04,.018,0,7);X.stroke()}
   X.lineWidth=.012;X.beginPath();X.moveTo(-.12,.52);X.lineTo(.12,.52);X.stroke();
   [L.fill,L.line].forEach(x=>x.restore())}
- const F1={fill:new Image(),line:new Image()};F1.fill.src='img/f1-fill.png';F1.line.src='img/f1-line.png';
- const f1Ready=Promise.all([F1.fill,F1.line].map(im=>im.decode?im.decode().catch(()=>{}):new Promise(r=>{im.onload=r;im.onerror=r})));
- function drawHelmet(L,b){ // vrai casque F1 de sapeur-pompier, relevé sur la photo du casque graffé par Kay One
-  if(!F1.fill.naturalWidth)return;const aw=F1.fill.naturalWidth,ah=F1.fill.naturalHeight,f=fit(b,aw,ah);
-  L.fill.drawImage(F1.fill,f.ox,f.oy,aw*f.s,ah*f.s);L.line.drawImage(F1.line,f.ox,f.oy,aw*f.s,ah*f.s)}
+ function drawF1(fx,lx,ox,oy,s){ // casque F1 de face, visière fermée (unités : largeur 2.2, hauteur 2.1, centre en 0,0)
+  const T=(x,y)=>[ox+x*s,oy+y*s];
+  const P=(pts)=>{const p=new Path2D();pts.forEach((c,i)=>{if(c.length===2){const [x,y]=T(...c);i?p.lineTo(x,y):p.moveTo(x,y)}else{const a=T(c[0],c[1]),b=T(c[2],c[3]),d=T(c[4],c[5]);p.bezierCurveTo(a[0],a[1],b[0],b[1],d[0],d[1])}});return p};
+  // coque
+  const shell=P([[-1.0,0.42],[-1.04,-0.25,-0.62,-1.0,0,-1.0],[0.62,-1.0,1.04,-0.25,1.0,0.42],[1.02,0.62,0.92,0.78,0.86,0.80],[0.6,0.6,-0.6,0.6,-0.86,0.80],[-0.92,0.78,-1.02,0.62,-1.0,0.42]]);
+  // visière fermée : grand écran devant le visage
+  const visor=P([[-0.86,-0.02],[-0.5,-0.24,0.5,-0.24,0.86,-0.02],[0.9,0.35,0.78,0.78,0.42,0.98],[0.18,1.08,-0.18,1.08,-0.42,0.98],[-0.78,0.78,-0.9,0.35,-0.86,-0.02]]);
+  fx.globalAlpha=.45;fx.fill(shell);fx.globalAlpha=1;fx.fill(visor);
+  const W=Math.max(2,s*.022);lx.lineWidth=W;
+  lx.stroke(P([[-0.86,0.80],[-0.92,0.78,-1.02,0.62,-1.0,0.42],[-1.04,-0.25,-0.62,-1.0,0,-1.0],[0.62,-1.0,1.04,-0.25,1.0,0.42],[1.02,0.62,0.92,0.78,0.86,0.80]]));lx.stroke(visor);
+  // rebord de la coque au-dessus de la visière
+  lx.lineWidth=W*1.6;lx.stroke(P([[-0.95,0.02],[-0.55,-0.32,0.55,-0.32,0.95,0.02]]));
+  // crête centrale
+  lx.lineWidth=W*1.1;lx.stroke(P([[-0.14,-0.97],[-0.13,-0.6,-0.1,-0.4,-0.08,-0.27]]));lx.stroke(P([[0.14,-0.97],[0.13,-0.6,0.1,-0.4,0.08,-0.27]]));
+  // reflets de la visière
+  lx.lineWidth=W*.8;lx.stroke(P([[-0.6,0.12],[-0.3,0.02,0.1,0.02,0.45,0.1]]));lx.stroke(P([[-0.62,0.42],[-0.6,0.62,-0.45,0.8,-0.25,0.88]]));
+  // pivots de la visière
+  [[-0.9,0.08],[0.9,0.08]].forEach(([x,y])=>{const [cx,cy]=T(x,y);lx.lineWidth=W;lx.beginPath();lx.arc(cx,cy,s*.085,0,7);lx.stroke();fx.beginPath();fx.arc(cx,cy,s*.085,0,7);fx.fill()});
+  // bandes réfléchissantes sur les flancs
+  lx.lineWidth=W*2.4;lx.stroke(P([[-1.0,0.3],[-0.96,0.5,-0.92,0.6,-0.88,0.66]]));lx.stroke(P([[1.0,0.3],[0.96,0.5,0.92,0.6,0.88,0.66]]));
+  // couvre-nuque
+  lx.lineWidth=W;lx.stroke(P([[-0.86,0.8],[-0.8,0.92,-0.66,1.0,-0.5,1.02]]));lx.stroke(P([[0.86,0.8],[0.8,0.92,0.66,1.0,0.5,1.02]]));
+ }
+ function drawHelmet(L,b){ // casque F1 de sapeur-pompier, de face, visière fermée
+  const f=fit(b,2.2,2.15);drawF1(L.fill,L.line,f.ox+1.1*f.s,f.oy+1.02*f.s,f.s)}
  let A=null;
  function build(){
   const asp=cv.clientWidth/cv.clientHeight,W=MOB?600:1100,H=Math.round(W/asp);
@@ -702,7 +722,7 @@ const story=(function(){
   gl.uniform1f(U.uM,Math.max(0,m));gl.uniform1f(U.uT,T);gl.uniform1f(U.uPx,MOB?2.6:2.4);gl.uniform1f(U.uAsp,A);gl.uniform1f(U.uDpr,dpr);
   gl.uniform2f(U.uMs,mx,my);gl.uniform2f(U.uRot,rx2+Math.sin(T*.25)*.06,ry2);gl.uniform1f(U.uHv,hv);
   gl.drawArrays(gl.POINTS,0,N);requestAnimationFrame(f)}
- return{async start(){await f1Ready;size();build();ready=true;onScroll();requestAnimationFrame(f);
+ return{start(){size();build();ready=true;onScroll();requestAnimationFrame(f);
   const o={v:0};if(window.gsap)gsap.to(o,{v:1,duration:2.8,ease:'power3.inOut',delay:.3,onUpdate:()=>intro=o.v});else intro=1}};
 })();
 
