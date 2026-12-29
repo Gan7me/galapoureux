@@ -259,7 +259,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 
 /* PARTENAIRES, INFOS, PIED */
 .part{border-top:1.5px solid var(--ink);padding:50px 0}
-.part p{text-align:center;color:var(--ink2);font-size:14px;margin-bottom:26px}
+.part .pcard p,.part .lead{text-align:left}
 .logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(30px,6vw,90px)}
 .logos img{height:clamp(50px,5.5vw,74px);width:auto;mix-blend-mode:multiply}
 .logos .fw{font:900 clamp(34px,3.4vw,46px)/1 var(--cond);text-transform:uppercase;text-decoration:none}
@@ -272,7 +272,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font:900 30px/1 var(--cond);transition:transform .45s var(--e)}
 details[open] summary::after{transform:rotate(45deg)}
 details p{padding-bottom:22px;color:var(--ink2);max-width:52ch;font-size:16px}
-.reach a.big{display:block;font:900 clamp(40px,4.6vw,78px)/1 var(--cond);text-transform:uppercase;text-decoration:none;overflow-wrap:anywhere}
+.reach a.big{display:block;font:900 clamp(34px,3.3vw,58px)/1.02 var(--cond);text-transform:uppercase;text-decoration:none;overflow-wrap:anywhere}
 .reach a.big:hover{color:var(--blue)}
 .reach p{color:var(--ink2);margin:20px 0 28px;max-width:40ch}
 @media(max-width:900px){.inf .g{grid-template-columns:minmax(0,1fr)}.reach a.big{font-size:clamp(30px,8.4vw,44px)}}
@@ -286,6 +286,102 @@ details p{padding-bottom:22px;color:var(--ink2);max-width:52ch;font-size:16px}
 .dock.show{transform:none}.dock .btn{flex:1;min-height:52px}
 .dock .b-line{background:var(--paper)}
 @media(max-width:900px){.dock{display:flex}}
+
+
+/* KAY ONE */
+.kay{background:var(--ink);color:var(--paper);padding:clamp(100px,12vw,180px) 0}
+.kay .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);align-items:start}
+.kay h2{font-size:clamp(64px,8vw,150px);margin:18px 0 26px}.kay h2 em{font-style:normal;color:var(--vis)}
+.kay .tag b{background:var(--vis);color:var(--ink)}
+.kay p{color:#d4cfc3;max-width:52ch;margin-bottom:16px}
+.kay .src{font-size:13.5px;color:#8f897c}
+.kenv{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kenv figure{margin:0;overflow:hidden;border-radius:4px}.kenv img{width:100%;height:100%;object-fit:cover}
+.kenv .k1{grid-row:span 2}
+.khead{font-size:clamp(44px,5vw,90px);margin:clamp(60px,8vw,110px) 0 30px}.khead em{font-style:normal;color:var(--vis)}
+.kcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.kcard figure{margin:0 0 14px;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:#222}
+.kcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--e)}.kcard:hover img{transform:scale(1.05)}
+.kcard .ln{font:900 18px/1 var(--cond);color:var(--vis);letter-spacing:.04em}
+.kcard h3{font-size:clamp(30px,2.6vw,44px);margin:8px 0}
+.kcard p{font-size:15px;color:#c9c4b8;margin-bottom:18px}
+@media(max-width:900px){.kay .g,.kcards{grid-template-columns:minmax(0,1fr)}}
+
+/* FENDER */
+.fender{padding:clamp(100px,12vw,180px) 0;border-top:1.5px solid var(--ink)}
+.fender .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,5vw,90px);align-items:center}
+.fender .fword{font:900 clamp(80px,10vw,190px)/.8 var(--cond);text-transform:uppercase;letter-spacing:-.01em}
+.fender h2{font-size:clamp(38px,4vw,70px);margin:18px 0 24px}.fender h2 em{font-style:normal;color:var(--blue)}
+.fender p{color:var(--ink2);max-width:52ch;margin-bottom:14px}
+.fender .q{font:italic 400 clamp(20px,1.8vw,26px)/1.3 var(--it);color:var(--ink);margin:22px 0 26px}
+.fender figure{margin:0}.fender figure img{width:100%;border-radius:4px}
+.fender figcaption{font-size:13.5px;color:var(--ink2);margin-top:10px}
+.fbruce{margin-top:clamp(50px,6vw,90px)!important;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:end}
+.fteles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(40px,5vw,70px)}
+.fteles figcaption{font:800 17px/1.1 var(--cond);text-transform:uppercase;color:var(--ink)}
+.credit{font-size:12.5px;color:var(--ink2);margin-top:14px}
+@media(max-width:900px){.fender .g,.fbruce{grid-template-columns:minmax(0,1fr)}.fteles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ORDRES D'ACHAT */
+.dist{background:var(--paper2);padding:clamp(90px,11vw,160px) 0}
+.dist h2{font-size:clamp(64px,8.5vw,160px)}.dist h2 em{font-style:normal;color:var(--blue)}
+.dist .lead{margin:24px 0 clamp(40px,5vw,70px);color:var(--ink2)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);counter-reset:s}
+.steps li{padding:24px 24px 0 0;counter-increment:s}.steps li+li{padding-left:24px;border-left:1px solid var(--rule)}
+.steps li::before{content:counter(s);display:block;font:900 clamp(70px,7vw,120px)/.8 var(--cond);color:var(--blue);margin-bottom:16px}
+.steps h3{font-size:clamp(28px,2.4vw,40px);margin-bottom:10px}.steps p{color:var(--ink2);font-size:15.5px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li,.steps li+li{padding:22px 0;border-left:0;border-bottom:1px solid var(--rule)}}
+
+/* CHEFS (contenu validé) */
+.tbintro{max-width:60ch;color:var(--ink2);margin-bottom:34px}
+.pres{display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;padding-bottom:clamp(40px,5vw,70px);border-bottom:1.5px solid var(--ink)}
+.pres figure{margin:0;aspect-ratio:3/4;overflow:hidden;border-radius:4px}.pres img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.pres .role{font:italic 400 17px var(--it);color:var(--ink2)}
+.pres h3{font-size:clamp(40px,4vw,70px);margin:8px 0 16px}
+.pres p{color:var(--ink2);max-width:62ch}
+.mofh{font-size:clamp(48px,6vw,110px);margin:clamp(50px,6vw,90px) 0 34px}.mofh em{font-style:normal;color:var(--blue)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px)}
+.three figure{margin:0 0 16px;aspect-ratio:3/4;overflow:hidden;border-radius:4px;background:#d9d0bc}
+.three img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .8s}.three .chef:hover img{filter:none}
+.three .mof{font:900 14px/1 var(--cond);letter-spacing:.05em;text-transform:uppercase;color:var(--blue)}
+.three h4{margin:8px 0 4px;font:900 clamp(30px,2.6vw,42px)/1 var(--cond);text-transform:uppercase}
+.three .role{font:italic 400 16px var(--it);color:var(--ink2);margin-bottom:8px}
+.three p{color:var(--ink2);font-size:15.5px}
+.tbl{margin-top:34px;color:var(--ink2);font-size:15.5px}
+.bien{display:flex;align-items:center;gap:26px;margin-top:clamp(40px,5vw,70px);padding:24px 0;border-top:1px solid var(--rule)}
+.bien img{height:54px;width:auto;mix-blend-mode:multiply}.bien b{font-weight:500}.bien p{color:var(--ink2);font-size:15px}
+@media(max-width:900px){.pres,.three{grid-template-columns:minmax(0,1fr)}.bien{flex-direction:column;align-items:flex-start}}
+
+/* LIEU : galerie */
+.lgal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:10px var(--pad) 0;background:var(--night)}
+.lgal figure{margin:0;aspect-ratio:3/4;overflow:hidden}.lgal img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--e)}.lgal figure:hover img{transform:scale(1.05)}
+.lgal .credit{grid-column:1/-1;color:var(--mist);padding:6px 0 26px;margin:0}
+@media(max-width:900px){.lgal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* POURQUOI + ODP */
+.why{padding:clamp(100px,13vw,200px) 0}
+.why .g{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(30px,6vw,100px);align-items:center}
+.why figure{margin:0;border-radius:4px;overflow:hidden}
+.why blockquote{margin:0 0 30px;font:900 clamp(44px,5.6vw,104px)/.9 var(--cond);text-transform:uppercase}
+.why blockquote em{font-style:normal;color:var(--blue);display:block}
+.why p{color:var(--ink2);max-width:56ch;margin-bottom:14px}.why p strong{color:var(--ink);font-weight:500}
+.odp{border-top:1.5px solid var(--ink);padding:clamp(60px,7vw,100px) 0 clamp(90px,11vw,160px)}
+.odp .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,90px)}
+.odp h2{font-size:clamp(56px,7vw,130px);margin:18px 0 24px}.odp h2 em{font-style:normal;color:var(--blue)}
+.odp .lead{color:var(--ink2)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}
+.nums b{display:block;font:900 clamp(48px,5vw,88px)/1 var(--cond)}.nums span{font-size:14px;color:var(--ink2)}
+.nums small{grid-column:1/-1;color:var(--ink2);font-size:12.5px}
+@media(max-width:900px){.why .g,.odp .g{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* PARTENAIRES (cartes validées) */
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:30px}
+.pcard{border-top:1.5px solid var(--ink);padding-top:20px}
+.pcard .pl{height:80px;display:flex;align-items:center;margin-bottom:16px}.pcard .pl img{max-height:76px;width:auto;mix-blend-mode:multiply}
+.pcard .pr{font:900 14px/1 var(--cond);letter-spacing:.05em;text-transform:uppercase;color:var(--blue)}
+.pcard p{color:var(--ink2);font-size:15px;margin:10px 0}
+.part h2{font-size:clamp(56px,7vw,130px)}.part .lead{color:var(--ink2);margin-top:20px}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}}
 
 /* fiche lot */
 dialog{border:0;padding:0;background:var(--paper);color:var(--ink);width:min(1160px,100vw - 24px);max-height:calc(100svh - 24px);border-radius:6px;overflow:hidden}
@@ -314,7 +410,7 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
  <div class="r"><a class="btn b-ink" href="#reserver">Réserver</a><button class="mb" id="mb" aria-expanded="false" aria-controls="ov"><span id="mbT">Menu</span><i></i></button></div>
 </div></header>
 <div class="ov" id="ov" aria-hidden="true">
- <nav aria-label="Menu"><a href="#signatures">Ils ont signé</a><a href="#veste">La veste</a><a href="#vente">La vente</a><a href="#soiree">La soirée</a><a href="#reserver">Réserver</a></nav>
+ <nav aria-label="Menu"><a href="#signatures">Ils ont signé</a><a href="#veste">La veste</a><a href="#vente">La vente</a><a href="#kayone">Kay One</a><a href="#fender">Fender</a><a href="#soiree">La soirée</a><a href="#reserver">Réserver</a></nav>
  <div class="meta"><span>Lundi 8 mars 2027, Hôtel du Département, Lyon</span><span>07 62 45 48 38, contact@galapoureux.fr</span></div>
 </div>
 
@@ -339,7 +435,7 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
 <div class="strip" aria-hidden="true"><div class="t"><span>Bruce Springsteen</span><span>-M-</span><span>Renaud</span><span>Zazie</span><span>Julien Clerc</span><span>Kay One</span><span>Thomas Dutronc</span><span>Louis Bertignac</span><span>Mentissa</span><span>Hoshi</span><span>Bruce Springsteen</span><span>-M-</span><span>Renaud</span><span>Zazie</span><span>Julien Clerc</span><span>Kay One</span><span>Thomas Dutronc</span><span>Louis Bertignac</span><span>Mentissa</span><span>Hoshi</span></div></div>
 
 <section class="signed" id="signatures" aria-label="Ils ont signé">
- <div class="pinbox"><div class="wrap head"><h2>Ils ont<br><em>signé</em></h2><p class="lead rv">Le 23 septembre 2026, en coulisses de « Taratata fête le Zénith », plus de vingt artistes ont signé la même guitare, un par un. Les écritures en jaune sont leurs vraies signatures.</p></div>
+ <div class="pinbox"><div class="wrap head"><h2>Ils ont<br><em>signé</em></h2><p class="lead rv">Le 23 septembre 2026, en coulisses de « Taratata fête le Zénith – 1984 », au Zénith de Paris, ils ont signé la même guitare, un par un. Les écritures en jaune sont leurs vraies signatures, relevées sur la guitare.</p></div>
  <div class="reel-o" id="reelO"><div class="reel" id="reel">
   <figure class="art"><div class="ph"><img src="../sig-renaud-hd.jpg" alt="Renaud signe la guitare" loading="lazy"></div><figcaption><b>Renaud</b></figcaption></figure>
   <figure class="art"><div class="ph"><img src="../sig-zazie-hd.jpg" alt="Zazie signe la guitare" loading="lazy"></div><figcaption><b>Zazie</b></figcaption></figure>
@@ -366,7 +462,7 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
   <figure class="art"><div class="ph"><img src="../sig-neg-marrons-hd.jpg" alt="Neg'Marrons signe la guitare" loading="lazy"></div><figcaption><b>Neg'Marrons</b></figcaption></figure>
   <figure class="art"><div class="ph"><img src="../sig-michael-jones-hd.jpg" alt="Michael Jones signe la guitare" loading="lazy"></div><figcaption><b>Michael Jones</b></figcaption></figure>
   <div class="scrib"><svg class="ink sig s6" viewBox="0 0 256 136" role="img" aria-label="Signature sur la guitare des artistes" preserveAspectRatio="xMidYMid meet"><defs><filter id="f-sig-s6" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="4"/></filter><mask id="m-sig-s6" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="136"><g filter="url(#f-sig-s6)" fill="#fff"><rect class="bd" x="0" y="0" width="256" height="136" data-w="256"/></g></mask></defs><path fill-rule="evenodd" mask="url(#m-sig-s6)" d="M86 127C84 126 80 125 77 124C75 123 72 122 72 121C71 121 69 120 67 119C64 118 62 117 61 115C58 110 58 110 47 110C39 111 38 111 36 113C33 116 22 121 16 121C13 121 8 118 8 115C8 112 13 109 16 111C19 113 21 112 25 109C32 105 32 104 28 98C26 96 24 94 23 93C23 91 22 90 22 89C22 88 19 80 16 76C16 74 15 70 15 65C15 58 15 58 19 53C23 50 24 49 28 49C31 49 34 49 36 48C38 48 39 48 43 52C48 57 54 65 54 68C54 71 58 78 62 84C64 86 65 88 65 89C65 90 71 95 73 96C73 96 75 99 76 102C78 105 81 108 84 111C99 122 101 124 101 126C101 129 94 130 86 127Z M153 118C151 117 152 113 155 110C158 107 158 107 161 108C166 110 169 109 172 107C174 105 174 105 176 107C178 110 181 110 185 106C188 101 190 101 191 104C192 108 194 110 197 110C200 110 200 111 198 114C196 116 196 116 193 114C189 113 189 113 186 115C183 117 180 118 173 116C170 116 169 116 168 117C166 119 165 119 162 117C159 116 159 116 156 117C155 118 153 119 153 118Z M48 99C49 97 49 93 48 91C47 89 46 86 46 84C45 76 38 60 35 58C32 55 29 56 27 60C25 64 26 71 31 83C37 96 46 105 48 99Z M83 95C79 95 78 94 75 90C66 81 65 71 70 65C74 61 74 61 80 62C86 62 89 65 92 75C94 80 97 82 98 80C98 79 97 76 96 74C94 70 93 67 95 65C97 64 101 64 103 65C105 67 106 67 107 66C109 65 113 64 118 64C124 64 126 63 126 62C126 61 121 57 117 57C111 55 106 46 111 43C113 42 120 45 124 49C128 53 131 53 130 48C130 46 129 44 128 43C127 41 126 39 126 38C126 36 125 35 124 35C122 34 122 33 122 30C122 26 119 19 115 12C113 10 112 8 112 6C112 4 115 -0 118 -0C120 -0 124 5 125 9C126 12 127 15 129 18C130 20 133 25 134 30C136 34 138 39 139 40C140 41 141 44 142 47C142 49 144 51 145 52C147 54 146 61 144 63C143 65 142 65 137 64C134 63 132 64 131 68C130 72 127 75 124 75C123 75 119 76 117 78C115 80 112 81 111 81C111 81 109 82 108 84C106 88 105 89 102 89C100 89 98 90 95 92C93 94 90 96 89 96C88 96 85 95 83 95Z M141 94C138 92 139 87 142 87C143 86 145 84 146 82C148 78 149 78 152 78C156 78 158 78 162 77C167 77 168 78 166 85C164 92 161 94 156 91C153 89 153 89 149 90C148 91 146 92 146 93C146 95 142 96 141 94Z M173 92C173 92 173 88 172 84C172 77 172 77 176 77C178 78 180 78 181 77C181 76 182 76 182 76C183 77 180 89 178 90C177 92 173 93 173 92Z M193 84C191 83 191 81 191 72C191 61 190 58 188 59C185 60 176 52 176 48C176 43 172 44 168 50C167 53 166 53 164 52C163 52 160 52 157 51C153 51 149 50 149 48C149 48 147 46 146 44C142 41 142 40 141 33C141 23 141 22 149 23C153 23 157 24 158 25C161 27 162 27 166 26C171 26 172 26 174 28C178 31 180 31 181 27C182 24 185 22 188 22C189 22 192 21 196 19C200 18 204 16 206 15C208 14 212 11 215 8C220 3 222 2 224 5C228 8 225 18 221 18C220 18 218 19 217 20C215 21 213 23 211 23C209 24 206 26 203 28C201 30 198 31 196 31C194 31 190 34 190 36C190 37 194 43 195 43C196 43 197 46 199 50C202 57 202 57 205 56C209 55 210 54 209 51C209 48 209 47 211 45C214 42 215 42 219 47C224 52 224 51 220 45C217 39 217 38 222 34C223 32 225 30 225 29C225 24 228 20 233 18C239 17 239 17 243 20C245 21 248 24 249 26C251 30 252 30 254 30C256 29 256 29 256 38C256 49 255 49 247 49C242 48 242 48 242 53C242 57 242 57 237 58C235 59 234 60 233 62C232 65 230 66 227 64C223 60 217 62 217 67C217 71 213 74 207 74C202 74 202 74 202 78C201 85 196 88 193 84Z M237 36C239 30 239 28 237 28C236 28 234 37 235 39C235 41 237 39 237 36Z M171 4C169 0 170 0 177 0C184 0 184 0 184 2C184 6 182 7 177 7C173 7 172 7 171 4Z"/></svg></div>
-  <figure class="guit"><img src="../sig-guitare-30-hd.jpg" alt="La guitare signée par les artistes, dans son étui" loading="lazy"><figcaption><b>Lot 2</b>La guitare des artistes, toutes ces signatures sur un seul instrument.</figcaption></figure>
+  <figure class="guit"><img src="../sig-guitare-30-hd.jpg" alt="La guitare signée par les artistes, dans son étui" loading="lazy"><figcaption><b>Lot 2</b>Une pièce que personne d'autre ne possédera. Elle sera mise aux enchères le 8 mars, au profit des enfants de sapeurs-pompiers disparus.<br><button class="btn b-vis" type="button" data-lot="2" style="margin-top:14px">Voir le lot</button></figcaption></figure>
  </div></div></div>
  <div class="wrap names"><span>Et aussi</span>Cali, Noé Preszow, Claudio Capéo, Peter Kingsbery, Anne Sila, Edouard Bielle, Axel Bauer, Bob Sinclar, Alain Chamfort, Pierre de Maere, The Odds, Europe</div>
 </section>
@@ -377,7 +473,7 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
   <div class="tx">
    <span class="tag"><b>Lot 3</b>La veste de feu</span>
    <h2>Signée<br>par <em>Bruce</em><br><em>Springsteen</em></h2>
-   <p class="lead">Une veste de sapeur-pompier floquée « The Rising », signée par le Boss. Elle sera mise aux enchères le soir du gala.</p>
+   <p class="lead">Une veste de feu de sapeur-pompier floquée « The Rising », signée par le Boss.</p><div style="margin-top:24px"><button class="btn b-vis" type="button" data-lot="3" style="pointer-events:auto">Voir le lot</button></div>
    <p class="hint">Promenez la lumière sur la veste</p>
   </div>
   <figure class="torch" id="torch">
@@ -389,44 +485,124 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
 
 <section class="sale" id="vente" aria-label="La vente aux enchères">
  <div class="wrap">
-  <div class="head"><h2>La<br>vente</h2><p class="lead rv">Onze lots, tous nés d'une rencontre entre un artiste et les pupilles. Vous ne serez pas à Lyon ? Déposez une offre à distance.</p></div>
+  <div class="head"><h2>La<br>vente</h2><p class="lead rv">Onze lots, tous nés d'une rencontre entre un artiste et les pupilles. Vous ne serez pas à Lyon ? <a class="ul" href="#distance">Déposez un ordre d'achat</a>.</p></div>
   <article class="feat">
    <figure class="rv"><img src="../bruce-guitare.jpg" alt="Bruce Springsteen, en veste de feu, dédicace la guitare" loading="lazy"></figure>
-   <div class="rv"><span class="n">1</span><h3>La guitare signée par Bruce Springsteen</h3><p>En mai 2025, le Boss a reçu l'Œuvre des Pupilles en coulisses, enfilé leur veste de feu et dédicacé cette guitare pour les enfants des sapeurs-pompiers disparus.</p><div class="acts"><button class="btn b-ink" type="button" data-lot="1">Voir le lot</button></div></div>
+   <div class="rv"><span class="n">1</span><h3>La guitare signée par Bruce Springsteen</h3><p style="font-weight:500;color:var(--ink);margin-bottom:12px">Un objet rare, né d'une rencontre entre le Boss et les pupilles des sapeurs-pompiers.</p><p style="margin-bottom:12px">En mai 2025, lors de sa tournée européenne, Bruce Springsteen a reçu spécialement en coulisses l'Œuvre des Pupilles et les pupilles des sapeurs-pompiers.</p><p>Il a revêtu leur veste de feu, accepté leur casque, signé le drapeau de l'ODP et dédicacé cette guitare. Elle sera mise en vente le 8 mars, au profit des enfants de sapeurs-pompiers disparus.</p><div class="acts"><button class="btn b-ink" type="button" data-lot="1">Voir le lot</button></div></div>
   </article>
   <article class="feat rev">
    <figure class="rv"><img src="../lot4-guitare-hd.jpg" alt="La Stratocaster bleue dédicacée par -M-" loading="lazy" style="aspect-ratio:4/4.4;object-fit:cover;object-position:50% 70%"></figure>
-   <div class="rv"><span class="n">4</span><h3>La guitare de -M-</h3><p>Une Stratocaster bleue dédicacée de sa main : « Aime », « Pour les Pupilles des Sapeurs-Pompiers de France ». C'est son écriture qui ouvre ce site.</p><div class="acts"><button class="btn b-ink" type="button" data-lot="4">Voir le lot</button></div></div>
+   <div class="rv"><span class="n">4</span><h3>La guitare de -M-</h3><p style="margin-bottom:12px">Une Fender Stratocaster bleue, dédicacée de sa main par Matthieu Chedid : « Aime », « Pour les Pupilles des Sapeurs-Pompiers de France ».</p><p>Il a signé « -M- », dessiné un œil et un cœur, puis écrit son message aux enfants des sapeurs-pompiers disparus.</p><div class="acts"><button class="btn b-ink" type="button" data-lot="4">Voir le lot</button></div></div>
   </article>
   <div class="cat" id="cat"></div>
-  <p class="fender">Fender, partenaire de la vente, aux côtés des pupilles. <a class="ul" href="https://fr.fender.com/" target="_blank" rel="noopener">fender.com</a></p>
+  <p class="fender" style="margin-top:30px;color:var(--ink2);font-size:15px">Le détail et les photos des lots sont publiés ici au fil des semaines, avant la vente.</p>
+ </div>
+</section>
+
+<section class="kay" id="kayone" aria-label="Kay One">
+ <div class="wrap">
+  <div class="g">
+   <div class="rv">
+    <span class="tag"><b>Lots 7 à 10</b>L'artiste</span>
+    <h2>Kay One, <em>pionnier du graffiti</em></h2>
+    <p>Kay One appartient à la première génération de graffeurs parisiens. Au milieu des années 1980, il peint sur le terrain vague de La Chapelle, près de Stalingrad, aux côtés de Mode2 ou de Bando, là où s'écrit l'histoire du graffiti français.</p>
+    <p>Il rejoint ensuite l'aventure NTM, signe avec Mode2 et Kea le graphisme du premier album du groupe, puis passe dix ans à Londres auprès de créateurs de mode et de la scène hip-hop. De retour à Paris en 2001, il développe un style « patchwork » qui mêle la lettre et l'abstraction, de la toile aux murs et à la sculpture.</p>
+    <p>Pour le dîner « Pour Eux », il a graffé des casques de sapeurs-pompiers, chacun pièce unique.</p>
+    <p class="src">Portrait paru dans Urban Arts n°19, août-septembre 2022 : « Kay One, plus bâtisseur que vandale ».</p>
+    <a class="btn b-vis" href="https://www.instagram.com/therealkayone/" target="_blank" rel="noopener">Instagram @therealkayone</a>
+   </div>
+   <div class="kenv rv">
+    <figure class="k1"><img src="../kay-atelier-1-hd.jpg" alt="Kay One peint une toile bleu blanc rouge" loading="lazy"></figure>
+    <figure><img src="../kay-atelier-2-hd.jpg" alt="Kay One et ses casques graffés" loading="lazy"></figure>
+    <figure><img src="../kay-atelier-3-hd.jpg" alt="Les casques devant la toile en cours" loading="lazy"></figure>
+   </div>
+  </div>
+  <h3 class="khead">Trois casques, <em>trois lots</em></h3>
+  <div class="kcards">
+   <article class="kcard rv"><figure><img src="../kay-casque-chrome-hd.jpg" alt="Lot 7 : le casque chrome graffé par Kay One" loading="lazy"></figure><span class="ln">Lot 7</span><h3>Le casque chrome</h3><p>Chrome poli, réseau de formes cernées de rouge, de bleu et de jaune.</p><button class="btn b-lineL" type="button" data-lot="7">Voir le lot</button></article>
+   <article class="kcard rv"><figure><img src="../kay-casque-cuivre-hd.jpg" alt="Lot 8 : le casque cuivre graffé par Kay One" loading="lazy"></figure><span class="ln">Lot 8</span><h3>Le casque cuivre</h3><p>Teinte cuivrée, tracés violets et noirs, éclaboussures de couleur.</p><button class="btn b-lineL" type="button" data-lot="8">Voir le lot</button></article>
+   <article class="kcard rv"><figure><img src="../kay-casque-or-hd.jpg" alt="Lot 9 : le casque or graffé par Kay One" loading="lazy"></figure><span class="ln">Lot 9</span><h3>Le casque or</h3><p>Or et chrome, lignes noires et projections rouges.</p><button class="btn b-lineL" type="button" data-lot="9">Voir le lot</button></article>
+  </div>
+ </div>
+</section>
+
+<section class="fender" id="fender" aria-label="Fender, partenaire de la vente">
+ <div class="wrap">
+  <div class="g">
+   <div class="rv">
+    <span class="tag"><b>Partenaire</b>de la vente</span>
+    <p class="fword">Fender</p>
+    <h2>Quand la légende du rock rencontre <em>la solidarité</em></h2>
+    <p>Depuis sa création en Californie en 1946 par Leo Fender, Fender incarne l'histoire de la musique moderne. Ses guitares mythiques, la Telecaster et la Stratocaster, ont accompagné les plus grands artistes et marqué des générations de musiciens à travers le monde.</p>
+    <p>En 2026, Fender a célébré les 75 ans de sa légendaire Telecaster, associée notamment à Keith Richards, Bruce Springsteen et George Harrison.</p>
+    <p>Partenaire du dîner « Pour Eux » du 8 mars 2027 à Lyon, Fender s'associe à cette mobilisation exceptionnelle du monde artistique au profit des orphelins et des familles de sapeurs-pompiers.</p>
+    <p class="q">Parce que la musique a aussi le pouvoir de rassembler, de transmettre et de protéger.</p>
+    <a class="btn b-ink" href="https://fr.fender.com/" target="_blank" rel="noopener">Découvrir Fender</a>
+   </div>
+   <figure class="rv"><img src="../fender-collection.jpg" alt="Trois Telecaster de la collection du 75e anniversaire" loading="lazy" width="1400" height="1050"><figcaption>Collection Telecaster 75e anniversaire</figcaption></figure>
+  </div>
+  <figure class="fbruce rv"><img src="../fender-springsteen-2008.jpg" alt="Bruce Springsteen sur scène avec sa Telecaster blonde, Max Weinberg à la batterie, 15 août 2008" loading="lazy" width="1600" height="1353"><figcaption><b>Bruce Springsteen et sa Telecaster</b>, sur scène le 15 août 2008, Max Weinberg à la batterie.<br>Photo : Craig ONeal / <a href="https://commons.wikimedia.org/wiki/File:Bruce_Springsteen_20080815.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></figcaption></figure>
+  <div class="fteles">
+   <figure><img src="../fender-tele-1.jpg" alt="Telecaster 75e anniversaire Vintera Road Worn 1951" loading="lazy" width="900" height="506"><figcaption>Vintera Road Worn 1951</figcaption></figure>
+   <figure><img src="../fender-tele-2.jpg" alt="Telecaster 75e anniversaire American Ultra II" loading="lazy" width="900" height="506"><figcaption>American Ultra II</figcaption></figure>
+   <figure><img src="../fender-tele-3.jpg" alt="Telecaster 75e anniversaire American Professional Custom" loading="lazy" width="900" height="506"><figcaption>American Professional Custom</figcaption></figure>
+   <figure><img src="../fender-tele-4.jpg" alt="Telecaster 75e anniversaire American Professional Classic Cabronita" loading="lazy" width="900" height="506"><figcaption>American Professional Classic Cabronita</figcaption></figure>
+   <figure><img src="../fender-tele-5.jpg" alt="Telecaster 75e anniversaire Player II" loading="lazy" width="900" height="506"><figcaption>Player II</figcaption></figure>
+  </div>
+  <p class="credit">Photos © Fender</p>
+ </div>
+</section>
+
+<section class="dist" id="distance" aria-label="Ordres d'achat">
+ <div class="wrap">
+  <span class="tag"><b>Ordres d'achat</b></span>
+  <h2 style="margin-top:18px">Pas à Lyon <em>le 8 mars ?</em></h2>
+  <p class="lead">La vente n'est pas retransmise en direct. Vous pouvez déposer à l'avance un ordre d'achat : le montant maximum que vous êtes prêt à offrir pour un lot.</p>
+  <ol class="steps">
+   <li class="rv"><h3>Choisissez votre lot</h3><p>Parmi les lots présentés <a href="#vente">dans la vente</a>.</p></li>
+   <li class="rv"><h3>Envoyez votre offre</h3><p>Le lot, votre montant maximum et vos coordonnées, à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a>.</p></li>
+   <li class="rv"><h3>Le soir de la vente</h3><p>Votre offre est portée en salle jusqu'à votre maximum. Si vous remportez le lot, nous vous contactons après la vente.</p></li>
+  </ol>
  </div>
 </section>
 
 <section class="eve" id="soiree" aria-label="La soirée">
  <div class="wrap">
-  <h2>La soirée</h2>
+  <h2 style="margin-bottom:20px">Une soirée d'exception</h2>
+  <p class="lead" style="color:var(--ink2);margin-bottom:clamp(40px,5vw,70px)">Dans le cadre prestigieux de l'Hôtel du Département, l'excellence gastronomique s'associe à la générosité de grands artistes.</p>
   <div class="times rv">
-   <div><b>19h</b><h3>Cocktail</h3><p>Dans les salons du palais. Exposition photos, performances artistiques et musicales.</p></div>
-   <div><b>20h</b><h3>Dîner</h3><p>Un menu signé par trois Meilleurs Ouvriers de France.</p></div>
-   <div><b aria-label="Puis"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-40 22 20)" fill="currentColor"><rect x="9" y="8" width="22" height="11" rx="2.5"/><rect x="6" y="6.5" width="4" height="14" rx="1.5"/><rect x="30" y="6.5" width="4" height="14" rx="1.5"/><rect x="18.5" y="19" width="3.5" height="24" rx="1.7"/></g><rect x="26" y="40" width="18" height="5" rx="2" fill="currentColor"/></svg></b><h3>Enchères</h3><p>Les onze lots, mis en vente par un commissaire-priseur.</p></div>
+   <div><b>19h</b><h3>Cocktail</h3><p>Accueil des invités à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e. Exposition photos et performances artistiques et musicales.</p></div>
+   <div><b>20h</b><h3>Dîner assis</h3><p>Un menu signé par trois Meilleurs Ouvriers de France des Toques Blanches Lyonnaises.</p></div>
+   <div><b aria-label="Puis"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-40 22 20)" fill="currentColor"><rect x="9" y="8" width="22" height="11" rx="2.5"/><rect x="6" y="6.5" width="4" height="14" rx="1.5"/><rect x="30" y="6.5" width="4" height="14" rx="1.5"/><rect x="18.5" y="19" width="3.5" height="24" rx="1.7"/></g><rect x="26" y="40" width="18" height="5" rx="2" fill="currentColor"/></svg></b><h3>Vente aux enchères</h3><p>Guitares dédicacées, objets d'exception et autres surprises.</p></div>
   </div>
-  <div class="chefs">
-   <div class="rv"><h3>Trois Meilleurs Ouvriers de France</h3><p class="lead">Réunis par Christophe Marguin, président des Toques Blanches Lyonnaises, avec C‑Gastronomie pour la réalisation.</p></div>
-   <div class="faces rv">
-    <div class="face"><figure><img src="img/chef-marguin.jpg" alt="Christophe Marguin" loading="lazy" width="480" height="640"></figure><p class="r">Président des Toques Blanches</p><h4>Christophe Marguin</h4></div>
-    <div class="face"><figure><img src="img/chef-viola.jpg" alt="Joseph Viola" loading="lazy" width="480" height="640"></figure><p class="r">Meilleur Ouvrier de France</p><h4>Joseph Viola</h4></div>
-    <div class="face"><figure><img src="img/chef-viannay.jpg" alt="Mathieu Viannay" loading="lazy" width="480" height="640"></figure><p class="r">Meilleur Ouvrier de France</p><h4>Mathieu Viannay</h4></div>
-    <div class="face"><figure><img src="img/chef-taton.jpg" alt="Joannic Taton" loading="lazy" width="480" height="640"></figure><p class="r">Meilleur Ouvrier de France</p><h4>Joannic Taton</h4></div>
+  <div class="bien rv"><img src="../logo-rhone.png" alt="Rhône, le Département"><img src="../logo-toques.png" alt="Les Toques Blanches Lyonnaises"><div><b>Sous la bienveillance du Département du Rhône et des Toques Blanches Lyonnaises</b><p>Le Département accueille les participants. Les grands chefs lyonnais s'associent au dîner pour les pupilles.</p></div></div>
+
+  <div id="chefs" style="margin-top:clamp(80px,10vw,150px)">
+   <span class="tag"><b>Les Toques Blanches Lyonnaises</b></span>
+   <p class="lead tbintro" style="margin-top:20px">Réunis par le chef Christophe Marguin, président de l'association des Toques Blanches Lyonnaises depuis 2006, trois grands noms signent le dîner du 8 mars 2027, avec C‑Gastronomie pour la réalisation.</p>
+   <div class="pres rv"><figure><img src="img/chef-marguin.jpg" alt="Le chef Christophe Marguin, président des Toques Blanches Lyonnaises" loading="lazy" width="480" height="640"></figure><div><p class="role">Président des Toques Blanches Lyonnaises</p><h3>Chef Christophe Marguin</h3><p>Cuisinier lyonnais de la quatrième génération, aujourd'hui aux côtés de son fils Gaspard, il perpétue l'héritage familial au restaurant Le Président, où la volaille de Bresse à la crème traverse les décennies sans jamais changer. Membre des Toques Blanches Lyonnaises depuis 1992, il en est le président depuis 2006 et veille à transmettre leurs valeurs à la nouvelle génération. Pour le dîner « Pour Eux », il réunit trois Meilleurs Ouvriers de France au service des enfants des sapeurs-pompiers disparus.</p></div></div>
+   <h2 class="mofh">Un menu signé par <em>trois Meilleurs Ouvriers de France</em></h2>
+   <div class="three">
+    <div class="chef rv"><figure><img src="img/chef-viola.jpg" alt="Le chef Joseph Viola, Meilleur Ouvrier de France" loading="lazy" width="480" height="640"></figure><p class="mof">Meilleur Ouvrier de France</p><h4>Joseph Viola</h4><p class="role">Entrée ou plat</p><p>Chef des trois bouchons Daniel &amp; Denise, il célèbre la cuisine canaille lyonnaise depuis 2004. Son pâté croûte, entre tradition et innovation, est devenu emblématique.</p></div>
+    <div class="chef rv"><figure><img src="img/chef-viannay.jpg" alt="Le chef Mathieu Viannay, Meilleur Ouvrier de France" loading="lazy" width="480" height="640"></figure><p class="mof">Meilleur Ouvrier de France</p><h4>Mathieu Viannay</h4><p class="role">Entrée ou plat</p><p>Chef de La Mère Brazier, la maison fondée en 1921 par Eugénie Brazier, monument de la gastronomie lyonnaise.</p></div>
+    <div class="chef rv"><figure><img src="img/chef-taton.jpg" alt="Le chef Joannic Taton, Meilleur Ouvrier de France" loading="lazy" width="480" height="640"></figure><p class="mof">Meilleur Ouvrier de France</p><h4>Joannic Taton</h4><p class="role">Dessert</p><p>Chef exécutif pâtisserie de l'Institut Lyfe (ex-Institut Paul Bocuse), Meilleur Ouvrier de France pâtisserie-confiserie.</p></div>
    </div>
+   <p class="tbl"><b>Menu dévoilé prochainement.</b> <a class="ul" href="https://toques-blanches-lyonnaises.com/" target="_blank" rel="noopener">Les Toques Blanches Lyonnaises</a></p>
   </div>
  </div>
 </section>
 
-<section class="place" aria-label="Le lieu">
+<section class="place" id="lieu" aria-label="Le lieu">
  <img src="img/lieu-nuit.jpg" alt="L'Hôtel du Département du Rhône illuminé en bleu, blanc, rouge" loading="lazy" id="placeImg">
- <div class="tx wrap"><h2>Hôtel du<br>Département</h2><p>Le Département du Rhône accueille les participants, 18 rue de Bonnel, Lyon 3e.</p></div>
+ <div class="tx wrap"><h2>L'Hôtel du<br>Département du Rhône</h2><p>18 rue de Bonnel, Lyon 3e. Le Département du Rhône ouvre les portes de son hôtel, l'un des plus beaux palais de Lyon, pour accueillir le dîner des donateurs et la vente aux enchères du 8 mars 2027.</p></div>
 </section>
+<div class="lgal">
+ <figure class="rv"><img src="../lieu-salon.jpg" alt="Le grand salon de l'Hôtel du Département, ses lustres et son plafond peint" loading="lazy"></figure>
+ <figure class="rv"><img src="../lieu-escalier.jpg" alt="L'escalier d'honneur et son tapis rouge" loading="lazy"></figure>
+ <figure class="rv"><img src="../lieu-salons-enfilade.jpg" alt="Les salons en enfilade" loading="lazy"></figure>
+ <figure class="rv"><img src="../lieu-escalier-2.jpg" alt="La cage de l'escalier d'honneur sous la verrière" loading="lazy"></figure>
+ <p class="credit">Photos intérieures © juanS83</p>
+</div>
 
 <section class="res" id="reserver" aria-label="Réserver">
  <div class="wrap g">
@@ -445,30 +621,54 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
  </div>
 </section>
 
-<section class="cause" aria-label="Au profit de l'Œuvre des Pupilles">
- <div class="wrap">
-  <blockquote class="rv">Ils ont perdu un parent qui sauvait des vies. <em>Ensemble, aidons-les à construire la leur.</em></blockquote>
-  <p class="lead rv">Créée en 1926 par les sapeurs-pompiers eux-mêmes, l'Œuvre des Pupilles accompagne les enfants des sapeurs-pompiers disparus jusqu'à leur vie d'adulte.</p>
-  <div class="figs rv"><div><b>1 755</b><span>orphelins accompagnés</span></div><div><b>1928</b><span>reconnue d'utilité publique</span></div><div><b>100 %</b><span>des fonds pour les pupilles</span></div></div>
+<section class="why" id="pourquoi" aria-label="Pourquoi cette soirée">
+ <div class="wrap g">
+  <figure class="rv"><img src="../regard.jpg" width="640" height="958" alt="Portrait d'un enfant au regard levé, en bleu" loading="lazy"></figure>
+  <div class="rv">
+   <span class="tag"><b>Pourquoi cette soirée</b></span>
+   <blockquote style="margin-top:20px">Ils ont perdu un parent qui sauvait des vies.<em>Ensemble, aidons-les à construire la leur.</em></blockquote>
+   <p>Derrière chaque sapeur-pompier disparu, il y a parfois un enfant dont la vie a basculé.</p>
+   <p>Le 8 mars 2027, à Lyon, artistes et personnalités se mobilisent pour une soirée de gala et une vente aux enchères exceptionnelles au profit des orphelins de sapeurs-pompiers que l'Œuvre des Pupilles (ODP) accompagne.</p>
+   <p><strong>Un objet, un don, un geste… Ensemble, transformons leur peine en espoir.</strong></p>
+  </div>
+ </div>
+</section>
+<section class="odp" id="odp" aria-label="L'Œuvre des Pupilles">
+ <div class="wrap g">
+  <div class="rv"><span class="tag"><b>Au profit de</b></span><h2>L'Œuvre <em>des Pupilles</em></h2><p class="lead">L'Œuvre des Pupilles orphelins et fonds d'entraide des sapeurs-pompiers de France, créée en 1926 par les sapeurs-pompiers eux-mêmes, accompagne les enfants des sapeurs-pompiers disparus, sur le plan matériel et moral, tout au long de leur parcours jusqu'à leur vie d'adulte.</p></div>
+  <div class="nums rv">
+   <div><b>1 755</b><span>orphelins de sapeurs-pompiers pris en charge</span></div>
+   <div><b>3 506</b><span>prestations versées aux parents et aux pupilles</span></div>
+   <div><b>4 097</b><span>primes vacances, rentrée scolaire et étrennes versées</span></div>
+   <div><b>2 457</b><span>allocations trimestrielles versées</span></div>
+   <div><b>1928</b><span>reconnue d'utilité publique</span></div>
+   <div><b>100 %</b><span>des fonds de la soirée au profit des pupilles</span></div>
+   <small>Chiffres communiqués par l'Œuvre des Pupilles.</small>
+  </div>
  </div>
 </section>
 
-<section class="part" aria-label="Partenaires"><div class="wrap"><p>Avec le soutien de</p>
- <div class="logos">
-  <a href="https://www.rhone.fr/" target="_blank" rel="noopener"><img src="../logo-rhone.png" alt="Département du Rhône" loading="lazy"></a>
-  <a href="https://toques-blanches-lyonnaises.com/" target="_blank" rel="noopener"><img src="../logo-toques.png" alt="Les Toques Blanches Lyonnaises" loading="lazy"></a>
-  <a href="https://www.c-gastronomie.fr/" target="_blank" rel="noopener"><img src="../logo-cgastronomie.jpg" alt="C-Gastronomie" loading="lazy"></a>
-  <a class="fw" href="https://fr.fender.com/" target="_blank" rel="noopener">Fender</a>
- </div></div></section>
+<section class="part" id="partenaires" aria-label="Partenaires" style="padding:clamp(90px,11vw,160px) 0">
+ <div class="wrap">
+  <h2>Nos partenaires</h2>
+  <p class="lead">Le dîner des donateurs « Pour Eux » est porté par des partenaires engagés aux côtés des pupilles des sapeurs-pompiers.</p>
+  <div class="pgrid">
+   <div class="pcard rv"><div class="pl"><img src="../logo-rhone.png" alt="Rhône, le Département" loading="lazy"></div><span class="pr">Partenaire, lieu de la soirée</span><p>Le Département du Rhône accueille les participants à l'Hôtel du Département, 18 rue de Bonnel, Lyon 3e.</p><a class="ul" href="https://www.rhone.fr/" target="_blank" rel="noopener">rhone.fr</a></div>
+   <div class="pcard rv"><div class="pl"><img src="../logo-toques.png" alt="Les Toques Blanches Lyonnaises" loading="lazy"></div><span class="pr">Partenaire, gastronomie</span><p>L'association de chefs fondée en 1936 réunit trois Meilleurs Ouvriers de France pour signer le menu du dîner.</p><a class="ul" href="https://toques-blanches-lyonnaises.com/" target="_blank" rel="noopener">toques-blanches-lyonnaises.com</a></div>
+   <div class="pcard rv"><div class="pl"><img src="../logo-cgastronomie.jpg" alt="C-Gastronomie, Maison de goûts" loading="lazy"></div><span class="pr">Partenaire, réalisation du dîner</span><p>Maison de goûts implantée à Annecy, Lyon et Vichy, C‑Gastronomie assure la réalisation du dîner aux côtés des chefs.</p><a class="ul" href="https://www.c-gastronomie.fr/" target="_blank" rel="noopener">c-gastronomie.fr</a></div>
+  </div>
+ </div>
+</section>
 
 <section class="inf" id="infos" aria-label="Informations">
  <div class="wrap g">
   <div>
    <h2>Bon à savoir</h2>
-   <details><summary>Je ne serai pas à Lyon : puis-je enchérir ?</summary><p>Oui. Déposez à l'avance un ordre d'achat : le numéro du lot et votre montant maximum, à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a>. Votre offre est portée en salle et nous vous prévenons si vous remportez le lot.</p></details>
-   <details><summary>Mon entreprise peut-elle obtenir un reçu fiscal ?</summary><p>Oui, sur demande. Indiquez la dénomination sociale, le numéro SIREN et la forme juridique de la société.</p></details>
-   <details><summary>Peut-on avoir un sapeur-pompier à sa table ?</summary><p>Oui. En réservant une table de dix, vous pouvez demander qu'un représentant des Sapeurs-Pompiers de France soit parmi vos invités.</p></details>
-   <details><summary>Je souhaite offrir un lot pour la vente</summary><p>Avec plaisir. Écrivez-nous à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a> en décrivant l'objet ou l'expérience.</p></details>
+   <details><summary>Comment réserver une table ou une place ?</summary><p>En ligne par carte bancaire via HelloAsso, avec le bouton « Réserver ». Vous pouvez aussi régler par virement à l'ordre de l'UDMSP 69 : complétez le bulletin de réservation et envoyez-le avec l'avis de virement à prisme@prisme-europe.com.</p></details>
+   <details><summary>Mon entreprise peut-elle obtenir un reçu fiscal ?</summary><p>Oui, sur demande. Indiquez la dénomination sociale, le numéro SIREN et la forme juridique de la société, nécessaires pour un reçu au titre de l'impôt sur les sociétés. En cas de virement, faites figurer le nom de la structure dans le libellé.</p></details>
+   <details><summary>Je ne peux pas venir : comment aider ?</summary><p>Par un don en ligne, du montant de votre choix, ou en déposant un ordre d'achat sur un lot de la vente aux enchères.</p></details>
+   <details><summary>Peut-on avoir un sapeur-pompier à sa table ?</summary><p>Oui : lors de la réservation d'une table de 10 personnes, vous pouvez demander qu'un représentant des Sapeurs-Pompiers de France soit parmi vos invités.</p></details>
+   <details><summary>Je souhaite offrir un lot pour la vente</summary><p>Avec plaisir. Écrivez-nous à <a href="mailto:contact@galapoureux.fr">contact@galapoureux.fr</a> en décrivant l'objet ou l'expérience que vous souhaitez offrir.</p></details>
   </div>
   <div class="reach rv">
    <a class="big" href="tel:+33762454838">07 62 45 48 38</a>
@@ -491,7 +691,7 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
 
 <dialog id="dlg" aria-labelledby="dT">
  <button class="close" type="button" aria-label="Fermer">×</button>
- <div class="sh"><div class="pic"><img id="dI" alt=""><div class="th" id="dTh"></div></div><div class="bd"><span class="tag"><b id="dK"></b></span><h3 id="dT"></h3><p id="dX"></p><p id="dE" style="font-size:15px"></p><a class="btn b-ink" href="#infos" id="dO">Déposer une offre</a></div></div>
+ <div class="sh"><div class="pic"><img id="dI" alt=""><div class="th" id="dTh"></div></div><div class="bd"><span class="tag"><b id="dK"></b></span><h3 id="dT"></h3><p id="dX"></p><p id="dE" style="font-size:15px"></p><a class="btn b-ink" href="#distance" id="dO">Déposer une offre</a></div></div>
 </dialog>
 
 <script src="assets/gsap.min.js"></script>
@@ -499,17 +699,17 @@ dialog::backdrop{background:rgba(10,12,14,.82);backdrop-filter:blur(8px)}
 <script src="assets/lenis.min.js"></script>
 <script>
 const LOTS=[
- {n:1,t:"La guitare signée par Bruce Springsteen",a:"Bruce Springsteen",img:["bruce-guitare.jpg"],x:"En mai 2025, Bruce Springsteen a reçu spécialement l'Œuvre des Pupilles en coulisses. Il a revêtu leur veste de feu et dédicacé cette guitare pour les enfants des sapeurs-pompiers disparus."},
- {n:2,t:"La guitare des artistes",a:"Plus de vingt signatures",img:["sig-guitare-30.jpg","sig-renaud.jpg","sig-zazie.jpg","sig-julien-clerc.jpg","sig-thomas-dutronc.jpg"],full:["sig-guitare-30-hd.jpg","sig-renaud-hd.jpg","sig-zazie-hd.jpg","sig-julien-clerc-hd.jpg","sig-thomas-dutronc-hd.jpg"],x:"Le 23 septembre 2026, en coulisses de « Taratata fête le Zénith – 1984 », plus de vingt artistes ont signé la même guitare, un par un.",e:"Parmi eux : Renaud, Zazie, Julien Clerc, Thomas Dutronc, Louis Bertignac, Gaëtan Roussel, Paul Personne, Mentissa, Hoshi, Gauvain Sers, Tété, Féfé."},
- {n:3,t:"La veste de feu signée par Bruce Springsteen",a:"Bruce Springsteen",img:["lot3-veste.jpg"],x:"Une veste de feu de sapeur-pompier floquée « The Rising », signée par le Boss."},
- {n:4,t:"La guitare de -M-",a:"Matthieu Chedid",img:["lot4-guitare.jpg","lot4-chedid-1.jpg","lot4-chedid-2.jpg"],full:["lot4-guitare-hd.jpg","lot4-chedid-1-hd.jpg","lot4-chedid-2-hd.jpg"],x:"Une Stratocaster bleue dédicacée de sa main : « Aime », « Pour les Pupilles des Sapeurs-Pompiers de France »."},
- {n:5,t:"Une guitare",a:"Artiste dévoilé prochainement"},
- {n:6,t:"Une guitare",a:"Artiste dévoilé prochainement"},
- {n:7,t:"Le casque chrome",a:"Kay One",img:["kay-casque-chrome.jpg","kay-casque-chrome-2.jpg"],full:["kay-casque-chrome-hd.jpg","kay-casque-chrome-2-hd.jpg"],x:"Un casque de sapeur-pompier graffé par Kay One, pionnier du graffiti parisien. Chrome poli, formes cernées de rouge, de bleu et de jaune.",e:"Kay One sur Instagram : @therealkayone"},
- {n:8,t:"Le casque cuivre",a:"Kay One",img:["kay-casque-cuivre.jpg","kay-casque-cuivre-2.jpg"],full:["kay-casque-cuivre-hd.jpg","kay-casque-cuivre-2-hd.jpg"],x:"Un casque de sapeur-pompier graffé par Kay One. Teinte cuivrée, tracés violets et noirs, éclaboussures de couleur.",e:"Kay One sur Instagram : @therealkayone"},
- {n:9,t:"Le casque or",a:"Kay One",img:["kay-casque-or.jpg","kay-casque-or-2.jpg"],full:["kay-casque-or-hd.jpg","kay-casque-or-2-hd.jpg"],x:"Un casque de sapeur-pompier graffé par Kay One. Or et chrome, lignes noires et projections rouges.",e:"Kay One sur Instagram : @therealkayone"},
- {n:10,t:"Un tableau",a:"Kay One, dévoilé prochainement"},
- {n:11,t:"Une photographie",a:"Maximilien Lamy, dévoilée prochainement"}
+ {n:1,t:"La guitare signée par Bruce Springsteen",a:"Dédicacée en coulisses en mai 2025",img:["bruce-guitare.jpg"],x:"En mai 2025, lors de sa tournée européenne, Bruce Springsteen a reçu spécialement en coulisses l'Œuvre des Pupilles et les pupilles des sapeurs-pompiers. Il a revêtu leur veste de feu, accepté leur casque, signé le drapeau de l'ODP et dédicacé cette guitare."},
+ {n:2,t:"La guitare signée par plus de 20 artistes",a:"Dédicacée en coulisses de « Taratata fête le Zénith – 1984 »",img:["sig-guitare-30.jpg","sig-renaud.jpg","sig-zazie.jpg","sig-julien-clerc.jpg","sig-thomas-dutronc.jpg"],full:["sig-guitare-30-hd.jpg","sig-renaud-hd.jpg","sig-zazie-hd.jpg","sig-julien-clerc-hd.jpg","sig-thomas-dutronc-hd.jpg"],x:"Le 23 septembre 2026, en coulisses de « Taratata fête le Zénith – 1984 », plus de vingt artistes ont signé la même guitare, un par un.",e:"Parmi eux : Renaud, Zazie, Julien Clerc, Thomas Dutronc, Louis Bertignac, Gaëtan Roussel, Paul Personne, Mentissa, Hoshi, Gauvain Sers, Tété, Féfé."},
+ {n:3,t:"La veste de feu signée par Bruce Springsteen",a:"Veste « The Rising »",img:["lot3-veste.jpg"],x:"Une veste de feu de sapeur-pompier floquée « The Rising », signée par le Boss."},
+ {n:4,t:"La guitare de -M-",a:"Stratocaster dédicacée par Matthieu Chedid",img:["lot4-guitare.jpg","lot4-chedid-1.jpg","lot4-chedid-2.jpg"],full:["lot4-guitare-hd.jpg","lot4-chedid-1-hd.jpg","lot4-chedid-2-hd.jpg"],x:"Une Fender Stratocaster bleue, dédicacée de sa main par Matthieu Chedid : « Aime », « Pour les Pupilles des Sapeurs-Pompiers de France ». Il a signé « -M- », dessiné un œil et un cœur, puis écrit son message aux enfants des sapeurs-pompiers disparus."},
+ {n:5,t:"Guitare",a:"Artiste dévoilé prochainement"},
+ {n:6,t:"Guitare",a:"Artiste dévoilé prochainement"},
+ {n:7,t:"Le casque chrome",a:"Casque graffé par Kay One",img:["kay-casque-chrome.jpg","kay-casque-chrome-2.jpg"],full:["kay-casque-chrome-hd.jpg","kay-casque-chrome-2-hd.jpg"],x:"Un casque de sapeur-pompier graffé par Kay One, pionnier du graffiti parisien. Chrome poli, formes cernées de rouge, de bleu et de jaune.",e:"Kay One sur Instagram : @therealkayone"},
+ {n:8,t:"Le casque cuivre",a:"Casque graffé par Kay One",img:["kay-casque-cuivre.jpg","kay-casque-cuivre-2.jpg"],full:["kay-casque-cuivre-hd.jpg","kay-casque-cuivre-2-hd.jpg"],x:"Un casque de sapeur-pompier graffé par Kay One. Teinte cuivrée, tracés violets et noirs, éclaboussures de couleur.",e:"Kay One sur Instagram : @therealkayone"},
+ {n:9,t:"Le casque or",a:"Casque graffé par Kay One",img:["kay-casque-or.jpg","kay-casque-or-2.jpg"],full:["kay-casque-or-hd.jpg","kay-casque-or-2-hd.jpg"],x:"Un casque de sapeur-pompier graffé par Kay One. Or et chrome, lignes noires et projections rouges.",e:"Kay One sur Instagram : @therealkayone"},
+ {n:10,t:"Tableau de Kay One",a:"Découvrir l'artiste",link:"#kayone"},
+ {n:11,t:"Photographie de Maximilien Lamy",a:"Détails à venir"}
 ];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
@@ -518,6 +718,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMe
 const cat=$('#cat');
 LOTS.forEach(l=>{const b=document.createElement('button');b.type='button';b.className='lot';
  if(l.img){b.innerHTML=`<span class="v"><img src="../${l.img[0]}" alt="" loading="lazy"><span class="num">${l.n}</span></span><span class="t">${l.t}</span><span class="a">${l.a}</span>`;b.onclick=()=>openLot(l.n)}
+ else if(l.link){b.innerHTML=`<span class="v"><span class="soon"><span>${l.n}<small>Découvrir l'artiste</small></span></span></span><span class="t">${l.t}</span><span class="a">${l.a}</span>`;b.onclick=()=>document.querySelector(l.link).scrollIntoView({behavior:'smooth'})}
  else{b.disabled=true;b.innerHTML=`<span class="v"><span class="soon"><span>${l.n}<small>Dévoilé prochainement</small></span></span></span><span class="t">${l.t}</span><span class="a">${l.a}</span>`}
  cat.appendChild(b)});
 const dlg=$('#dlg'),dI=$('#dI'),dTh=$('#dTh');
@@ -537,7 +738,7 @@ mb.onclick=()=>menu(mb.getAttribute('aria-expanded')!=='true');$$('#ov a').forEa
 const dd=Math.ceil((new Date('2027-03-08T19:00:00+01:00')-new Date())/864e5);if(dd>0)$('#cd').textContent=dd>1?`Dans ${dd} jours`:'Demain soir';
 
 /* en-tête : clair sur papier, sombre sur les sections nuit */
-const hd=$('#hd'),dock=$('#dock');let ly=0;const darks=$$('.signed,.jacket,.place,.res,.ft');
+const hd=$('#hd'),dock=$('#dock');let ly=0;const darks=$$('.signed,.jacket,.kay,.place,.lgal,.res,.ft');
 function hdState(){const y=scrollY;hd.classList.toggle('solid',y>30);hd.classList.toggle('hide',y>ly&&y>600&&!ov.classList.contains('open'));ly=y;
  const mid=40;hd.classList.toggle('dark',darks.some(s=>{const r=s.getBoundingClientRect();return r.top<=mid&&r.bottom>mid}));dock.classList.toggle('show',y>innerHeight*.9)}
 addEventListener('scroll',hdState,{passive:true});hdState();
