@@ -403,7 +403,7 @@ dialog::backdrop{background:rgba(3,4,12,.86);backdrop-filter:blur(10px)}
    </div>
   </div>
   <div class="cap side" data-k="1"><div class="wrap"><span class="kick">Lot 1</span><h2 class="d2">La guitare signée par <em>Bruce Springsteen</em></h2><p class="lead">En mai 2025, le Boss a dédicacé cette guitare pour les enfants des sapeurs-pompiers disparus. -M- et plus de vingt artistes ont suivi.</p></div></div>
-  <div class="cap side" data-k="2"><div class="wrap"><span class="kick">Lots 7, 8 et 9</span><h2 class="d2">Des casques graffés par <em>Kay One</em></h2><p class="lead">Trois casques de sapeur-pompier devenus des pièces uniques, mis aux enchères le soir du gala.</p></div></div>
+  <div class="cap side" data-k="2"><div class="wrap"><span class="kick">Lots 7, 8 et 9</span><h2 class="d2">Des casques F1 graffés par <em>Kay One</em></h2><p class="lead">Trois casques de sapeur-pompier devenus des pièces uniques, mis aux enchères le soir du gala.</p></div></div>
   <div class="cap c3" data-k="3"><div class="wrap"><p class="lead">Lundi 8 mars 2027, Hôtel du Département, Lyon. Cocktail, dîner signé par trois Meilleurs Ouvriers de France, vente aux enchères.</p><div class="acts"><a class="btn b-gold" href="#reserver" data-mag>Réserver ma place</a><a class="btn b-ghost" href="#signatures">Voir les signatures</a></div></div></div>
   <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
   <span class="scrollcue" aria-hidden="true">Défiler</span>
@@ -536,6 +536,7 @@ dialog::backdrop{background:rgba(3,4,12,.86);backdrop-filter:blur(10px)}
  <div class="sh"><div class="pic"><img id="dI" alt=""><div class="th" id="dTh"></div></div><div class="bd"><span class="k" id="dK"></span><h3 id="dT"></h3><p id="dX"></p><p class="x" id="dE"></p><a class="btn b-gold" href="#infos" id="dO">Déposer une offre</a></div></div>
 </dialog>
 
+<script>if("scrollRestoration" in history)history.scrollRestoration="manual";if(!location.hash)window.scrollTo(0,0);addEventListener("pageshow",()=>{if(!location.hash)window.scrollTo(0,0)});</script>
 <script src="assets/gsap.min.js"></script>
 <script src="assets/ScrollTrigger.min.js"></script>
 <script src="assets/lenis.min.js"></script>
@@ -664,19 +665,11 @@ const story=(function(){
   for(let k=0;k<6;k++){X.beginPath();X.arc(.1+k*.0,-1.95+k*.065+.04,.018,0,7);X.stroke()}
   X.lineWidth=.012;X.beginPath();X.moveTo(-.12,.52);X.lineTo(.12,.52);X.stroke();
   [L.fill,L.line].forEach(x=>x.restore())}
- function drawHelmet(L,b){ // casque de sapeur-pompier, visière et couvre-nuque
-  const f=fit(b,2.2,1.9);[L.fill,L.line].forEach(x=>{x.save();x.translate(f.ox+1.1*f.s,f.oy+1.05*f.s);x.scale(f.s,f.s)});
-  const D=new Path2D();D.moveTo(-.86,.28);D.bezierCurveTo(-.95,-.45,-.45,-.88,.05,-.88);D.bezierCurveTo(.6,-.88,.98,-.42,.9,.22);
-  D.bezierCurveTo(1.02,.35,1.02,.52,.88,.6);D.bezierCurveTo(.5,.66,.2,.5,.0,.44);D.bezierCurveTo(-.3,.4,-.6,.42,-.86,.28);D.closePath();
-  const V=new Path2D();V.moveTo(-.88,.22);V.bezierCurveTo(-.7,.2,-.35,.3,-.15,.42);V.bezierCurveTo(-.2,.68,-.5,.86,-.8,.74);V.bezierCurveTo(-.98,.62,-1.0,.4,-.88,.22);V.closePath();
-  const F=L.fill;F.fill(D);F.globalAlpha=.55;F.fill(V);F.globalAlpha=1;
-  const X=L.line;X.lineWidth=.022;X.stroke(D);X.stroke(V);
-  X.lineWidth=.016;X.beginPath();X.moveTo(-.2,-.86);X.bezierCurveTo(.1,-.7,.4,-.3,.62,.3);X.stroke();
-  X.beginPath();X.moveTo(-.02,-.88);X.bezierCurveTo(.3,-.72,.58,-.32,.76,.26);X.stroke();
-  X.lineWidth=.05;X.beginPath();X.moveTo(-.84,.08);X.bezierCurveTo(-.5,.0,.2,.02,.88,.0);X.stroke();
-  X.lineWidth=.012;X.beginPath();X.moveTo(-.86,-.05);X.bezierCurveTo(-.5,-.13,.2,-.12,.9,-.14);X.stroke();
-  X.beginPath();X.ellipse(.62,.18,.07,.05,0,0,7);X.stroke();
-  [L.fill,L.line].forEach(x=>x.restore())}
+ const F1={fill:new Image(),line:new Image()};F1.fill.src='img/f1-fill.png';F1.line.src='img/f1-line.png';
+ const f1Ready=Promise.all([F1.fill,F1.line].map(im=>im.decode?im.decode().catch(()=>{}):new Promise(r=>{im.onload=r;im.onerror=r})));
+ function drawHelmet(L,b){ // vrai casque F1 de sapeur-pompier, relevé sur la photo du casque graffé par Kay One
+  if(!F1.fill.naturalWidth)return;const aw=F1.fill.naturalWidth,ah=F1.fill.naturalHeight,f=fit(b,aw,ah);
+  L.fill.drawImage(F1.fill,f.ox,f.oy,aw*f.s,ah*f.s);L.line.drawImage(F1.line,f.ox,f.oy,aw*f.s,ah*f.s)}
  let A=null;
  function build(){
   const asp=cv.clientWidth/cv.clientHeight,W=MOB?600:1100,H=Math.round(W/asp);
@@ -709,7 +702,7 @@ const story=(function(){
   gl.uniform1f(U.uM,Math.max(0,m));gl.uniform1f(U.uT,T);gl.uniform1f(U.uPx,MOB?2.6:2.4);gl.uniform1f(U.uAsp,A);gl.uniform1f(U.uDpr,dpr);
   gl.uniform2f(U.uMs,mx,my);gl.uniform2f(U.uRot,rx2+Math.sin(T*.25)*.06,ry2);gl.uniform1f(U.uHv,hv);
   gl.drawArrays(gl.POINTS,0,N);requestAnimationFrame(f)}
- return{start(){size();build();ready=true;onScroll();requestAnimationFrame(f);
+ return{async start(){await f1Ready;size();build();ready=true;onScroll();requestAnimationFrame(f);
   const o={v:0};if(window.gsap)gsap.to(o,{v:1,duration:2.8,ease:'power3.inOut',delay:.3,onUpdate:()=>intro=o.v});else intro=1}};
 })();
 
